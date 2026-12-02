@@ -77,3 +77,11 @@ Chuẩn bị phỏng vấn không phải là học thuộc câu trả lời, mà
   <span>🗓 Thêm thông tin sự kiện tìm việc: <a href="https://hypelink.app/organizers/@wport" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">hypelink.app/organizers/@wport →</a></span>
   <span>💼 Việc làm tại Đài Loan: <a href="https://wport.me/" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">wport.me →</a></span>
 </div>
+
+---
+
+## Đọc thêm
+
+- [Bạn đã tìm hiểu kỹ trước khi phỏng vấn chưa? Cẩm nang văn hóa phỏng vấn Đài Loan](/blog/vi/posts/taiwan-interview-prep-guide/)
+- [CV mà nhà tuyển dụng Đài Loan thích nhất: 5 điểm sinh viên hải ngoại cần biết (kèm ví dụ)](/blog/vi/posts/resume-tips/)
+- [Du học sinh xây dựng quan hệ nghề nghiệp tại Đài Loan thế nào? Từ trực tuyến đến ngoại tuyến](/blog/vi/posts/networking-in-taiwan/)

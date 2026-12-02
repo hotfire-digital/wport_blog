@@ -101,3 +101,11 @@ We strongly recommend this: **start building your resume file in sophomore year.
 The Hsing Wu University fair reminded us of one thing again: overseas students do not lack experience. What they lack is **translating experience into language employers understand**. The four blind spots look scattered, but the core is one sentence: **make your value visible and verifiable.**
 
 If you are about to revise your resume, we have also open-sourced an official AI Skill on GitHub. With tools like Cursor, it can help you step by step **write resumes** and **optimize content for specific roles**. See [wport-agents](https://github.com/hotfire-digital/wport-agents).
+
+---
+
+## Further reading
+
+- [The Resume Taiwan Employers Prefer: 5 Must-Know Tips for Overseas Students (With Examples)](/blog/en/posts/resume-tips/)
+- [How to Write a Chinese Resume in Taiwan: Format and Key Points](/blog/en/posts/chinese-resume-tips/)
+- [5 Common Mistakes Overseas Students Make Job Hunting in Taiwan](/blog/en/posts/job-search-mistakes/)

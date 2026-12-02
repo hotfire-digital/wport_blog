@@ -4,7 +4,7 @@ description: "Trước khi làm việc tại Đài Loan, sinh viên hải ngoạ
 publishDate: 2026-06-10
 tags: ["僑外生", "留台工作"]
 featured: false
-cover: "https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/wport-blog/jobseeker-outside-office.jpg"
+cover: "https://res.cloudinary.com/dyebbsckc/image/upload/w_1200,h_630,c_fill,g_auto,f_auto,q_auto/wport-blog/activity-wport-overseas-students-intro.jpg"
 ---
 
 Vừa tốt nghiệp và muốn ở lại Đài Loan làm việc?
@@ -24,6 +24,43 @@ Theo Luật Dịch vụ Việc làm của Đài Loan, người nước ngoài mu
 Sau khi có giấy phép lao động, bạn mới dùng nó để xin thị thực cư trú, và toàn bộ quy trình mới được coi là hoàn tất.
 
 Nhìn chung, mỗi lần cấp giấy phép lao động tối đa **3 năm**. Trước khi hết hạn có thể xin gia hạn, và không giới hạn số lần gia hạn. Nếu bạn đủ tư cách "nhân tài chuyên môn đặc biệt nước ngoài," mỗi lần cấp có thể kéo dài tới **5 năm**.
+
+---
+
+## Quy định mới 2026: sau tốt nghiệp có giai đoạn “miễn giấy phép lao động”
+
+Đây là thay đổi chính sách đáng chú ý nhất năm 2026.
+
+Từ **ngày 1 tháng 1 năm 2026**, sinh viên hải ngoại đủ điều kiện sau tốt nghiệp có thể **làm việc mà không cần xin giấy phép lao động** trong một khoảng thời gian. Nhà tuyển dụng cũng không cần nộp đơn thêm.
+
+### Điều kiện áp dụng
+
+Phải đồng thời đáp ứng các điều kiện sau:
+
+- Hoàn thành chương trình tại cao đẳng trở lên ở Đài Loan (associate degree trở lên)
+- Sau tốt nghiệp có được tư cách gia hạn cư trú
+- Là Hoa kiều sinh hoặc sinh viên từ đại lục Trung Quốc
+- Người tốt nghiệp trước 2026: phải trong vòng hai năm sau tốt nghiệp, và chưa từng có giấy phép lao động
+
+### Thời gian làm việc miễn phép
+
+| Đối tượng | Thời gian |
+|------|------|
+| Hoa kiều sinh, sinh viên đại lục | Tối đa 2 năm (1 năm + gia hạn 1 năm) |
+| Sinh viên Hồng Kông và Ma Cao | Tối đa 1 năm (6 tháng + gia hạn 6 tháng) |
+
+### Giai đoạn này có lợi gì?
+
+- Nhà tuyển dụng **không cần** xin giấy phép lao động riêng
+- **Không bị giới hạn loại công việc**. Không nhất thiết phải làm “công việc chuyên môn hoặc kỹ thuật”
+- Có thể làm full-time, part-time hoặc theo dự án
+- Ngưỡng lương tối thiểu dành cho nhân viên nước ngoài thông thường **không áp dụng** (chỉ cần đạt mức lương cơ bản NT$29,500)
+
+### Sau khi hết giai đoạn miễn phép thì sao?
+
+Khi hết hạn, nhà tuyển dụng phải trở lại quy định tuyển dụng cũ, xin lại giấy phép lao động, và các giới hạn loại công việc cũng như điều kiện tư cách nhà tuyển dụng sẽ áp dụng trở lại.
+
+💡 Giấy cư trú cấp từ năm 2026 trở đi sẽ ghi trực tiếp “không cần xin giấy phép lao động” và ngày hết hạn, giúp nhà tuyển dụng xác nhận dễ hơn.
 
 ---
 
@@ -143,6 +180,14 @@ Các trường hợp sau theo luật không cần xin giấy phép lao động r
 
 Hầu hết trường hợp phải qua nhà tuyển dụng. Nhưng các đối tượng sau có thể tự nộp lên Bộ Lao động: người tị nạn đã được chấp thuận cư trú, người thường trú, và người sống chung với cha/mẹ mang quốc tịch Đài Loan. Bạn cũng có thể xin trực tiếp Employment Gold Card, do Bộ Lao động phối hợp thẩm định.
 
+**Q: Làm thêm hoặc bán thời gian cũng cần giấy phép lao động không?**
+
+Có. Chỉ cần có thù lao, mọi hình thức làm việc đều cần giấy phép lao động (hoặc nằm trong giai đoạn miễn phép).
+
+**Q: Tôi có đủ điều kiện miễn phép theo quy định 2026 không?**
+
+Chủ yếu xem hai việc: bạn có tốt nghiệp cao đẳng trở lên tại Đài Loan hay không, và sau tốt nghiệp có được tư cách gia hạn cư trú hay không. Nếu chưa chắc, hãy đến WPORT để xác nhận tình trạng của bạn.
+
 ---
 
 ## Ngại đọc dài? Bảng này đã gom sẵn
@@ -162,7 +207,7 @@ Hầu hết trường hợp phải qua nhà tuyển dụng. Nhưng các đối t
 
 Điều kiện của sinh viên Hoa kiều, sinh viên quốc tế và sinh viên Hồng Kông/Ma Cao không hoàn toàn giống nhau. Không phải mọi trường hợp đều xử lý giống hệt.
 
-Nếu bạn chưa chắc có xin được hay không, hoặc muốn tìm nhà tuyển dụng đã có kinh nghiệm tuyển người nước ngoài, hãy đến [WPORT Career Hub](https://wport.me). Chúng tôi có thể giúp xác nhận tư cách và kết nối vị trí phù hợp.
+Nếu bạn chưa chắc mình có đủ điều kiện, hãy thử tính điểm hiện tại bằng [công cụ tính điểm](https://wport.me/vi-VN/services/points-calculator), hoặc xem [WPORT Career Hub](https://wport.me/vi-VN) để tìm nhà tuyển dụng sẵn sàng tuyển nhân tài quốc tế.
 
 ---
 
@@ -173,3 +218,11 @@ Giấy phép lao động không quá khó, nhưng có nhiều chi tiết cần c
 Bi kịch phổ biến nhất là đã tìm được việc, rồi mới phát hiện chưa lo xong giấy phép, ngày nhận việc bị hoãn, thậm chí để lại ấn tượng xấu với nhà tuyển dụng.
 
 Hiểu sớm, chuẩn bị sớm. Đó mới là nền tảng quan trọng nhất khi sinh viên hải ngoại và quốc tế tìm việc tại Đài Loan. Hiểu luật chơi, bạn mới đi vững và đi xa.
+
+---
+
+## Đọc thêm
+
+- [Thay đổi hệ thống điểm 2026 để ở lại Đài Loan: Sinh viên hải ngoại và quốc tế nên bố trí sớm thế nào](/blog/vi/posts/2026-point-system-taiwan-stay-changes/)
+- [Công cụ tính điểm: xem bạn đang được bao nhiêu điểm](https://wport.me/vi-VN/services/points-calculator)
+- [5 sai lầm thường gặp của du học sinh khi tìm việc tại Đài Loan](/blog/vi/posts/job-search-mistakes/)

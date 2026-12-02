@@ -77,3 +77,11 @@ cover: "https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1
   <span>🗓 WPORT 最新活動資訊：<a href="https://hypelink.app/organizers/@wport" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">hypelink.app/organizers/@wport →</a></span>
   <span>💼 台灣在地職缺：<a href="https://wport.me/" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">wport.me →</a></span>
 </div>
+
+---
+
+## 延伸閱讀
+
+- [僑外生找工作必看：4 個台灣求職平台比較推薦（2026 最新）](/blog/posts/job-search-platforms/)
+- [台灣企業面試常見問題與僑外生的回答策略](/blog/posts/taiwan-interview-tips/)
+- [2026 評點制留台變化：僑外生該怎麼提早布局](/blog/posts/2026-point-system-taiwan-stay-changes/)

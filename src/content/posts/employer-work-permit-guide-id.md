@@ -4,7 +4,7 @@ description: "Kerja paruh waktu saat kuliah, 2 tahun pertama setelah lulus, dan 
 publishDate: 2026-07-23
 tags: ["僑外生", "留台工作"]
 featured: false
-cover: "https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/wport-blog/employer-work-permit-guide-cover.jpg"
+cover: "https://res.cloudinary.com/dyebbsckc/image/upload/w_1200,h_630,c_fill,g_auto,f_auto,q_auto/wport-blog/activity-hr-consultant-presentation.jpg"
 ---
 
 ![HR mengurus dokumen izin kerja](https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/wport-blog/employer-work-permit-guide-cover.jpg)
@@ -96,3 +96,11 @@ Untuk praktik perekrutan mahasiswa asing lainnya, silakan lihat [panduan lengkap
   <span>🤝 Konsultasi kerja sama perusahaan: <a href="https://wport.me/" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">wport.me →</a></span>
   <span>🗓 Acara talenta WPORT: <a href="https://hypelink.app/organizers/@wport" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">hypelink.app/organizers/@wport →</a></span>
 </div>
+
+---
+
+## Bacaan lanjutan
+
+- [Panduan Lengkap Perusahaan Taiwan Merekrut Mahasiswa Asing: Proses, Izin Kerja, dan Pertanyaan Umum](/blog/id/posts/hiring-overseas-students-guide/)
+- [Mengapa Makin Banyak Perusahaan Taiwan Mulai Mempekerjakan Mahasiswa Asing?](/blog/id/posts/why-hire-overseas-students/)
+- [[Panduan Izin Kerja] Langkah Pertama Bekerja Legal di Taiwan bagi Lulusan Luar Negeri dan Internasional (Proses Lengkap 2026)](/blog/id/posts/work-permit-guide/)

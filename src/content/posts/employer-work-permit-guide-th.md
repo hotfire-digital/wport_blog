@@ -4,7 +4,7 @@ description: "ทำงานพาร์ตไทม์ระหว่างเ
 publishDate: 2026-07-23
 tags: ["僑外生", "留台工作"]
 featured: false
-cover: "https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/wport-blog/employer-work-permit-guide-cover.jpg"
+cover: "https://res.cloudinary.com/dyebbsckc/image/upload/w_1200,h_630,c_fill,g_auto,f_auto,q_auto/wport-blog/activity-hr-consultant-presentation.jpg"
 ---
 
 ![HR จัดการเอกสารใบอนุญาตทำงาน](https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/wport-blog/employer-work-permit-guide-cover.jpg)
@@ -96,3 +96,11 @@ cover: "https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1
   <span>🤝 ติดต่อความร่วมมือกับองค์กร: <a href="https://wport.me/" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">wport.me →</a></span>
   <span>🗓 กิจกรรมด้านบุคลากรของ WPORT: <a href="https://hypelink.app/organizers/@wport" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">hypelink.app/organizers/@wport →</a></span>
 </div>
+
+---
+
+## อ่านเพิ่มเติม
+
+- [คู่มือฉบับสมบูรณ์สำหรับบริษัทไต้หวันในการรับสมัครนักศึกษาต่างชาติ: ขั้นตอน ใบอนุญาตทำงาน และคำถามที่พบบ่อย](/blog/th/posts/hiring-overseas-students-guide/)
+- [ทำไมบริษัทไต้หวันจำนวนมากขึ้นเรื่อย ๆ จึงเริ่มจ้างนักศึกษาต่างชาติ](/blog/th/posts/why-hire-overseas-students/)
+- [[คู่มือใบอนุญาตทำงาน] ก้าวแรกสู่การทำงานถูกกฎหมายในไต้หวันสำหรับนักศึกษาต่างชาติและชาวจีนโพ้นทะเล (กระบวนการครบปี 2026)](/blog/th/posts/work-permit-guide/)

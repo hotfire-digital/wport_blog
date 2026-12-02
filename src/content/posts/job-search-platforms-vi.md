@@ -119,3 +119,11 @@ Càng xem nhiều, càng so sánh nhiều, bạn càng dễ tìm ra cơ hội th
 Nền tảng chỉ là công cụ. Điều quan trọng vẫn là bạn hiểu bản thân đến mức nào.
 
 Với sinh viên hải ngoại tìm việc tại Đài Loan, thách thức không chỉ là ngôn ngữ, mà còn là cách giúp nhà tuyển dụng Đài Loan nhanh chóng thấy được giá trị của bạn. Trước khi nộp hàng loạt, hãy dành thời gian làm rõ vị trí mục tiêu và thế mạnh cốt lõi, rồi dùng các nền tảng này một cách có chiến lược. Hiệu quả sẽ khác biệt rõ rệt.
+
+---
+
+## Đọc thêm
+
+- [CV mà nhà tuyển dụng Đài Loan thích nhất: 5 điểm sinh viên hải ngoại cần biết (kèm ví dụ)](/blog/vi/posts/resume-tips/)
+- [Những câu hỏi phỏng vấn thường gặp tại doanh nghiệp Đài Loan và chiến lược trả lời cho du học sinh](/blog/vi/posts/taiwan-interview-tips/)
+- [Du học sinh tìm việc hãy cẩn thận! Các chiêu lừa đảo việc làm ở Đài Loan và cách nhận diện](/blog/vi/posts/job-scam-warning/)

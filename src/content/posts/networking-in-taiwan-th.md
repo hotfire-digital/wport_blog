@@ -78,3 +78,11 @@ cover: "https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1
   <span>🗓 ข้อมูลกิจกรรมล่าสุดของ WPORT: <a href="https://hypelink.app/organizers/@wport" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">hypelink.app/organizers/@wport →</a></span>
   <span>💼 งานในไต้หวัน: <a href="https://wport.me/" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">wport.me →</a></span>
 </div>
+
+---
+
+## อ่านเพิ่มเติม
+
+- [นักศึกษาต่างชาติต้องอ่าน: เปรียบเทียบ 4 แพลตฟอร์มหางานในไต้หวัน (อัปเดต 2026)](/blog/th/posts/job-search-platforms/)
+- [คำถามสัมภาษณ์ที่พบบ่อยในบริษัทไต้หวันและกลยุทธ์การตอบสำหรับนักศึกษาต่างชาติ](/blog/th/posts/taiwan-interview-tips/)
+- [การเปลี่ยนแปลงระบบคะแนนปี 2026 เพื่ออยู่ไต้หวันต่อ: นักศึกษาต่างชาติและชาวจีนโพ้นทะเลควรวางแผนล่วงหน้าอย่างไร](/blog/th/posts/2026-point-system-taiwan-stay-changes/)

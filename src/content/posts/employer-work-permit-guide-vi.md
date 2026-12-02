@@ -4,7 +4,7 @@ description: "Làm thêm khi đang học, trong vòng 2 năm sau tốt nghiệp,
 publishDate: 2026-07-23
 tags: ["僑外生", "留台工作"]
 featured: false
-cover: "https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/wport-blog/employer-work-permit-guide-cover.jpg"
+cover: "https://res.cloudinary.com/dyebbsckc/image/upload/w_1200,h_630,c_fill,g_auto,f_auto,q_auto/wport-blog/activity-hr-consultant-presentation.jpg"
 ---
 
 ![HR xử lý hồ sơ giấy phép lao động](https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/wport-blog/employer-work-permit-guide-cover.jpg)
@@ -96,3 +96,11 @@ Thêm kinh nghiệm thực tế về tuyển dụng du học sinh, bạn có th�
   <span>🤝 Liên hệ hợp tác doanh nghiệp: <a href="https://wport.me/" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">wport.me →</a></span>
   <span>🗓 Sự kiện nhân tài của WPORT: <a href="https://hypelink.app/organizers/@wport" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">hypelink.app/organizers/@wport →</a></span>
 </div>
+
+---
+
+## Đọc thêm
+
+- [Hướng dẫn đầy đủ cho doanh nghiệp Đài Loan tuyển dụng du học sinh: quy trình, giấy phép lao động và câu hỏi thường gặp](/blog/vi/posts/hiring-overseas-students-guide/)
+- [Vì sao ngày càng nhiều doanh nghiệp Đài Loan bắt đầu tuyển dụng du học sinh?](/blog/vi/posts/why-hire-overseas-students/)
+- [[Cẩm nang giấy phép lao động] Bước đầu tiên để làm việc hợp pháp tại Đài Loan dành cho sinh viên hải ngoại và quốc tế (Quy trình đầy đủ 2026)](/blog/vi/posts/work-permit-guide/)

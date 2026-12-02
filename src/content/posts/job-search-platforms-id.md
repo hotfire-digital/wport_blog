@@ -119,3 +119,11 @@ Semakin banyak yang kamu lihat dan bandingkan, semakin mudah menemukan peluang y
 Platform hanyalah alat. Kuncinya tetap seberapa jelas kamu mengenal diri sendiri.
 
 Bagi mahasiswa luar negeri yang mencari kerja di Taiwan, tantangannya bukan hanya bahasa, tetapi bagaimana membuat pemberi kerja Taiwan cepat memahami nilaimu. Sebelum melamar secara massal, luangkan waktu untuk memperjelas target posisi dan keunggulan inti, lalu gunakan platform-platform ini secara strategis. Hasilnya akan jauh berbeda.
+
+---
+
+## Bacaan lanjutan
+
+- [CV Favorit Pemberi Kerja Taiwan: 5 Poin Wajib Diketahui Mahasiswa Luar Negeri (Plus Contoh)](/blog/id/posts/resume-tips/)
+- [Pertanyaan Wawancara yang Sering Muncul di Perusahaan Taiwan dan Strategi Menjawabnya](/blog/id/posts/taiwan-interview-tips/)
+- [Waspada Penipuan Kerja di Taiwan: Modus yang Sering Muncul dan Cara Mengenalinya](/blog/id/posts/job-scam-warning/)

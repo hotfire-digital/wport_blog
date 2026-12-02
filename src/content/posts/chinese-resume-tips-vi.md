@@ -4,7 +4,7 @@ description: "Định dạng CV của doanh nghiệp Đài Loan khác với nư�
 publishDate: 2026-07-23
 tags: ["僑外生", "求職面試", "留台工作"]
 featured: false
-cover: "https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/wport-blog/chinese-resume-tips-cover.jpg"
+cover: "https://res.cloudinary.com/dyebbsckc/image/upload/w_1200,h_630,c_fill,g_auto,f_auto,q_auto/wport-blog/activity-interview-resume-review.jpg"
 ---
 
 ![Người tìm việc đang chuẩn bị CV tiếng Trung](https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/wport-blog/chinese-resume-tips-cover.jpg)
@@ -73,3 +73,11 @@ Cốt lõi của CV tiếng Trung không phải là dịch nội dung sang tiế
   <span>🗓 Thêm tài nguyên và sự kiện tìm việc: <a href="https://hypelink.app/organizers/@wport" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">hypelink.app/organizers/@wport →</a></span>
   <span>💼 Việc làm tại Đài Loan: <a href="https://wport.me/" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">wport.me →</a></span>
 </div>
+
+---
+
+## Đọc thêm
+
+- [CV mà nhà tuyển dụng Đài Loan thích nhất: 5 điểm sinh viên hải ngoại cần biết (kèm ví dụ)](/blog/vi/posts/resume-tips/)
+- [Bạn đã tìm hiểu kỹ trước khi phỏng vấn chưa? Cẩm nang văn hóa phỏng vấn Đài Loan](/blog/vi/posts/taiwan-interview-prep-guide/)
+- [5 sai lầm thường gặp của du học sinh khi tìm việc tại Đài Loan](/blog/vi/posts/job-search-mistakes/)

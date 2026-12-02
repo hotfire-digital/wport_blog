@@ -119,3 +119,11 @@ Looking around and comparing more often leads you to roles that truly fit.
 Platforms are tools. What matters most is how clearly you know yourself.
 
 For overseas students job hunting in Taiwan, the challenge is not only language. It is helping Taiwan employers quickly see your value. Before you mass-apply, spend time clarifying your target role and core strengths, then use these platforms with a plan. The results will look very different.
+
+---
+
+## Further reading
+
+- [The Resume Taiwan Employers Prefer: 5 Must-Know Tips for Overseas Students (With Examples)](/blog/en/posts/resume-tips/)
+- [Common Interview Questions at Taiwanese Companies and How Overseas Students Should Answer](/blog/en/posts/taiwan-interview-tips/)
+- [Job Scams in Taiwan: How They Work and How to Spot Them](/blog/en/posts/job-scam-warning/)

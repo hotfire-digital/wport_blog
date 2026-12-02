@@ -55,3 +55,11 @@ WPORT จะจัดกิจกรรมลักษณะนี้ในพ�
   <span>🗓 ข้อมูลกิจกรรมครั้งถัดไป: <a href="https://hypelink.app/organizers/@wport" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">hypelink.app/organizers/@wport →</a></span>
   <span>💼 งานในไต้หวัน: <a href="https://wport.me/" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">wport.me →</a></span>
 </div>
+
+---
+
+## อ่านเพิ่มเติม
+
+- [บรรยายฟรี: ทำงานในไต้หวันสำหรับนักศึกษาต่างชาติ](https://wport.me/th-TH/services/student-briefing)
+- [การเปลี่ยนแปลงระบบคะแนนปี 2026 เพื่ออยู่ไต้หวันต่อ: นักศึกษาต่างชาติและชาวจีนโพ้นทะเลควรวางแผนล่วงหน้าอย่างไร](/blog/th/posts/2026-point-system-taiwan-stay-changes/)
+- [เครื่องคำนวณคะแนน: เช็กคะแนนของคุณตอนนี้](https://wport.me/th-TH/services/points-calculator)

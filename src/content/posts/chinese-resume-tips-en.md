@@ -4,7 +4,7 @@ description: "Taiwanese resume formats differ from those overseas. This guide wa
 publishDate: 2026-07-23
 tags: ["僑外生", "求職面試", "留台工作"]
 featured: false
-cover: "https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/wport-blog/chinese-resume-tips-cover.jpg"
+cover: "https://res.cloudinary.com/dyebbsckc/image/upload/w_1200,h_630,c_fill,g_auto,f_auto,q_auto/wport-blog/activity-interview-resume-review.jpg"
 ---
 
 ![A job seeker preparing a Chinese resume](https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/wport-blog/chinese-resume-tips-cover.jpg)
@@ -73,3 +73,11 @@ The core of a Chinese resume is not translating your content into Chinese. It is
   <span>🗓 More job search resources and events: <a href="https://hypelink.app/organizers/@wport" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">hypelink.app/organizers/@wport →</a></span>
   <span>💼 Jobs in Taiwan: <a href="https://wport.me/" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">wport.me →</a></span>
 </div>
+
+---
+
+## Further reading
+
+- [The Resume Taiwan Employers Prefer: 5 Must-Know Tips for Overseas Students (With Examples)](/blog/en/posts/resume-tips/)
+- [Did You Do Your Homework? A Complete Guide to Taiwanese Interview Culture](/blog/en/posts/taiwan-interview-prep-guide/)
+- [5 Common Mistakes Overseas Students Make Job Hunting in Taiwan](/blog/en/posts/job-search-mistakes/)

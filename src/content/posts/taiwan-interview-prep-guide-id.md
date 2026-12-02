@@ -101,3 +101,11 @@ Siapkan lebih awal, latih beberapa kali, dan Anda akan jauh lebih percaya diri d
   <span>🗓 Info acara karier lainnya: <a href="https://hypelink.app/organizers/@wport" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">hypelink.app/organizers/@wport →</a></span>
   <span>💼 Lowongan kerja di Taiwan: <a href="https://wport.me/" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">wport.me →</a></span>
 </div>
+
+---
+
+## Bacaan lanjutan
+
+- [Pertanyaan Wawancara yang Sering Muncul di Perusahaan Taiwan dan Strategi Menjawabnya](/blog/id/posts/taiwan-interview-tips/)
+- [Cara Menulis CV Bahasa Mandarin di Taiwan: Format dan Poin Pentingnya](/blog/id/posts/chinese-resume-tips/)
+- [Waspada Penipuan Kerja di Taiwan: Modus yang Sering Muncul dan Cara Mengenalinya](/blog/id/posts/job-scam-warning/)

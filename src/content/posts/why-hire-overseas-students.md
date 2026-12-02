@@ -81,3 +81,11 @@ cover: "https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1
   <span>🤝 企業合作洽詢：<a href="https://wport.me/" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">wport.me →</a></span>
   <span>🗓 WPORT 人才活動：<a href="https://hypelink.app/organizers/@wport" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">hypelink.app/organizers/@wport →</a></span>
 </div>
+
+---
+
+## 延伸閱讀
+
+- [台灣企業招募僑外生完整指南：流程、工作許可與常見問題](/blog/posts/hiring-overseas-students-guide/)
+- [招募僑外生前必知：工作許可申請流程與雇主義務](/blog/posts/employer-work-permit-guide/)
+- [2026 評點制留台變化：僑外生該怎麼提早布局](/blog/posts/2026-point-system-taiwan-stay-changes/)

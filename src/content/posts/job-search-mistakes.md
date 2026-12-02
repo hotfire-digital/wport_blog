@@ -35,7 +35,7 @@ cover: "https://res.cloudinary.com/dyebbsckc/image/upload/w_1200,h_630,c_fill,g_
 
 很多僑外生拿到 offer 之後，才發現工作許可審核需要時間，甚至不確定自己的學歷是否符合資格，導致入職時程一延再延，有時候雇主等不了就放棄了。
 
-**怎麼做更好？** 在正式求職之前，先確認自己的工作許可資格。可以參考 [工作許可申請流程攻略](/blog/posts/work-permit-apply/) 和 [工作許可完整指南](/blog/posts/work-permit-guide/)。
+**怎麼做更好？** 在正式求職之前，先確認自己的工作許可資格。可以參考 [工作許可完整指南](/blog/posts/work-permit-guide/)。
 
 ---
 
@@ -67,3 +67,11 @@ cover: "https://res.cloudinary.com/dyebbsckc/image/upload/w_1200,h_630,c_fill,g_
   <span>🗓 更多活動與求職資源：<a href="https://hypelink.app/organizers/@wport" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">hypelink.app/organizers/@wport →</a></span>
   <span>💼 台灣在地職缺：<a href="https://wport.me/" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">wport.me →</a></span>
 </div>
+
+---
+
+## 延伸閱讀
+
+- [【工作許可懶人包】僑外生在台灣合法工作的第一步（2026 完整流程）](/blog/posts/work-permit-guide/)
+- [僑外生找工作必看：4 個台灣求職平台比較推薦（2026 最新）](/blog/posts/job-search-platforms/)
+- [僑外生求職要小心！台灣工作詐騙常見手法與識別方式](/blog/posts/job-scam-warning/)
