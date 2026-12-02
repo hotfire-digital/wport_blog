@@ -101,3 +101,11 @@ Chuẩn bị sớm, luyện tập vài lần, bạn sẽ tự tin hơn mình tư
   <span>🗓 Thông tin sự kiện tuyển dụng: <a href="https://hypelink.app/organizers/@wport" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">hypelink.app/organizers/@wport →</a></span>
   <span>💼 Việc làm tại Đài Loan: <a href="https://wport.me/" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">wport.me →</a></span>
 </div>
+
+---
+
+## Đọc thêm
+
+- [Những câu hỏi phỏng vấn thường gặp tại doanh nghiệp Đài Loan và chiến lược trả lời cho du học sinh](/blog/vi/posts/taiwan-interview-tips/)
+- [Cách viết CV tiếng Trung tại Đài Loan: Định dạng và những điểm quan trọng](/blog/vi/posts/chinese-resume-tips/)
+- [Du học sinh tìm việc hãy cẩn thận! Các chiêu lừa đảo việc làm ở Đài Loan và cách nhận diện](/blog/vi/posts/job-scam-warning/)

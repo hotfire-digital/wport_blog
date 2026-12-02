@@ -71,3 +71,11 @@ cover: "https://res.cloudinary.com/dyebbsckc/image/upload/w_1200,h_630,c_fill,g_
   <span>🗓 更多求職資源與活動：<a href="https://hypelink.app/organizers/@wport" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">hypelink.app/organizers/@wport →</a></span>
   <span>💼 台灣在地職缺：<a href="https://wport.me/" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">wport.me →</a></span>
 </div>
+
+---
+
+## 延伸閱讀
+
+- [台灣雇主最愛看的履歷長這樣！僑外生必知 5 大重點（附範例）](/blog/posts/resume-tips/)
+- [面試前你做好功課了嗎？台灣面試文化完整攻略](/blog/posts/taiwan-interview-prep-guide/)
+- [僑外生在台灣找工作的 5 個常見誤區](/blog/posts/job-search-mistakes/)

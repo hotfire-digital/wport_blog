@@ -77,3 +77,11 @@ cover: "https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1
   <span>🗓 ข้อมูลกิจกรรมหางานเพิ่มเติม: <a href="https://hypelink.app/organizers/@wport" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">hypelink.app/organizers/@wport →</a></span>
   <span>💼 งานในไต้หวัน: <a href="https://wport.me/" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">wport.me →</a></span>
 </div>
+
+---
+
+## อ่านเพิ่มเติม
+
+- [เตรียมตัวมาดีหรือยัง คู่มือวัฒนธรรมการสัมภาษณ์งานไต้หวันฉบับสมบูรณ์](/blog/th/posts/taiwan-interview-prep-guide/)
+- [เรซูเม่ที่นายจ้างไต้หวันชอบที่สุด: 5 จุดสำคัญที่นักศึกษาต่างชาติต้องรู้ (พร้อมตัวอย่าง)](/blog/th/posts/resume-tips/)
+- [นักศึกษาต่างชาติสร้างคอนเนกชันในที่ทำงานที่ไต้หวันอย่างไร จากออนไลน์สู่ออฟไลน์](/blog/th/posts/networking-in-taiwan/)

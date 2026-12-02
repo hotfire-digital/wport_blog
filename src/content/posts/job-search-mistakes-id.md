@@ -4,7 +4,7 @@ description: "Banyak mahasiswa asing terjebak di lubang yang sama saat melamar k
 publishDate: 2026-07-23
 tags: ["僑外生", "求職面試", "留台工作"]
 featured: false
-cover: "https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/wport-blog/job-search-mistakes-cover.jpg"
+cover: "https://res.cloudinary.com/dyebbsckc/image/upload/w_1200,h_630,c_fill,g_auto,f_auto,q_auto/wport-blog/activity-job-seeker-consultation.jpg"
 ---
 
 ![Mahasiswa asing yang sedang mencari kerja di Taiwan](https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/wport-blog/job-search-mistakes-cover.jpg)
@@ -35,7 +35,7 @@ CV bahasa Inggris tiga halaman dengan kolom foto yang dibiarkan kosong akan lang
 
 Banyak mahasiswa asing baru sadar setelah menerima offer bahwa proses izin kerja butuh waktu, atau bahkan belum yakin apakah ijazahnya memenuhi syarat. Akibatnya jadwal masuk kerja tertunda berkali-kali, dan kadang pemberi kerja menyerah menunggu.
 
-**Apa yang sebaiknya dilakukan?** Pastikan kelayakan izin kerja Anda sebelum benar-benar mulai melamar. Silakan lihat [panduan proses pengajuan izin kerja](/blog/id/posts/work-permit-apply/) dan [panduan lengkap izin kerja](/blog/id/posts/work-permit-guide/).
+**Apa yang sebaiknya dilakukan?** Pastikan kelayakan izin kerja Anda sebelum benar-benar mulai melamar. Silakan lihat [panduan lengkap izin kerja](/blog/id/posts/work-permit-guide/).
 
 ---
 
@@ -67,3 +67,11 @@ Hindari 5 kesalahan ini, dan efisiensi pencarian kerja Anda akan meningkat secar
   <span>🗓 Acara dan sumber pencarian kerja lainnya: <a href="https://hypelink.app/organizers/@wport" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">hypelink.app/organizers/@wport →</a></span>
   <span>💼 Lowongan kerja di Taiwan: <a href="https://wport.me/" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">wport.me →</a></span>
 </div>
+
+---
+
+## Bacaan lanjutan
+
+- [[Panduan Izin Kerja] Langkah Pertama Bekerja Legal di Taiwan bagi Lulusan Luar Negeri dan Internasional (Proses Lengkap 2026)](/blog/id/posts/work-permit-guide/)
+- [Wajib Dibaca Mahasiswa Luar Negeri: Perbandingan 4 Platform Lowongan di Taiwan (Update 2026)](/blog/id/posts/job-search-platforms/)
+- [Waspada Penipuan Kerja di Taiwan: Modus yang Sering Muncul dan Cara Mengenalinya](/blog/id/posts/job-scam-warning/)

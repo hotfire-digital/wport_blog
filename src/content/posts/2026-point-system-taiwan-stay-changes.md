@@ -166,3 +166,11 @@ cover: "https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1
 1. [勞動部勞動力發展署：依僑外生留臺工作評點制申請](https://ezworktaiwan.wda.gov.tw/cp.aspx?n=2991AC80BCDA014A&s=AA9D36CA55662CED) — 評點項目、合格分數（70 分）及各項應備文件
 2. [國家發展委員會：僑外生留用相關政策說明](https://www.ndc.gov.tw/nc_14813_39973) — 2030 年留用僑外生目標與配套方向
 3. [教育部：僑生及港澳生人數概況統計](https://www.edu.tw/News_Content.aspx?n=829446EED325AD02&sms=26FB481681F7B203&s=212B2CF76078EBF4) — 各學年度僑外生就學人數統計
+
+---
+
+## 延伸閱讀
+
+- [【工作許可懶人包】僑外生在台灣合法工作的第一步（2026 完整流程）](/blog/posts/work-permit-guide/)
+- [評點計算機：算算看你現在幾分](https://wport.me/services/points-calculator)
+- [僑外生找工作必看：4 個台灣求職平台比較推薦（2026 最新）](/blog/posts/job-search-platforms/)

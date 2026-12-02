@@ -4,7 +4,7 @@ description: "Format CV perusahaan Taiwan berbeda dari luar negeri. Panduan ini 
 publishDate: 2026-07-23
 tags: ["僑外生", "求職面試", "留台工作"]
 featured: false
-cover: "https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/wport-blog/chinese-resume-tips-cover.jpg"
+cover: "https://res.cloudinary.com/dyebbsckc/image/upload/w_1200,h_630,c_fill,g_auto,f_auto,q_auto/wport-blog/activity-interview-resume-review.jpg"
 ---
 
 ![Pencari kerja yang sedang menyiapkan CV Mandarin](https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/wport-blog/chinese-resume-tips-cover.jpg)
@@ -73,3 +73,11 @@ Inti dari CV Mandarin bukan menerjemahkan isi ke bahasa Mandarin, melainkan meny
   <span>🗓 Lebih banyak sumber dan acara pencarian kerja: <a href="https://hypelink.app/organizers/@wport" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">hypelink.app/organizers/@wport →</a></span>
   <span>💼 Lowongan kerja di Taiwan: <a href="https://wport.me/" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">wport.me →</a></span>
 </div>
+
+---
+
+## Bacaan lanjutan
+
+- [CV Favorit Pemberi Kerja Taiwan: 5 Poin Wajib Diketahui Mahasiswa Luar Negeri (Plus Contoh)](/blog/id/posts/resume-tips/)
+- [Sudah Riset Sebelum Wawancara? Panduan Lengkap Budaya Wawancara Kerja Taiwan](/blog/id/posts/taiwan-interview-prep-guide/)
+- [5 Kesalahan Umum Mahasiswa Asing Saat Mencari Kerja di Taiwan](/blog/id/posts/job-search-mistakes/)

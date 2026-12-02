@@ -4,7 +4,7 @@ description: "Gặp một tin tuyển dụng thấy sai sai? Bài viết tổng 
 publishDate: 2026-08-19
 tags: ["僑外生", "求職面試", "留台工作"]
 featured: false
-cover: "https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1787888445/wport-blog/job-scam-warning-cover.jpg"
+cover: "https://res.cloudinary.com/dyebbsckc/image/upload/w_1200,h_630,c_fill,g_auto,f_auto,q_auto/v1790754821/8763f560-7eeb-4761-b3a7-e938691d6bf3_gr0bm3.png"
 ---
 
 ![Cẩn thận lừa đảo việc làm](https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1787888445/wport-blog/job-scam-warning-cover.jpg)
@@ -98,3 +98,11 @@ Gặp cơ hội nào khiến bạn thấy không ổn, hãy tin vào trực giá
   <span>💼 Tìm việc an toàn bắt đầu từ nền tảng hợp pháp: <a href="https://wport.me/" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">wport.me →</a></span>
   <span>🗓 Thông tin sự kiện tuyển dụng của WPORT: <a href="https://hypelink.app/organizers/@wport" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">hypelink.app/organizers/@wport →</a></span>
 </div>
+
+---
+
+## Đọc thêm
+
+- [Sinh viên hải ngoại cần biết: So sánh 4 nền tảng tìm việc tại Đài Loan (cập nhật 2026)](/blog/vi/posts/job-search-platforms/)
+- [[Cẩm nang giấy phép lao động] Bước đầu tiên để làm việc hợp pháp tại Đài Loan dành cho sinh viên hải ngoại và quốc tế (Quy trình đầy đủ 2026)](/blog/vi/posts/work-permit-guide/)
+- [5 sai lầm thường gặp của du học sinh khi tìm việc tại Đài Loan](/blog/vi/posts/job-search-mistakes/)

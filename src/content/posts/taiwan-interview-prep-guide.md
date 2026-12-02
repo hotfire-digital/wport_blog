@@ -100,3 +100,11 @@ cover: "https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1
   <span>🗓 更多求職活動資訊：<a href="https://hypelink.app/organizers/@wport" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">hypelink.app/organizers/@wport →</a></span>
   <span>💼 台灣在地職缺：<a href="https://wport.me/" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">wport.me →</a></span>
 </div>
+
+---
+
+## 延伸閱讀
+
+- [台灣企業面試常見問題與僑外生的回答策略](/blog/posts/taiwan-interview-tips/)
+- [僑外生的中文履歷怎麼寫？格式與重點全攻略](/blog/posts/chinese-resume-tips/)
+- [僑外生求職要小心！台灣工作詐騙常見手法與識別方式](/blog/posts/job-scam-warning/)

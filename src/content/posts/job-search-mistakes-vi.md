@@ -4,7 +4,7 @@ description: "Nhiều du học sinh vấp phải cùng những cái bẫy khi t�
 publishDate: 2026-07-23
 tags: ["僑外生", "求職面試", "留台工作"]
 featured: false
-cover: "https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/wport-blog/job-search-mistakes-cover.jpg"
+cover: "https://res.cloudinary.com/dyebbsckc/image/upload/w_1200,h_630,c_fill,g_auto,f_auto,q_auto/wport-blog/activity-job-seeker-consultation.jpg"
 ---
 
 ![Du học sinh đang tìm việc tại Đài Loan](https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/wport-blog/job-search-mistakes-cover.jpg)
@@ -35,7 +35,7 @@ Một CV tiếng Anh dài ba trang với ô ảnh để trống sẽ khiến doa
 
 Nhiều du học sinh sau khi nhận offer mới phát hiện việc xét duyệt giấy phép lao động cần thời gian, thậm chí không chắc bằng cấp của mình có đủ điều kiện hay không. Ngày vào làm bị lùi hết lần này đến lần khác, và đôi khi nhà tuyển dụng không chờ được nên bỏ cuộc.
 
-**Nên làm thế nào?** Hãy xác nhận điều kiện xin giấy phép lao động của bạn trước khi chính thức đi tìm việc. Bạn có thể tham khảo [quy trình xin giấy phép lao động](/blog/vi/posts/work-permit-apply/) và [hướng dẫn đầy đủ về giấy phép lao động](/blog/vi/posts/work-permit-guide/).
+**Nên làm thế nào?** Hãy xác nhận điều kiện xin giấy phép lao động của bạn trước khi chính thức đi tìm việc. Bạn có thể tham khảo [hướng dẫn đầy đủ về giấy phép lao động](/blog/vi/posts/work-permit-guide/).
 
 ---
 
@@ -67,3 +67,11 @@ Tránh được 5 sai lầm này, hiệu quả tìm việc của bạn sẽ cả
   <span>🗓 Thêm sự kiện và tài nguyên tìm việc: <a href="https://hypelink.app/organizers/@wport" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">hypelink.app/organizers/@wport →</a></span>
   <span>💼 Việc làm tại Đài Loan: <a href="https://wport.me/" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">wport.me →</a></span>
 </div>
+
+---
+
+## Đọc thêm
+
+- [[Cẩm nang giấy phép lao động] Bước đầu tiên để làm việc hợp pháp tại Đài Loan dành cho sinh viên hải ngoại và quốc tế (Quy trình đầy đủ 2026)](/blog/vi/posts/work-permit-guide/)
+- [Sinh viên hải ngoại cần biết: So sánh 4 nền tảng tìm việc tại Đài Loan (cập nhật 2026)](/blog/vi/posts/job-search-platforms/)
+- [Du học sinh tìm việc hãy cẩn thận! Các chiêu lừa đảo việc làm ở Đài Loan và cách nhận diện](/blog/vi/posts/job-scam-warning/)

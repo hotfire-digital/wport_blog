@@ -78,3 +78,11 @@ Nobody is born with a network. It accumulates gradually. For overseas students t
   <span>🗓 Latest WPORT events: <a href="https://hypelink.app/organizers/@wport" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">hypelink.app/organizers/@wport →</a></span>
   <span>💼 Jobs in Taiwan: <a href="https://wport.me/" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">wport.me →</a></span>
 </div>
+
+---
+
+## Further reading
+
+- [Must-Read for Overseas Students: 4 Taiwan Job Platforms Compared (2026 Update)](/blog/en/posts/job-search-platforms/)
+- [Common Interview Questions at Taiwanese Companies and How Overseas Students Should Answer](/blog/en/posts/taiwan-interview-tips/)
+- [2026 Point System Changes for Staying in Taiwan: How Overseas and International Graduates Should Plan Early](/blog/en/posts/2026-point-system-taiwan-stay-changes/)

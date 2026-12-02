@@ -55,3 +55,11 @@ WPORT akan terus menggelar acara serupa di berbagai kota di Taiwan, untuk memban
   <span>🗓 Info acara berikutnya: <a href="https://hypelink.app/organizers/@wport" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">hypelink.app/organizers/@wport →</a></span>
   <span>💼 Lowongan kerja di Taiwan: <a href="https://wport.me/" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">wport.me →</a></span>
 </div>
+
+---
+
+## Bacaan lanjutan
+
+- [Sesi info gratis: bekerja di Taiwan untuk mahasiswa internasional](https://wport.me/id-ID/services/student-briefing)
+- [Perubahan Sistem Poin 2026 untuk Tinggal di Taiwan: Cara Lulusan Luar Negeri dan Internasional Menyusun Strategi Lebih Awal](/blog/id/posts/2026-point-system-taiwan-stay-changes/)
+- [Kalkulator poin: cek skor Anda saat ini](https://wport.me/id-ID/services/points-calculator)
