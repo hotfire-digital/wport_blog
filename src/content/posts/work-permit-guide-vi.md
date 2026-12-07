@@ -47,7 +47,7 @@ Phải đồng thời đáp ứng các điều kiện sau:
 | Đối tượng | Thời gian |
 |------|------|
 | Hoa kiều sinh, sinh viên quốc tế | Tối đa 2 năm (1 năm + gia hạn 1 năm) |
-| Sinh viên Hồng Kông và Ma Cao | Tối đa 1 năm (6 tháng + gia hạn 6 tháng) |
+| Sinh viên Hồng Kông và Ma Cao | Tối đa 1 năm (6 tháng + gia hạn 6 tháng, theo giải thích của Hội đồng Phát triển Quốc gia) |
 
 ### Giai đoạn này có lợi gì?
 
@@ -233,4 +233,6 @@ Hiểu sớm, chuẩn bị sớm. Đó mới là nền tảng quan trọng nhấ
 
 - Luật Dịch vụ Việc làm (就業服務法), Điều 43: trừ khi luật có quy định khác, người nước ngoài không được làm việc tại Đài Loan nếu chưa được nhà tuyển dụng xin giấy phép. [Cơ sở dữ liệu pháp luật quốc gia](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0090001&flno=43)
 - Luật Tuyển dụng và Sử dụng Nhân tài Chuyên môn Nước ngoài (外國專業人才延攬及僱用法), Điều 12 (có hiệu lực từ ngày 1 tháng 1 năm 2026): người tốt nghiệp từ cao đẳng (associate degree) trở lên tại Đài Loan được làm việc mà không cần giấy phép lao động trong thời gian gia hạn cư trú được Sở Di trú Quốc gia chấp thuận. [Cơ sở dữ liệu pháp luật quốc gia](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030295&flno=12)
+- Quy định về lưu trú tạm thời, cư trú và thường trú của người nước ngoài (外國人停留居留及永久居留辦法), Điều 11: người nước ngoài đến Đài Loan học tập, sau khi tốt nghiệp có thể xin Sở Di trú Quốc gia gia hạn cư trú trước khi hết hạn cư trú. Mỗi lần gia hạn 1 năm, khi cần có thể gia hạn thêm 1 lần, tổng cộng tối đa 2 năm. [Cơ sở dữ liệu pháp luật quốc gia](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0080129&flno=11)
+- Luật Tuyển dụng và Sử dụng Nhân tài Chuyên môn Nước ngoài (外國專業人才延攬及僱用法), Điều 30: cư dân Hồng Kông hoặc Ma Cao làm công việc chuyên môn hoặc tìm việc tại Đài Loan được áp dụng tương tự Điều 12 và các quy định khác của Luật này. [Cơ sở dữ liệu pháp luật quốc gia](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030295&flno=30)
 - Tiêu chuẩn tư cách và thẩm tra đối với người nước ngoài làm các công việc theo khoản 1 đến khoản 6, mục 1, Điều 46 Luật Dịch vụ Việc làm (外國人從事就業服務法第四十六條第一項第一款至第六款工作資格及審查標準), Điều 5-1: du học sinh nước ngoài, Hoa kiều sinh và sinh viên gốc Hoa tốt nghiệp tại Đài Loan, đạt tổng điểm từ 70 trở lên được tuyển dụng làm công việc chuyên môn hoặc kỹ thuật (hệ thống điểm). [Cơ sở dữ liệu pháp luật quốc gia](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0090031&flno=5-1)

@@ -47,7 +47,7 @@ cover: "https://res.cloudinary.com/dyebbsckc/image/upload/w_1200,h_630,c_fill,g_
 | 身分 | 期間 |
 |------|------|
 | 僑生、外國學生 | 最長 2 年（1 年 + 延長 1 年）|
-| 港澳生 | 最長 1 年（6 個月 + 延長 6 個月）|
+| 港澳生 | 最長 1 年（6 個月 + 延長 6 個月，依國家發展委員會說明）|
 
 ### 這段期間有什麼好處？
 
@@ -233,4 +233,6 @@ cover: "https://res.cloudinary.com/dyebbsckc/image/upload/w_1200,h_630,c_fill,g_
 
 - 《就業服務法》第 43 條：除法律另有規定外，外國人未經雇主申請許可，不得在台灣工作。[全國法規資料庫](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0090001&flno=43)
 - 《外國專業人才延攬及僱用法》第 12 條（2026 年 1 月 1 日起施行）：在台灣取得副學士以上學位的應屆畢業生，經移民署許可延期居留期間在台工作，免申請工作許可。[全國法規資料庫](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030295&flno=12)
+- 《外國人停留居留及永久居留辦法》第 11 條：來臺就學的外國人畢業後，可在居留期限屆滿前向移民署申請延期居留，每次延期 1 年，必要時可再延 1 次，總延期最長 2 年。[全國法規資料庫](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0080129&flno=11)
+- 《外國專業人才延攬及僱用法》第 30 條：香港或澳門居民在臺灣從事專業工作或尋職，準用同法第 12 條等規定。[全國法規資料庫](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030295&flno=30)
 - 《外國人從事就業服務法第四十六條第一項第一款至第六款工作資格及審查標準》第 5-1 條：在台灣大學畢業的外國留學生、僑生或其他華裔學生，依附表累計點數滿 70 點，可受聘僱從事專門性或技術性工作（評點制）。[全國法規資料庫](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0090031&flno=5-1)

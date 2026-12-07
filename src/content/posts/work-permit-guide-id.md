@@ -47,7 +47,7 @@ Harus memenuhi semua kondisi berikut:
 | Status | Periode |
 |------|------|
 | Mahasiswa Tionghoa perantauan, mahasiswa internasional | Paling lama 2 tahun (1 tahun + perpanjangan 1 tahun) |
-| Mahasiswa Hong Kong dan Makau | Paling lama 1 tahun (6 bulan + perpanjangan 6 bulan) |
+| Mahasiswa Hong Kong dan Makau | Paling lama 1 tahun (6 bulan + perpanjangan 6 bulan, menurut penjelasan Dewan Pembangunan Nasional) |
 
 ### Apa manfaatnya selama periode ini?
 
@@ -233,4 +233,6 @@ Pahami lebih awal, siapkan lebih awal. Itulah fondasi terpenting bagi lulusan lu
 
 - Undang-Undang Layanan Ketenagakerjaan (就業服務法), Pasal 43: kecuali diatur lain oleh undang-undang, orang asing tidak boleh bekerja di Taiwan tanpa izin yang diajukan pemberi kerja. [Basis Data Peraturan Nasional](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0090001&flno=43)
 - Undang-Undang Perekrutan dan Ketenagakerjaan Profesional Asing (外國專業人才延攬及僱用法), Pasal 12 (berlaku sejak 1 Januari 2026): lulusan yang meraih gelar associate ke atas di Taiwan boleh bekerja tanpa izin kerja selama masa perpanjangan izin tinggal yang disetujui Badan Imigrasi Nasional. [Basis Data Peraturan Nasional](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030295&flno=12)
+- Peraturan tentang Kunjungan, Izin Tinggal, dan Izin Tinggal Tetap Orang Asing (外國人停留居留及永久居留辦法), Pasal 11: orang asing yang kuliah di Taiwan dapat mengajukan perpanjangan izin tinggal ke Badan Imigrasi Nasional setelah lulus, sebelum izin tinggalnya berakhir. Setiap perpanjangan 1 tahun, bila perlu dapat diperpanjang sekali lagi, paling lama 2 tahun. [Basis Data Peraturan Nasional](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0080129&flno=11)
+- Undang-Undang Perekrutan dan Ketenagakerjaan Profesional Asing (外國專業人才延攬及僱用法), Pasal 30: penduduk Hong Kong atau Makau yang melakukan pekerjaan profesional atau mencari kerja di Taiwan diberlakukan ketentuan Pasal 12 dan ketentuan lain dalam undang-undang tersebut secara mutatis mutandis. [Basis Data Peraturan Nasional](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030295&flno=30)
 - Standar Kualifikasi dan Peninjauan bagi Orang Asing yang Melakukan Pekerjaan menurut Pasal 46 Ayat 1 Butir 1 sampai 6 Undang-Undang Layanan Ketenagakerjaan (外國人從事就業服務法第四十六條第一項第一款至第六款工作資格及審查標準), Pasal 5-1: mahasiswa internasional, mahasiswa Tionghoa perantauan, dan mahasiswa keturunan Tionghoa yang lulus di Taiwan dengan total minimal 70 poin dapat dipekerjakan untuk pekerjaan khusus atau teknis (sistem poin). [Basis Data Peraturan Nasional](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0090031&flno=5-1)
