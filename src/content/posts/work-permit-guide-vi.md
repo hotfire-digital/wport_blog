@@ -31,22 +31,22 @@ Nhìn chung, mỗi lần cấp giấy phép lao động tối đa **3 năm**. Tr
 
 Đây là thay đổi chính sách đáng chú ý nhất năm 2026.
 
-Từ **ngày 1 tháng 1 năm 2026**, sinh viên hải ngoại đủ điều kiện sau tốt nghiệp có thể **làm việc mà không cần xin giấy phép lao động** trong một khoảng thời gian. Nhà tuyển dụng cũng không cần nộp đơn thêm.
+Theo Luật Tuyển dụng và Sử dụng Nhân tài Chuyên môn Nước ngoài, từ **ngày 1 tháng 1 năm 2026**, sinh viên hải ngoại đủ điều kiện sau tốt nghiệp có thể **làm việc mà không cần xin giấy phép lao động** trong một khoảng thời gian. Nhà tuyển dụng cũng không cần nộp đơn thêm.
 
 ### Điều kiện áp dụng
 
 Phải đồng thời đáp ứng các điều kiện sau:
 
 - Hoàn thành chương trình tại cao đẳng trở lên ở Đài Loan (associate degree trở lên)
-- Sau tốt nghiệp có được tư cách gia hạn cư trú
-- Là Hoa kiều sinh hoặc sinh viên từ đại lục Trung Quốc
-- Người tốt nghiệp trước 2026: phải trong vòng hai năm sau tốt nghiệp, và chưa từng có giấy phép lao động
+- Sau tốt nghiệp đã nộp đơn gia hạn cư trú lên Sở Di trú Quốc gia và được chấp thuận
+- Là Hoa kiều sinh, sinh viên quốc tế hoặc sinh viên Hồng Kông/Ma Cao
+- Hoa kiều sinh, sinh viên quốc tế và sinh viên Hồng Kông/Ma Cao tốt nghiệp trước 2026: phải trong vòng hai năm sau tốt nghiệp, và chưa từng có giấy phép lao động
 
 ### Thời gian làm việc miễn phép
 
 | Đối tượng | Thời gian |
 |------|------|
-| Hoa kiều sinh, sinh viên đại lục | Tối đa 2 năm (1 năm + gia hạn 1 năm) |
+| Hoa kiều sinh, sinh viên quốc tế | Tối đa 2 năm (1 năm + gia hạn 1 năm) |
 | Sinh viên Hồng Kông và Ma Cao | Tối đa 1 năm (6 tháng + gia hạn 6 tháng) |
 
 ### Giai đoạn này có lợi gì?
@@ -58,7 +58,7 @@ Phải đồng thời đáp ứng các điều kiện sau:
 
 ### Sau khi hết giai đoạn miễn phép thì sao?
 
-Khi hết hạn, nhà tuyển dụng phải trở lại quy định tuyển dụng cũ, xin lại giấy phép lao động, và các giới hạn loại công việc cũng như điều kiện tư cách nhà tuyển dụng sẽ áp dụng trở lại.
+Khi hết hạn, nhà tuyển dụng phải trở lại quy định tuyển dụng cũ, xin lại giấy phép lao động (theo hệ thống điểm, hoặc theo diện công việc chuyên môn hay kỹ thuật thông thường), và các giới hạn loại công việc cũng như điều kiện tư cách nhà tuyển dụng sẽ áp dụng trở lại.
 
 💡 Giấy cư trú cấp từ năm 2026 trở đi sẽ ghi trực tiếp “không cần xin giấy phép lao động” và ngày hết hạn, giúp nhà tuyển dụng xác nhận dễ hơn.
 

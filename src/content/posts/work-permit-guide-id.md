@@ -31,22 +31,22 @@ Secara umum, setiap izin kerja diterbitkan paling lama **3 tahun**. Sebelum habi
 
 Ini adalah perubahan kebijakan paling penting yang perlu diperhatikan di 2026.
 
-Mulai **1 Januari 2026**, mahasiswa luar negeri yang memenuhi syarat dapat **bekerja tanpa mengajukan izin kerja** untuk jangka waktu tertentu setelah lulus. Pemberi kerja juga tidak perlu mengajukan permohonan tambahan.
+Berdasarkan Undang-Undang Perekrutan dan Ketenagakerjaan Profesional Asing, mulai **1 Januari 2026**, mahasiswa luar negeri yang memenuhi syarat dapat **bekerja tanpa mengajukan izin kerja** untuk jangka waktu tertentu setelah lulus. Pemberi kerja juga tidak perlu mengajukan permohonan tambahan.
 
 ### Syarat kelayakan
 
 Harus memenuhi semua kondisi berikut:
 
 - Menyelesaikan studi di perguruan tinggi Taiwan (diploma associate ke atas)
-- Memperoleh kelayakan perpanjangan tinggal setelah lulus
-- Berstatus mahasiswa Tionghoa perantauan atau mahasiswa dari Tiongkok Daratan
-- Bagi yang lulus sebelum 2026: harus dalam dua tahun setelah lulus, dan belum pernah memiliki izin kerja
+- Setelah lulus, mengajukan perpanjangan izin tinggal ke Badan Imigrasi Nasional dan disetujui
+- Berstatus mahasiswa Tionghoa perantauan, mahasiswa internasional, atau mahasiswa Hong Kong/Makau
+- Bagi mahasiswa Tionghoa perantauan, mahasiswa internasional, dan mahasiswa Hong Kong/Makau yang lulus sebelum 2026: harus dalam dua tahun setelah lulus, dan belum pernah memiliki izin kerja
 
 ### Periode kerja bebas izin
 
 | Status | Periode |
 |------|------|
-| Mahasiswa Tionghoa perantauan, mahasiswa Tiongkok Daratan | Paling lama 2 tahun (1 tahun + perpanjangan 1 tahun) |
+| Mahasiswa Tionghoa perantauan, mahasiswa internasional | Paling lama 2 tahun (1 tahun + perpanjangan 1 tahun) |
 | Mahasiswa Hong Kong dan Makau | Paling lama 1 tahun (6 bulan + perpanjangan 6 bulan) |
 
 ### Apa manfaatnya selama periode ini?
@@ -58,7 +58,7 @@ Harus memenuhi semua kondisi berikut:
 
 ### Setelah periode bebas izin berakhir?
 
-Setelah masa berlaku habis, pemberi kerja harus kembali ke aturan perekrutan semula, mengajukan izin kerja lagi, dan batasan jenis pekerjaan serta syarat kualifikasi pemberi kerja berlaku kembali.
+Setelah masa berlaku habis, pemberi kerja harus kembali ke aturan perekrutan semula, mengajukan izin kerja lagi (melalui sistem poin, atau sebagai pekerjaan khusus atau teknis biasa), dan batasan jenis pekerjaan serta syarat kualifikasi pemberi kerja berlaku kembali.
 
 💡 Izin tinggal yang diterbitkan sejak 2026 akan langsung mencantumkan catatan “tidak perlu mengajukan izin kerja” beserta tanggal berakhirnya, sehingga lebih mudah diverifikasi pemberi kerja.
 

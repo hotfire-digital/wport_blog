@@ -31,22 +31,22 @@ In general, each work permit is issued for up to **3 years**. You can apply for 
 
 This is the most important policy change to watch in 2026.
 
-Starting **January 1, 2026**, eligible overseas students may **work without applying for a work permit** for a limited period after graduation. Employers also do not need to file an extra application.
+Under the Act for the Recruitment and Employment of Foreign Professionals, starting **January 1, 2026**, eligible overseas students may **work without applying for a work permit** for a limited period after graduation. Employers also do not need to file an extra application.
 
 ### Eligibility
 
 You must meet all of the following:
 
 - Completed studies at a Taiwan junior college or higher (associate degree or above)
-- Obtained extended residence eligibility after graduation
-- Status as an overseas Chinese student or Mainland Chinese student
-- For those who graduated before 2026: must be within two years after graduation, and must never have held a work permit before
+- Applied to the National Immigration Agency for an extension of residence after graduation and had it approved
+- Status as an overseas Chinese student, international student, or Hong Kong/Macau student
+- For overseas Chinese, international, and Hong Kong/Macau students who graduated before 2026: must be within two years after graduation, and must never have held a work permit before
 
 ### Permit-free work period
 
 | Status | Period |
 |------|------|
-| Overseas Chinese students, Mainland Chinese students | Up to 2 years (1 year + 1-year extension) |
+| Overseas Chinese students, international students | Up to 2 years (1 year + 1-year extension) |
 | Hong Kong and Macau students | Up to 1 year (6 months + 6-month extension) |
 
 ### What are the benefits during this period?
@@ -58,7 +58,7 @@ You must meet all of the following:
 
 ### What happens after the permit-free period ends?
 
-When the period expires, the employer must return to the original hiring rules, apply for a work permit again, and job-category limits and employer qualification thresholds apply once more.
+When the period expires, the employer must return to the original hiring rules, apply for a work permit again (through the point system, or as regular specialized or technical work), and job-category limits and employer qualification thresholds apply once more.
 
 💡 Residence permits issued from 2026 onward will note “work permit not required” and the expiry date directly on the card, making it easier for employers to verify.
 
