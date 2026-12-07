@@ -226,3 +226,11 @@ Pahami lebih awal, siapkan lebih awal. Itulah fondasi terpenting bagi lulusan lu
 - [Perubahan Sistem Poin 2026 untuk Tinggal di Taiwan: Cara Lulusan Luar Negeri dan Internasional Menyusun Strategi Lebih Awal](/blog/id/posts/2026-point-system-taiwan-stay-changes/)
 - [Kalkulator poin: cek skor Anda saat ini](https://wport.me/id-ID/services/points-calculator)
 - [5 Kesalahan Umum Mahasiswa Asing Saat Mencari Kerja di Taiwan](/blog/id/posts/job-search-mistakes/)
+
+---
+
+## Dasar hukum
+
+- Undang-Undang Layanan Ketenagakerjaan (就業服務法), Pasal 43: kecuali diatur lain oleh undang-undang, orang asing tidak boleh bekerja di Taiwan tanpa izin yang diajukan pemberi kerja. [Basis Data Peraturan Nasional](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0090001&flno=43)
+- Undang-Undang Perekrutan dan Ketenagakerjaan Profesional Asing (外國專業人才延攬及僱用法), Pasal 12 (berlaku sejak 1 Januari 2026): lulusan yang meraih gelar associate ke atas di Taiwan boleh bekerja tanpa izin kerja selama masa perpanjangan izin tinggal yang disetujui Badan Imigrasi Nasional. [Basis Data Peraturan Nasional](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030295&flno=12)
+- Standar Kualifikasi dan Peninjauan bagi Orang Asing yang Melakukan Pekerjaan menurut Pasal 46 Ayat 1 Butir 1 sampai 6 Undang-Undang Layanan Ketenagakerjaan (外國人從事就業服務法第四十六條第一項第一款至第六款工作資格及審查標準), Pasal 5-1: mahasiswa internasional, mahasiswa Tionghoa perantauan, dan mahasiswa keturunan Tionghoa yang lulus di Taiwan dengan total minimal 70 poin dapat dipekerjakan untuk pekerjaan khusus atau teknis (sistem poin). [Basis Data Peraturan Nasional](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0090031&flno=5-1)

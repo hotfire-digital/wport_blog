@@ -226,3 +226,11 @@ cover: "https://res.cloudinary.com/dyebbsckc/image/upload/w_1200,h_630,c_fill,g_
 - [2026 評點制留台變化：僑外生該怎麼提早布局](/blog/posts/2026-point-system-taiwan-stay-changes/)
 - [評點計算機：算算看你現在幾分](https://wport.me/services/points-calculator)
 - [僑外生在台灣找工作的 5 個常見誤區](/blog/posts/job-search-mistakes/)
+
+---
+
+## 法源依據
+
+- 《就業服務法》第 43 條：除法律另有規定外，外國人未經雇主申請許可，不得在台灣工作。[全國法規資料庫](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0090001&flno=43)
+- 《外國專業人才延攬及僱用法》第 12 條（2026 年 1 月 1 日起施行）：在台灣取得副學士以上學位的應屆畢業生，經移民署許可延期居留期間在台工作，免申請工作許可。[全國法規資料庫](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030295&flno=12)
+- 《外國人從事就業服務法第四十六條第一項第一款至第六款工作資格及審查標準》第 5-1 條：在台灣大學畢業的外國留學生、僑生或其他華裔學生，依附表累計點數滿 70 點，可受聘僱從事專門性或技術性工作（評點制）。[全國法規資料庫](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0090031&flno=5-1)

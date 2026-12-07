@@ -226,3 +226,11 @@ Learn early and prepare early. That is the most important foundation for oversea
 - [2026 Point System Changes for Staying in Taiwan: How Overseas and International Graduates Should Plan Early](/blog/en/posts/2026-point-system-taiwan-stay-changes/)
 - [Points calculator: check your current score](https://wport.me/en-US/services/points-calculator)
 - [5 Common Mistakes Overseas Students Make Job Hunting in Taiwan](/blog/en/posts/job-search-mistakes/)
+
+---
+
+## Legal basis
+
+- Employment Service Act (就業服務法), Article 43: unless otherwise provided by law, a foreigner may not work in Taiwan without a permit applied for by the employer. [Laws & Regulations Database](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0090001&flno=43)
+- Act for the Recruitment and Employment of Foreign Professionals (外國專業人才延攬及僱用法), Article 12 (in force from January 1, 2026): graduates who earned an associate degree or higher in Taiwan may work without a work permit during the extended residence approved by the National Immigration Agency. [Laws & Regulations Database](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030295&flno=12)
+- Qualifications and Criteria Standards for Foreigners Undertaking Work under Article 46, Paragraph 1, Subparagraphs 1 to 6 of the Employment Service Act (外國人從事就業服務法第四十六條第一項第一款至第六款工作資格及審查標準), Article 5-1: international, overseas Chinese, and ethnic Chinese students who graduated in Taiwan and score at least 70 points may be hired for specialized or technical work (the point system). [Laws & Regulations Database](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0090031&flno=5-1)
