@@ -102,3 +102,10 @@ cover: "https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1
 
 如果你正準備動手改履歷，我們也在 GitHub 開源了官方 AI Skill，搭配 Cursor 等 AI 工具，就能一步步幫你**撰寫履歷**、**針對職缺優化內容**，詳見 [wport-agents](https://github.com/hotfire-digital/wport-agents)。
 
+---
+
+## 延伸閱讀
+
+- [台灣雇主最愛看的履歷長這樣！僑外生必知 5 大重點（附範例）](/blog/posts/resume-tips/)
+- [僑外生的中文履歷怎麼寫？格式與重點全攻略](/blog/posts/chinese-resume-tips/)
+- [僑外生在台灣找工作的 5 個常見誤區](/blog/posts/job-search-mistakes/)

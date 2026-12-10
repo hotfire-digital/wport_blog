@@ -81,3 +81,11 @@ Nếu bạn muốn tiếp cận thêm nguồn nhân lực du học sinh tại Đ
   <span>🤝 Liên hệ hợp tác doanh nghiệp: <a href="https://wport.me/" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">wport.me →</a></span>
   <span>🗓 Sự kiện nhân tài của WPORT: <a href="https://hypelink.app/organizers/@wport" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">hypelink.app/organizers/@wport →</a></span>
 </div>
+
+---
+
+## Đọc thêm
+
+- [Hướng dẫn đầy đủ cho doanh nghiệp Đài Loan tuyển dụng du học sinh: quy trình, giấy phép lao động và câu hỏi thường gặp](/blog/vi/posts/hiring-overseas-students-guide/)
+- [Cần biết trước khi tuyển du học sinh: quy trình xin giấy phép lao động và nghĩa vụ của nhà tuyển dụng](/blog/vi/posts/employer-work-permit-guide/)
+- [Thay đổi hệ thống điểm 2026 để ở lại Đài Loan: Sinh viên hải ngoại và quốc tế nên bố trí sớm thế nào](/blog/vi/posts/2026-point-system-taiwan-stay-changes/)

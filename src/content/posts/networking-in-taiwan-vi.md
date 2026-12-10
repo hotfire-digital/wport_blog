@@ -78,3 +78,11 @@ Quan hệ không phải thứ sinh ra đã có, mà được tích lũy dần. V
   <span>🗓 Thông tin sự kiện mới nhất của WPORT: <a href="https://hypelink.app/organizers/@wport" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">hypelink.app/organizers/@wport →</a></span>
   <span>💼 Việc làm tại Đài Loan: <a href="https://wport.me/" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">wport.me →</a></span>
 </div>
+
+---
+
+## Đọc thêm
+
+- [Sinh viên hải ngoại cần biết: So sánh 4 nền tảng tìm việc tại Đài Loan (cập nhật 2026)](/blog/vi/posts/job-search-platforms/)
+- [Những câu hỏi phỏng vấn thường gặp tại doanh nghiệp Đài Loan và chiến lược trả lời cho du học sinh](/blog/vi/posts/taiwan-interview-tips/)
+- [Thay đổi hệ thống điểm 2026 để ở lại Đài Loan: Sinh viên hải ngoại và quốc tế nên bố trí sớm thế nào](/blog/vi/posts/2026-point-system-taiwan-stay-changes/)

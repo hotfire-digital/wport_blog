@@ -81,3 +81,11 @@ cover: "https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1
   <span>🤝 ติดต่อความร่วมมือ: <a href="https://wport.me/" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">wport.me →</a></span>
   <span>🗓 กิจกรรมและชุมชนบุคลากรของ WPORT: <a href="https://hypelink.app/organizers/@wport" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">hypelink.app/organizers/@wport →</a></span>
 </div>
+
+---
+
+## อ่านเพิ่มเติม
+
+- [ต้องรู้ก่อนรับสมัครนักศึกษาต่างชาติ: ขั้นตอนขอใบอนุญาตทำงานและหน้าที่ของนายจ้าง](/blog/th/posts/employer-work-permit-guide/)
+- [ทำไมบริษัทไต้หวันจำนวนมากขึ้นเรื่อย ๆ จึงเริ่มจ้างนักศึกษาต่างชาติ](/blog/th/posts/why-hire-overseas-students/)
+- [การเปลี่ยนแปลงระบบคะแนนปี 2026 เพื่ออยู่ไต้หวันต่อ: นักศึกษาต่างชาติและชาวจีนโพ้นทะเลควรวางแผนล่วงหน้าอย่างไร](/blog/th/posts/2026-point-system-taiwan-stay-changes/)

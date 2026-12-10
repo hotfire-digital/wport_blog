@@ -27,11 +27,25 @@ const lastmodByUrl = buildLastmodMap();
 // zh-TW hubs and only exist to serve readers who already switched language.
 const TRANSLATED_URL = /\/blog\/(en|id|vi|th)\/(posts|tags|topics)\//;
 
+// Posts merged into another post (2026-12): the old slug was competing with
+// the surviving one for the same queries. Every locale keeps its own redirect
+// so readers stay in their language.
+const MERGED_POSTS = {
+  "work-permit-apply": "work-permit-guide",
+  "taiwan-resume-5-tips": "resume-tips",
+};
+const mergedPostRedirects = Object.fromEntries(
+  Object.entries(MERGED_POSTS).flatMap(([from, to]) =>
+    ["", "/en", "/id", "/vi", "/th"].map((prefix) => [`${prefix}/posts/${from}`, `/blog${prefix}/posts/${to}/`])
+  )
+);
+
 // https://astro.build/config
 export default defineConfig({
   output: "static",
   site: "https://wport.me",
   base: "/blog",
+  redirects: mergedPostRedirects,
   integrations: [
     react(),
     sitemap({

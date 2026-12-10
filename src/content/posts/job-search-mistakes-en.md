@@ -4,7 +4,7 @@ description: "Many overseas students fall into the same traps when job hunting i
 publishDate: 2026-07-23
 tags: ["僑外生", "求職面試", "留台工作"]
 featured: false
-cover: "https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/wport-blog/job-search-mistakes-cover.jpg"
+cover: "https://res.cloudinary.com/dyebbsckc/image/upload/w_1200,h_630,c_fill,g_auto,f_auto,q_auto/wport-blog/activity-job-seeker-consultation.jpg"
 ---
 
 ![An overseas student job hunting in Taiwan](https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/wport-blog/job-search-mistakes-cover.jpg)
@@ -35,7 +35,7 @@ A three-page English resume with an empty photo field tells a Taiwanese employer
 
 Many overseas students only discover after receiving an offer that work permit review takes time, or that they are not certain their degree meets the eligibility criteria. Start dates slip again and again, and sometimes the employer gives up waiting.
 
-**What to do instead:** confirm your work permit eligibility before you start applying in earnest. See [the work permit application process](/blog/en/posts/work-permit-apply/) and [the complete work permit guide](/blog/en/posts/work-permit-guide/).
+**What to do instead:** confirm your work permit eligibility before you start applying in earnest. See [the complete work permit guide](/blog/en/posts/work-permit-guide/).
 
 ---
 
@@ -67,3 +67,11 @@ Avoid these five mistakes and your job search will get noticeably more efficient
   <span>🗓 More events and job search resources: <a href="https://hypelink.app/organizers/@wport" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">hypelink.app/organizers/@wport →</a></span>
   <span>💼 Jobs in Taiwan: <a href="https://wport.me/" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">wport.me →</a></span>
 </div>
+
+---
+
+## Further reading
+
+- [[Work Permit Starter Guide] The First Step to Working Legally in Taiwan for Overseas and International Graduates (Full 2026 Process)](/blog/en/posts/work-permit-guide/)
+- [Must-Read for Overseas Students: 4 Taiwan Job Platforms Compared (2026 Update)](/blog/en/posts/job-search-platforms/)
+- [Job Scams in Taiwan: How They Work and How to Spot Them](/blog/en/posts/job-scam-warning/)

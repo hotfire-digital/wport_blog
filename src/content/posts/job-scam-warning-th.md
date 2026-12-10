@@ -4,7 +4,7 @@ description: "เจอประกาศงานที่รู้สึกแ
 publishDate: 2026-08-19
 tags: ["僑外生", "求職面試", "留台工作"]
 featured: false
-cover: "https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1787888445/wport-blog/job-scam-warning-cover.jpg"
+cover: "https://res.cloudinary.com/dyebbsckc/image/upload/w_1200,h_630,c_fill,g_auto,f_auto,q_auto/v1790754821/8763f560-7eeb-4761-b3a7-e938691d6bf3_gr0bm3.png"
 ---
 
 ![ระวังกลโกงเรื่องงาน](https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1787888445/wport-blog/job-scam-warning-cover.jpg)
@@ -98,3 +98,11 @@ cover: "https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1
   <span>💼 หางานอย่างปลอดภัยเริ่มจากแพลตฟอร์มที่ถูกกฎหมาย: <a href="https://wport.me/" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">wport.me →</a></span>
   <span>🗓 ข้อมูลกิจกรรมหางานของ WPORT: <a href="https://hypelink.app/organizers/@wport" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">hypelink.app/organizers/@wport →</a></span>
 </div>
+
+---
+
+## อ่านเพิ่มเติม
+
+- [นักศึกษาต่างชาติต้องอ่าน: เปรียบเทียบ 4 แพลตฟอร์มหางานในไต้หวัน (อัปเดต 2026)](/blog/th/posts/job-search-platforms/)
+- [[คู่มือใบอนุญาตทำงาน] ก้าวแรกสู่การทำงานถูกกฎหมายในไต้หวันสำหรับนักศึกษาต่างชาติและชาวจีนโพ้นทะเล (กระบวนการครบปี 2026)](/blog/th/posts/work-permit-guide/)
+- [5 ความเข้าใจผิดที่นักศึกษาต่างชาติมักเจอเวลาหางานในไต้หวัน](/blog/th/posts/job-search-mistakes/)

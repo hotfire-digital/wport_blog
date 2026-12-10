@@ -4,7 +4,7 @@ description: "นักศึกษาต่างชาติจำนวนม
 publishDate: 2026-07-23
 tags: ["僑外生", "求職面試", "留台工作"]
 featured: false
-cover: "https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/wport-blog/job-search-mistakes-cover.jpg"
+cover: "https://res.cloudinary.com/dyebbsckc/image/upload/w_1200,h_630,c_fill,g_auto,f_auto,q_auto/wport-blog/activity-job-seeker-consultation.jpg"
 ---
 
 ![นักศึกษาต่างชาติที่กำลังหางานในไต้หวัน](https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/wport-blog/job-search-mistakes-cover.jpg)
@@ -35,7 +35,7 @@ cover: "https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1
 
 นักศึกษาต่างชาติหลายคนเพิ่งรู้หลังได้รับ offer ว่าการพิจารณาใบอนุญาตทำงานต้องใช้เวลา หรือกระทั่งไม่แน่ใจว่าวุฒิของตัวเองเข้าเกณฑ์หรือไม่ ทำให้วันเริ่มงานเลื่อนแล้วเลื่อนอีก และบางครั้งนายจ้างก็รอไม่ไหวจนยกเลิก
 
-**ควรทำอย่างไร** ยืนยันคุณสมบัติในการขอใบอนุญาตทำงานของคุณก่อนจะเริ่มหางานอย่างจริงจัง ดูได้ที่ [คู่มือขั้นตอนขอใบอนุญาตทำงาน](/blog/th/posts/work-permit-apply/) และ [คู่มือใบอนุญาตทำงานฉบับสมบูรณ์](/blog/th/posts/work-permit-guide/)
+**ควรทำอย่างไร** ยืนยันคุณสมบัติในการขอใบอนุญาตทำงานของคุณก่อนจะเริ่มหางานอย่างจริงจัง ดูได้ที่ [คู่มือใบอนุญาตทำงานฉบับสมบูรณ์](/blog/th/posts/work-permit-guide/)
 
 ---
 
@@ -67,3 +67,11 @@ cover: "https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1
   <span>🗓 กิจกรรมและแหล่งข้อมูลหางานเพิ่มเติม: <a href="https://hypelink.app/organizers/@wport" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">hypelink.app/organizers/@wport →</a></span>
   <span>💼 งานในไต้หวัน: <a href="https://wport.me/" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">wport.me →</a></span>
 </div>
+
+---
+
+## อ่านเพิ่มเติม
+
+- [[คู่มือใบอนุญาตทำงาน] ก้าวแรกสู่การทำงานถูกกฎหมายในไต้หวันสำหรับนักศึกษาต่างชาติและชาวจีนโพ้นทะเล (กระบวนการครบปี 2026)](/blog/th/posts/work-permit-guide/)
+- [นักศึกษาต่างชาติต้องอ่าน: เปรียบเทียบ 4 แพลตฟอร์มหางานในไต้หวัน (อัปเดต 2026)](/blog/th/posts/job-search-platforms/)
+- [นักศึกษาต่างชาติหางานต้องระวัง! กลโกงงานในไต้หวันและวิธีสังเกต](/blog/th/posts/job-scam-warning/)

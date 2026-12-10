@@ -166,3 +166,11 @@ Phần chính sách và điểm số trong bài chủ yếu tham chiếu các t�
 1. [Cục Phát triển Lực lượng Lao động, Bộ Lao động: Nộp hồ sơ theo hệ thống điểm để sinh viên hải ngoại và quốc tế ở lại làm việc tại Đài Loan](https://ezworktaiwan.wda.gov.tw/cp.aspx?n=2991AC80BCDA014A&s=AA9D36CA55662CED) — hạng mục điểm, điểm đạt (70) và giấy tờ cần chuẩn bị
 2. [Hội đồng Phát triển Quốc gia: Giải thích chính sách giữ chân sinh viên hải ngoại và quốc tế](https://www.ndc.gov.tw/nc_14813_39973) — mục tiêu giữ chân năm 2030 và hướng hỗ trợ
 3. [Bộ Giáo dục: Thống kê tổng quan số sinh viên Hoa kiều và Hồng Kông/Ma Cao](https://www.edu.tw/News_Content.aspx?n=829446EED325AD02&sms=26FB481681F7B203&s=212B2CF76078EBF4) — thống kê số người theo từng niên học
+
+---
+
+## Đọc thêm
+
+- [[Cẩm nang giấy phép lao động] Bước đầu tiên để làm việc hợp pháp tại Đài Loan dành cho sinh viên hải ngoại và quốc tế (Quy trình đầy đủ 2026)](/blog/vi/posts/work-permit-guide/)
+- [Công cụ tính điểm: xem bạn đang được bao nhiêu điểm](https://wport.me/vi-VN/services/points-calculator)
+- [Sinh viên hải ngoại cần biết: So sánh 4 nền tảng tìm việc tại Đài Loan (cập nhật 2026)](/blog/vi/posts/job-search-platforms/)

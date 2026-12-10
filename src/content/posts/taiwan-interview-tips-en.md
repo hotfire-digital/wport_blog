@@ -77,3 +77,11 @@ Preparing for an interview is not about memorizing answers. It is about organizi
   <span>🗓 More job search events: <a href="https://hypelink.app/organizers/@wport" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">hypelink.app/organizers/@wport →</a></span>
   <span>💼 Jobs in Taiwan: <a href="https://wport.me/" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">wport.me →</a></span>
 </div>
+
+---
+
+## Further reading
+
+- [Did You Do Your Homework? A Complete Guide to Taiwanese Interview Culture](/blog/en/posts/taiwan-interview-prep-guide/)
+- [The Resume Taiwan Employers Prefer: 5 Must-Know Tips for Overseas Students (With Examples)](/blog/en/posts/resume-tips/)
+- [How Overseas Students Can Build a Professional Network in Taiwan: Online and Offline](/blog/en/posts/networking-in-taiwan/)

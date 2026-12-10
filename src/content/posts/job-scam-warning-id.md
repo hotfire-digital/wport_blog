@@ -4,7 +4,7 @@ description: "Menemukan lowongan yang terasa janggal? Artikel ini merangkum modu
 publishDate: 2026-08-19
 tags: ["僑外生", "求職面試", "留台工作"]
 featured: false
-cover: "https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1787888445/wport-blog/job-scam-warning-cover.jpg"
+cover: "https://res.cloudinary.com/dyebbsckc/image/upload/w_1200,h_630,c_fill,g_auto,f_auto,q_auto/v1790754821/8763f560-7eeb-4761-b3a7-e938691d6bf3_gr0bm3.png"
 ---
 
 ![Hati-hati penipuan lowongan kerja](https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1787888445/wport-blog/job-scam-warning-cover.jpg)
@@ -98,3 +98,11 @@ Kalau ada peluang yang membuat Anda merasa janggal, percayai firasat itu dan per
   <span>💼 Cari kerja dengan aman lewat platform resmi: <a href="https://wport.me/" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">wport.me →</a></span>
   <span>🗓 Info acara karier WPORT: <a href="https://hypelink.app/organizers/@wport" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">hypelink.app/organizers/@wport →</a></span>
 </div>
+
+---
+
+## Bacaan lanjutan
+
+- [Wajib Dibaca Mahasiswa Luar Negeri: Perbandingan 4 Platform Lowongan di Taiwan (Update 2026)](/blog/id/posts/job-search-platforms/)
+- [[Panduan Izin Kerja] Langkah Pertama Bekerja Legal di Taiwan bagi Lulusan Luar Negeri dan Internasional (Proses Lengkap 2026)](/blog/id/posts/work-permit-guide/)
+- [5 Kesalahan Umum Mahasiswa Asing Saat Mencari Kerja di Taiwan](/blog/id/posts/job-search-mistakes/)

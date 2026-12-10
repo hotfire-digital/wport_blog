@@ -4,7 +4,7 @@ description: "Come across a listing that felt off? Here are the job scams most c
 publishDate: 2026-08-19
 tags: ["僑外生", "求職面試", "留台工作"]
 featured: false
-cover: "https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1787888445/wport-blog/job-scam-warning-cover.jpg"
+cover: "https://res.cloudinary.com/dyebbsckc/image/upload/w_1200,h_630,c_fill,g_auto,f_auto,q_auto/v1790754821/8763f560-7eeb-4761-b3a7-e938691d6bf3_gr0bm3.png"
 ---
 
 ![Watch out for job scams](https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1787888445/wport-blog/job-scam-warning-cover.jpg)
@@ -98,3 +98,11 @@ If an opportunity feels wrong, trust that instinct and check it out before you c
   <span>💼 A safe job search starts on a legitimate platform: <a href="https://wport.me/" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">wport.me →</a></span>
   <span>🗓 WPORT job-hunting events: <a href="https://hypelink.app/organizers/@wport" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">hypelink.app/organizers/@wport →</a></span>
 </div>
+
+---
+
+## Further reading
+
+- [Must-Read for Overseas Students: 4 Taiwan Job Platforms Compared (2026 Update)](/blog/en/posts/job-search-platforms/)
+- [[Work Permit Starter Guide] The First Step to Working Legally in Taiwan for Overseas and International Graduates (Full 2026 Process)](/blog/en/posts/work-permit-guide/)
+- [5 Common Mistakes Overseas Students Make Job Hunting in Taiwan](/blog/en/posts/job-search-mistakes/)

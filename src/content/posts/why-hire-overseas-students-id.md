@@ -81,3 +81,11 @@ Kalau Anda ingin menjangkau lebih banyak talenta mahasiswa asing di Taiwan, sila
   <span>🤝 Konsultasi kerja sama perusahaan: <a href="https://wport.me/" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">wport.me →</a></span>
   <span>🗓 Acara talenta WPORT: <a href="https://hypelink.app/organizers/@wport" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">hypelink.app/organizers/@wport →</a></span>
 </div>
+
+---
+
+## Bacaan lanjutan
+
+- [Panduan Lengkap Perusahaan Taiwan Merekrut Mahasiswa Asing: Proses, Izin Kerja, dan Pertanyaan Umum](/blog/id/posts/hiring-overseas-students-guide/)
+- [Wajib Tahu Sebelum Merekrut Mahasiswa Asing: Proses Izin Kerja dan Kewajiban Pemberi Kerja](/blog/id/posts/employer-work-permit-guide/)
+- [Perubahan Sistem Poin 2026 untuk Tinggal di Taiwan: Cara Lulusan Luar Negeri dan Internasional Menyusun Strategi Lebih Awal](/blog/id/posts/2026-point-system-taiwan-stay-changes/)

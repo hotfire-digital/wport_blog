@@ -101,3 +101,11 @@ Chúng tôi khuyến nghị mạnh: **hãy bắt đầu xây hồ sơ CV từ n�
 Hội chợ tại Hsing Wu một lần nữa khẳng định điều này: sinh viên hải ngoại không thiếu trải nghiệm. Điều thiếu là **dịch trải nghiệm thành ngôn ngữ nhà tuyển dụng hiểu được**. Bốn điểm mù nhìn có vẻ rời rạc, nhưng cốt lõi chỉ là một câu: **làm cho giá trị của bạn “có thể nhìn thấy và có thể kiểm chứng.”**
 
 Nếu bạn đang chuẩn bị chỉnh CV, chúng tôi cũng đã mã nguồn mở AI Skill chính thức trên GitHub. Kết hợp công cụ AI như Cursor, skill này có thể từng bước giúp bạn **viết CV** và **tối ưu nội dung theo vị trí**. Xem [wport-agents](https://github.com/hotfire-digital/wport-agents).
+
+---
+
+## Đọc thêm
+
+- [CV mà nhà tuyển dụng Đài Loan thích nhất: 5 điểm sinh viên hải ngoại cần biết (kèm ví dụ)](/blog/vi/posts/resume-tips/)
+- [Cách viết CV tiếng Trung tại Đài Loan: Định dạng và những điểm quan trọng](/blog/vi/posts/chinese-resume-tips/)
+- [5 sai lầm thường gặp của du học sinh khi tìm việc tại Đài Loan](/blog/vi/posts/job-search-mistakes/)

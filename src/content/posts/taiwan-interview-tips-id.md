@@ -77,3 +77,11 @@ Persiapan wawancara bukan menghafal jawaban, melainkan merapikan pengalaman Anda
   <span>🗓 Informasi acara pencarian kerja lainnya: <a href="https://hypelink.app/organizers/@wport" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">hypelink.app/organizers/@wport →</a></span>
   <span>💼 Lowongan kerja di Taiwan: <a href="https://wport.me/" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">wport.me →</a></span>
 </div>
+
+---
+
+## Bacaan lanjutan
+
+- [Sudah Riset Sebelum Wawancara? Panduan Lengkap Budaya Wawancara Kerja Taiwan](/blog/id/posts/taiwan-interview-prep-guide/)
+- [CV Favorit Pemberi Kerja Taiwan: 5 Poin Wajib Diketahui Mahasiswa Luar Negeri (Plus Contoh)](/blog/id/posts/resume-tips/)
+- [Cara Mahasiswa Asing Membangun Jaringan Profesional di Taiwan: dari Online sampai Offline](/blog/id/posts/networking-in-taiwan/)

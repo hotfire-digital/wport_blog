@@ -4,7 +4,7 @@ description: "Before working in Taiwan, overseas and international graduates mus
 publishDate: 2026-06-10
 tags: ["僑外生", "留台工作"]
 featured: false
-cover: "https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/wport-blog/jobseeker-outside-office.jpg"
+cover: "https://res.cloudinary.com/dyebbsckc/image/upload/w_1200,h_630,c_fill,g_auto,f_auto,q_auto/wport-blog/activity-wport-overseas-students-intro.jpg"
 ---
 
 Just graduated and want to stay in Taiwan to work?
@@ -24,6 +24,43 @@ Under Taiwan's Employment Service Act, foreigners must hold a work permit to leg
 Only after you obtain a work permit can you use it to apply for a residence visa and complete the full process.
 
 In general, each work permit is issued for up to **3 years**. You can apply for extension before it expires, with no limit on the number of extensions. If you qualify as a "foreign special professional," each issuance can last up to **5 years**.
+
+---
+
+## 2026 new rule: a “permit-free” period after graduation
+
+This is the most important policy change to watch in 2026.
+
+Under the Act for the Recruitment and Employment of Foreign Professionals, starting **January 1, 2026**, eligible overseas students may **work without applying for a work permit** for a limited period after graduation. Employers also do not need to file an extra application.
+
+### Eligibility
+
+You must meet all of the following:
+
+- Completed studies at a Taiwan junior college or higher (associate degree or above)
+- Applied to the National Immigration Agency for an extension of residence after graduation and had it approved
+- Status as an overseas Chinese student, international student, or Hong Kong/Macau student
+- For overseas Chinese, international, and Hong Kong/Macau students who graduated before 2026: must be within two years after graduation, and must never have held a work permit before
+
+### Permit-free work period
+
+| Status | Period |
+|------|------|
+| Overseas Chinese students, international students | Up to 2 years (1 year + 1-year extension) |
+| Hong Kong and Macau students | Up to 1 year (6 months + 6-month extension, per the National Development Council) |
+
+### What are the benefits during this period?
+
+- Employers **do not need** to apply for a separate work permit
+- **No job-category restriction**. You do not necessarily have to take “specialized or technical work”
+- Full-time, part-time, or project-based work are all possible
+- The usual foreign-employee minimum salary threshold **does not apply** (you only need to meet the basic wage of NT$29,500)
+
+### What happens after the permit-free period ends?
+
+When the period expires, the employer must return to the original hiring rules, apply for a work permit again (through the point system, or as regular specialized or technical work), and job-category limits and employer qualification thresholds apply once more.
+
+💡 Residence permits issued from 2026 onward will note “work permit not required” and the expiry date directly on the card, making it easier for employers to verify.
 
 ---
 
@@ -143,6 +180,14 @@ The following cases do not require a separate work permit by law:
 
 In most cases, the employer must apply. However, the following may apply directly to the Ministry of Labor: approved refugees with residence, permanent residents, and those living with a Taiwanese parent. You can also apply directly for an Employment Gold Card, which is jointly reviewed by the Ministry of Labor.
 
+**Q: Do part-time jobs also need a work permit?**
+
+Yes. As long as there is pay, any form of work needs a work permit (or must fall within the permit-free period).
+
+**Q: Do I qualify for the 2026 permit-free rule?**
+
+It mainly depends on two things: whether you graduated from a Taiwan junior college or higher, and whether you obtained extended residence eligibility after graduation. If you are unsure, check your situation with WPORT.
+
 ---
 
 ## Prefer a summary? This table has you covered
@@ -162,7 +207,7 @@ In most cases, the employer must apply. However, the following may apply directl
 
 The rules for overseas Chinese students, international students, and Hong Kong/Macau students are not identical. Not every case is handled the same way.
 
-If you are unsure whether you can apply, or you want employers who already have experience hiring foreign talent, visit [WPORT Career Hub](https://wport.me). We can help verify your eligibility and match you with suitable roles.
+If you are unsure whether you qualify, try the [points calculator](https://wport.me/en-US/services/points-calculator) to see your current score, or browse [WPORT Career Hub](https://wport.me/en-US) for employers that are open to hiring international talent.
 
 ---
 
@@ -173,3 +218,21 @@ Getting a work permit is not extremely hard, but the details matter.
 The most common tragedy is finding a job first, then discovering the permit was never sorted out, delaying your start date, or leaving a bad impression with the employer.
 
 Learn early and prepare early. That is the most important foundation for overseas and international graduates job hunting in Taiwan. Understand the rules, and you can move steadily and go further.
+
+---
+
+## Further reading
+
+- [2026 Point System Changes for Staying in Taiwan: How Overseas and International Graduates Should Plan Early](/blog/en/posts/2026-point-system-taiwan-stay-changes/)
+- [Points calculator: check your current score](https://wport.me/en-US/services/points-calculator)
+- [5 Common Mistakes Overseas Students Make Job Hunting in Taiwan](/blog/en/posts/job-search-mistakes/)
+
+---
+
+## Legal basis
+
+- Employment Service Act (就業服務法), Article 43: unless otherwise provided by law, a foreigner may not work in Taiwan without a permit applied for by the employer. [Laws & Regulations Database](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0090001&flno=43)
+- Act for the Recruitment and Employment of Foreign Professionals (外國專業人才延攬及僱用法), Article 12 (in force from January 1, 2026): graduates who earned an associate degree or higher in Taiwan may work without a work permit during the extended residence approved by the National Immigration Agency. [Laws & Regulations Database](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030295&flno=12)
+- Regulations Governing Visiting, Residence, and Permanent Residence of Aliens (外國人停留居留及永久居留辦法), Article 11: foreigners who studied in Taiwan may apply to the National Immigration Agency for extended residence after graduation, before their residence expires. Each extension is 1 year, may be renewed once if necessary, for a maximum of 2 years in total. [Laws & Regulations Database](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0080129&flno=11)
+- Act for the Recruitment and Employment of Foreign Professionals (外國專業人才延攬及僱用法), Article 30: Hong Kong and Macau residents doing professional work or job hunting in Taiwan are covered by Article 12 and other provisions of the Act, mutatis mutandis. [Laws & Regulations Database](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030295&flno=30)
+- Qualifications and Criteria Standards for Foreigners Undertaking Work under Article 46, Paragraph 1, Subparagraphs 1 to 6 of the Employment Service Act (外國人從事就業服務法第四十六條第一項第一款至第六款工作資格及審查標準), Article 5-1: international, overseas Chinese, and ethnic Chinese students who graduated in Taiwan and score at least 70 points may be hired for specialized or technical work (the point system). [Laws & Regulations Database](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0090031&flno=5-1)

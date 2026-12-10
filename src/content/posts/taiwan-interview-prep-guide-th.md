@@ -101,3 +101,11 @@ cover: "https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1
   <span>🗓 ข้อมูลกิจกรรมหางานเพิ่มเติม: <a href="https://hypelink.app/organizers/@wport" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">hypelink.app/organizers/@wport →</a></span>
   <span>💼 งานในไต้หวัน: <a href="https://wport.me/" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">wport.me →</a></span>
 </div>
+
+---
+
+## อ่านเพิ่มเติม
+
+- [คำถามสัมภาษณ์ที่พบบ่อยในบริษัทไต้หวันและกลยุทธ์การตอบสำหรับนักศึกษาต่างชาติ](/blog/th/posts/taiwan-interview-tips/)
+- [วิธีเขียนเรซูเม่ภาษาจีนในไต้หวัน: รูปแบบและจุดสำคัญทั้งหมด](/blog/th/posts/chinese-resume-tips/)
+- [นักศึกษาต่างชาติหางานต้องระวัง! กลโกงงานในไต้หวันและวิธีสังเกต](/blog/th/posts/job-scam-warning/)

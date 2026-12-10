@@ -81,3 +81,11 @@ If you would like a more direct route to suitable overseas student talent, get i
   <span>🤝 Partnership enquiries: <a href="https://wport.me/" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">wport.me →</a></span>
   <span>🗓 WPORT events and talent community: <a href="https://hypelink.app/organizers/@wport" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">hypelink.app/organizers/@wport →</a></span>
 </div>
+
+---
+
+## Further reading
+
+- [Before You Hire an Overseas Student: Work Permit Process and Employer Obligations](/blog/en/posts/employer-work-permit-guide/)
+- [Why Are More Taiwanese Companies Hiring Overseas Students?](/blog/en/posts/why-hire-overseas-students/)
+- [2026 Point System Changes for Staying in Taiwan: How Overseas and International Graduates Should Plan Early](/blog/en/posts/2026-point-system-taiwan-stay-changes/)

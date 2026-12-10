@@ -60,9 +60,17 @@ draft: true
 
 實際配分與認定方式以勞動部最新公告為準，建議在申請前透過雇主或 WPORT 確認最新版本。
 
-想了解更多工作許可流程，可以參考 [工作許可懶人包](/blog/posts/work-permit-guide/) 和 [2026 新制：畢業後 2 年免工作許可](/blog/posts/wport-2026-free-work/)。
+想了解更多工作許可流程，可以參考 [工作許可懶人包](/blog/posts/work-permit-guide/) 和 [2026 新制：畢業後最長 2 年（港澳生 1 年）免工作許可](/blog/posts/wport-2026-free-work/)。
 
 <div style="display:flex; flex-direction:column; gap:5px; margin-top:16px; font-size:15px;">
   <span>💼 找外籍友善雇主：<a href="https://wport.me/" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">wport.me →</a></span>
   <span>🗓 WPORT 求職活動：<a href="https://hypelink.app/organizers/@wport" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">hypelink.app/organizers/@wport →</a></span>
 </div>
+
+---
+
+## 法源依據
+
+- 《外國人從事就業服務法第四十六條第一項第一款至第六款工作資格及審查標準》第 5-1 條：在台灣大學畢業的外國留學生、僑生或其他華裔學生，依附表累計點數滿 70 點，可受聘僱從事專門性或技術性工作（評點制）。[全國法規資料庫](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0090031&flno=5-1)
+- 《外國人停留居留及永久居留辦法》第 11 條：來臺就學的外國人畢業後，可在居留期限屆滿前向移民署申請延期居留，每次延期 1 年，必要時可再延 1 次，總延期最長 2 年。[全國法規資料庫](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0080129&flno=11)
+- 《外國專業人才延攬及僱用法》第 30 條：香港或澳門居民在臺灣從事專業工作或尋職，準用同法第 12 條等規定。[全國法規資料庫](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030295&flno=30)

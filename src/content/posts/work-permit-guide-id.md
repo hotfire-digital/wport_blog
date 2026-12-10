@@ -4,7 +4,7 @@ description: "Sebelum bekerja di Taiwan, lulusan luar negeri dan internasional w
 publishDate: 2026-06-10
 tags: ["僑外生", "留台工作"]
 featured: false
-cover: "https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/wport-blog/jobseeker-outside-office.jpg"
+cover: "https://res.cloudinary.com/dyebbsckc/image/upload/w_1200,h_630,c_fill,g_auto,f_auto,q_auto/wport-blog/activity-wport-overseas-students-intro.jpg"
 ---
 
 Baru lulus dan ingin tetap bekerja di Taiwan?
@@ -24,6 +24,43 @@ Menurut Undang-Undang Layanan Ketenagakerjaan Taiwan, warga asing yang melakukan
 Setelah izin kerja didapat, barulah Anda bisa menggunakannya untuk mengajukan visa tinggal, dan seluruh proses baru dianggap selesai.
 
 Secara umum, setiap izin kerja diterbitkan paling lama **3 tahun**. Sebelum habis masa berlakunya, Anda bisa mengajukan perpanjangan tanpa batas jumlah perpanjangan. Jika Anda memenuhi kualifikasi "tenaga profesional asing khusus," masa berlaku tiap penerbitan bisa sampai **5 tahun**.
+
+---
+
+## Aturan baru 2026: ada periode “bebas izin kerja” setelah lulus
+
+Ini adalah perubahan kebijakan paling penting yang perlu diperhatikan di 2026.
+
+Berdasarkan Undang-Undang Perekrutan dan Ketenagakerjaan Profesional Asing, mulai **1 Januari 2026**, mahasiswa luar negeri yang memenuhi syarat dapat **bekerja tanpa mengajukan izin kerja** untuk jangka waktu tertentu setelah lulus. Pemberi kerja juga tidak perlu mengajukan permohonan tambahan.
+
+### Syarat kelayakan
+
+Harus memenuhi semua kondisi berikut:
+
+- Menyelesaikan studi di perguruan tinggi Taiwan (diploma associate ke atas)
+- Setelah lulus, mengajukan perpanjangan izin tinggal ke Badan Imigrasi Nasional dan disetujui
+- Berstatus mahasiswa Tionghoa perantauan, mahasiswa internasional, atau mahasiswa Hong Kong/Makau
+- Bagi mahasiswa Tionghoa perantauan, mahasiswa internasional, dan mahasiswa Hong Kong/Makau yang lulus sebelum 2026: harus dalam dua tahun setelah lulus, dan belum pernah memiliki izin kerja
+
+### Periode kerja bebas izin
+
+| Status | Periode |
+|------|------|
+| Mahasiswa Tionghoa perantauan, mahasiswa internasional | Paling lama 2 tahun (1 tahun + perpanjangan 1 tahun) |
+| Mahasiswa Hong Kong dan Makau | Paling lama 1 tahun (6 bulan + perpanjangan 6 bulan, menurut penjelasan Dewan Pembangunan Nasional) |
+
+### Apa manfaatnya selama periode ini?
+
+- Pemberi kerja **tidak perlu** mengajukan izin kerja terpisah
+- **Tidak ada batasan jenis pekerjaan**. Tidak harus mengambil “pekerjaan khusus atau teknis”
+- Bisa penuh waktu, paruh waktu, atau berbasis proyek
+- Ambang gaji minimum untuk karyawan asing pada umumnya **tidak berlaku** (cukup memenuhi upah dasar NT$29.500)
+
+### Setelah periode bebas izin berakhir?
+
+Setelah masa berlaku habis, pemberi kerja harus kembali ke aturan perekrutan semula, mengajukan izin kerja lagi (melalui sistem poin, atau sebagai pekerjaan khusus atau teknis biasa), dan batasan jenis pekerjaan serta syarat kualifikasi pemberi kerja berlaku kembali.
+
+💡 Izin tinggal yang diterbitkan sejak 2026 akan langsung mencantumkan catatan “tidak perlu mengajukan izin kerja” beserta tanggal berakhirnya, sehingga lebih mudah diverifikasi pemberi kerja.
 
 ---
 
@@ -143,6 +180,14 @@ Secara hukum, situasi berikut tidak perlu mengajukan izin kerja terpisah:
 
 Kebanyakan kasus harus melalui pemberi kerja. Namun identitas berikut boleh mengajukan langsung ke Kementerian Tenaga Kerja: pengungsi yang sudah mendapat izin tinggal, pemegang tinggal tetap, dan mereka yang tinggal bersama orang tua berkewarganegaraan Taiwan. Anda juga bisa langsung mengajukan Employment Gold Card yang ditinjau bersama Kementerian Tenaga Kerja.
 
+**Q: Apakah kerja sampingan atau paruh waktu juga butuh izin kerja?**
+
+Ya. Selama ada upah, segala bentuk pekerjaan membutuhkan izin kerja (atau berada dalam periode bebas izin).
+
+**Q: Apakah saya memenuhi syarat periode bebas izin 2026?**
+
+Utamanya ada dua hal: apakah kamu lulus dari perguruan tinggi Taiwan, dan apakah setelah lulus memperoleh kelayakan perpanjangan tinggal. Jika belum yakin, cek situasimu di WPORT.
+
 ---
 
 ## Malas baca panjang? Tabel ini merangkumnya
@@ -162,7 +207,7 @@ Kebanyakan kasus harus melalui pemberi kerja. Namun identitas berikut boleh meng
 
 Syarat untuk mahasiswa Tionghoa perantauan, mahasiswa internasional, serta mahasiswa Hong Kong/Makau tidak sepenuhnya sama. Tidak semua kasus diperlakukan identik.
 
-Jika Anda belum yakin bisa mengajukan, atau ingin menemukan pemberi kerja yang sudah berpengalaman mempekerjakan warga asing, silakan ke [WPORT Career Hub](https://wport.me). Kami bisa membantu cek kelayakan dan mencocokkan lowongan yang sesuai.
+Jika Anda belum yakin memenuhi syarat, coba hitung skor Anda dengan [kalkulator poin](https://wport.me/id-ID/services/points-calculator), atau lihat [WPORT Career Hub](https://wport.me/id-ID) untuk menemukan pemberi kerja yang terbuka merekrut talenta internasional.
 
 ---
 
@@ -173,3 +218,21 @@ Urusan izin kerja tidak terlalu sulit, tapi detailnya perlu diperhatikan.
 Tragedi paling umum adalah sudah dapat kerja, baru sadar izin belum beres, sehingga tanggal masuk molor, bahkan meninggalkan kesan buruk pada pemberi kerja.
 
 Pahami lebih awal, siapkan lebih awal. Itulah fondasi terpenting bagi lulusan luar negeri dan internasional yang mencari kerja di Taiwan. Pahami aturannya, baru Anda bisa melangkah mantap dan jauh.
+
+---
+
+## Bacaan lanjutan
+
+- [Perubahan Sistem Poin 2026 untuk Tinggal di Taiwan: Cara Lulusan Luar Negeri dan Internasional Menyusun Strategi Lebih Awal](/blog/id/posts/2026-point-system-taiwan-stay-changes/)
+- [Kalkulator poin: cek skor Anda saat ini](https://wport.me/id-ID/services/points-calculator)
+- [5 Kesalahan Umum Mahasiswa Asing Saat Mencari Kerja di Taiwan](/blog/id/posts/job-search-mistakes/)
+
+---
+
+## Dasar hukum
+
+- Undang-Undang Layanan Ketenagakerjaan (就業服務法), Pasal 43: kecuali diatur lain oleh undang-undang, orang asing tidak boleh bekerja di Taiwan tanpa izin yang diajukan pemberi kerja. [Basis Data Peraturan Nasional](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0090001&flno=43)
+- Undang-Undang Perekrutan dan Ketenagakerjaan Profesional Asing (外國專業人才延攬及僱用法), Pasal 12 (berlaku sejak 1 Januari 2026): lulusan yang meraih gelar associate ke atas di Taiwan boleh bekerja tanpa izin kerja selama masa perpanjangan izin tinggal yang disetujui Badan Imigrasi Nasional. [Basis Data Peraturan Nasional](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030295&flno=12)
+- Peraturan tentang Kunjungan, Izin Tinggal, dan Izin Tinggal Tetap Orang Asing (外國人停留居留及永久居留辦法), Pasal 11: orang asing yang kuliah di Taiwan dapat mengajukan perpanjangan izin tinggal ke Badan Imigrasi Nasional setelah lulus, sebelum izin tinggalnya berakhir. Setiap perpanjangan 1 tahun, bila perlu dapat diperpanjang sekali lagi, paling lama 2 tahun. [Basis Data Peraturan Nasional](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0080129&flno=11)
+- Undang-Undang Perekrutan dan Ketenagakerjaan Profesional Asing (外國專業人才延攬及僱用法), Pasal 30: penduduk Hong Kong atau Makau yang melakukan pekerjaan profesional atau mencari kerja di Taiwan diberlakukan ketentuan Pasal 12 dan ketentuan lain dalam undang-undang tersebut secara mutatis mutandis. [Basis Data Peraturan Nasional](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030295&flno=30)
+- Standar Kualifikasi dan Peninjauan bagi Orang Asing yang Melakukan Pekerjaan menurut Pasal 46 Ayat 1 Butir 1 sampai 6 Undang-Undang Layanan Ketenagakerjaan (外國人從事就業服務法第四十六條第一項第一款至第六款工作資格及審查標準), Pasal 5-1: mahasiswa internasional, mahasiswa Tionghoa perantauan, dan mahasiswa keturunan Tionghoa yang lulus di Taiwan dengan total minimal 70 poin dapat dipekerjakan untuk pekerjaan khusus atau teknis (sistem poin). [Basis Data Peraturan Nasional](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0090031&flno=5-1)

@@ -101,3 +101,11 @@ Kami sangat menyarankan: **mulai bangun arsip CV sejak tahun kedua.** Mulai seka
 Job fair Hsing Wu University sekali lagi menegaskan satu hal: mahasiswa luar negeri tidak kekurangan pengalaman. Yang kurang adalah **menerjemahkan pengalaman ke dalam bahasa yang dipahami pemberi kerja**. Empat blind spot terlihat terpisah-pisah, tetapi intinya hanya satu kalimat: **buat nilaimu “terlihat dan dapat diverifikasi.”**
 
 Jika kamu sedang bersiap merevisi CV, kami juga sudah open-source AI Skill resmi di GitHub. Dipadukan dengan tools AI seperti Cursor, skill ini bisa membantu langkah demi langkah untuk **menulis CV** dan **mengoptimalkan konten sesuai lowongan**. Lihat [wport-agents](https://github.com/hotfire-digital/wport-agents).
+
+---
+
+## Bacaan lanjutan
+
+- [CV Favorit Pemberi Kerja Taiwan: 5 Poin Wajib Diketahui Mahasiswa Luar Negeri (Plus Contoh)](/blog/id/posts/resume-tips/)
+- [Cara Menulis CV Bahasa Mandarin di Taiwan: Format dan Poin Pentingnya](/blog/id/posts/chinese-resume-tips/)
+- [5 Kesalahan Umum Mahasiswa Asing Saat Mencari Kerja di Taiwan](/blog/id/posts/job-search-mistakes/)

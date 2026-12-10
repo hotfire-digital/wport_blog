@@ -166,3 +166,11 @@ Policy and scoring notes in this article mainly reference the following official
 1. [Workforce Development Agency, Ministry of Labor: Applying under the Point System for Overseas and International Graduates to Work in Taiwan](https://ezworktaiwan.wda.gov.tw/cp.aspx?n=2991AC80BCDA014A&s=AA9D36CA55662CED) — scoring items, passing score (70), and required documents
 2. [National Development Council: Policy notes on retaining overseas and international graduates](https://www.ndc.gov.tw/nc_14813_39973) — 2030 retention goal and supporting directions
 3. [Ministry of Education: Overview statistics on overseas Chinese and Hong Kong/Macau students](https://www.edu.tw/News_Content.aspx?n=829446EED325AD02&sms=26FB481681F7B203&s=212B2CF76078EBF4) — enrollment statistics by academic year
+
+---
+
+## Further reading
+
+- [[Work Permit Starter Guide] The First Step to Working Legally in Taiwan for Overseas and International Graduates (Full 2026 Process)](/blog/en/posts/work-permit-guide/)
+- [Points calculator: check your current score](https://wport.me/en-US/services/points-calculator)
+- [Must-Read for Overseas Students: 4 Taiwan Job Platforms Compared (2026 Update)](/blog/en/posts/job-search-platforms/)

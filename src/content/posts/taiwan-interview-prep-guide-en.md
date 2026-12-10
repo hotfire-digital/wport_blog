@@ -101,3 +101,11 @@ Prepare early, rehearse a few times, and you will walk in more confident than yo
   <span>🗓 More job-hunting events: <a href="https://hypelink.app/organizers/@wport" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">hypelink.app/organizers/@wport →</a></span>
   <span>💼 Jobs in Taiwan: <a href="https://wport.me/" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">wport.me →</a></span>
 </div>
+
+---
+
+## Further reading
+
+- [Common Interview Questions at Taiwanese Companies and How Overseas Students Should Answer](/blog/en/posts/taiwan-interview-tips/)
+- [How to Write a Chinese Resume in Taiwan: Format and Key Points](/blog/en/posts/chinese-resume-tips/)
+- [Job Scams in Taiwan: How They Work and How to Spot Them](/blog/en/posts/job-scam-warning/)

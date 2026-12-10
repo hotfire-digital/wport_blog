@@ -166,3 +166,11 @@ Penjelasan kebijakan dan skor dalam artikel ini terutama merujuk materi resmi be
 1. [Badan Pengembangan Tenaga Kerja, Kementerian Tenaga Kerja: Pengajuan lewat Sistem Poin untuk Lulusan Luar Negeri dan Internasional Bekerja di Taiwan](https://ezworktaiwan.wda.gov.tw/cp.aspx?n=2991AC80BCDA014A&s=AA9D36CA55662CED) — item skor, skor lulus (70), dan dokumen wajib
 2. [Dewan Pembangunan Nasional: Penjelasan kebijakan retensi lulusan luar negeri dan internasional](https://www.ndc.gov.tw/nc_14813_39973) — target retensi 2030 dan arah pendukung
 3. [Kementerian Pendidikan: Statistik ringkas mahasiswa Tionghoa perantauan serta Hong Kong/Makau](https://www.edu.tw/News_Content.aspx?n=829446EED325AD02&sms=26FB481681F7B203&s=212B2CF76078EBF4) — statistik jumlah mahasiswa per tahun akademik
+
+---
+
+## Bacaan lanjutan
+
+- [[Panduan Izin Kerja] Langkah Pertama Bekerja Legal di Taiwan bagi Lulusan Luar Negeri dan Internasional (Proses Lengkap 2026)](/blog/id/posts/work-permit-guide/)
+- [Kalkulator poin: cek skor Anda saat ini](https://wport.me/id-ID/services/points-calculator)
+- [Wajib Dibaca Mahasiswa Luar Negeri: Perbandingan 4 Platform Lowongan di Taiwan (Update 2026)](/blog/id/posts/job-search-platforms/)

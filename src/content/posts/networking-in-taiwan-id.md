@@ -78,3 +78,11 @@ Jaringan bukan sesuatu yang dimiliki sejak lahir, melainkan dibangun perlahan. B
   <span>🗓 Informasi acara terbaru WPORT: <a href="https://hypelink.app/organizers/@wport" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">hypelink.app/organizers/@wport →</a></span>
   <span>💼 Lowongan kerja di Taiwan: <a href="https://wport.me/" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">wport.me →</a></span>
 </div>
+
+---
+
+## Bacaan lanjutan
+
+- [Wajib Dibaca Mahasiswa Luar Negeri: Perbandingan 4 Platform Lowongan di Taiwan (Update 2026)](/blog/id/posts/job-search-platforms/)
+- [Pertanyaan Wawancara yang Sering Muncul di Perusahaan Taiwan dan Strategi Menjawabnya](/blog/id/posts/taiwan-interview-tips/)
+- [Perubahan Sistem Poin 2026 untuk Tinggal di Taiwan: Cara Lulusan Luar Negeri dan Internasional Menyusun Strategi Lebih Awal](/blog/id/posts/2026-point-system-taiwan-stay-changes/)
