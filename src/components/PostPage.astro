@@ -6,7 +6,8 @@ import CoverImage from "@/components/CoverImage.astro";
 import { getCoverImageUrls } from "@/lib/cover-image";
 import { getPostViews, formatPostViews } from "@/lib/post-views";
 import { getJobsConfig } from "@/lib/analytics";
-import { locales, type Locale } from "@/i18n/locales";
+import { locales, localeHtmlLang, type Locale } from "@/i18n/locales";
+import { faqJsonLd } from "@/lib/faq-schema";
 import { dateLocaleFor, localizedCanonicalUrl, localizedPath, postCanonicalUrl, t } from "@/i18n/utils";
 import { translateTag } from "@/i18n/tags";
 import { tagHubPath } from "@/lib/hubs";
@@ -125,6 +126,7 @@ const clientVars = {
 
 const heroCover = post.data.cover ? getCoverImageUrls(post.data.cover, "prose") : undefined;
 const postViews = getPostViews(viewsKeyForPost(postMeta));
+const faqSchema = faqJsonLd(post.body, localeHtmlLang[locale]);
 ---
 
 <BlogLayout
@@ -139,6 +141,7 @@ const postViews = getPostViews(viewsKeyForPost(postMeta));
   alternateUrls={alternateUrls}
 >
   <Fragment slot="head">
+    {faqSchema && <script type="application/ld+json" set:html={faqSchema} />}
     <link rel="alternate" type="text/markdown" href={rawMdUrl} title={t(locale, "post.aiCopy.markdownAlternate")} />
     {
       heroCover && (
