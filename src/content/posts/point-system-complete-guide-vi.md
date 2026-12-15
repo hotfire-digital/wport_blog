@@ -3,6 +3,7 @@ title: "Hướng dẫn đầy đủ về hệ thống điểm Đài Loan cho sin
 description: "Muốn ở lại Đài Loan làm việc sau khi tốt nghiệp? Hiểu cách chấm 8 hạng mục của hệ thống điểm, giấy tờ cần có để đạt 70 điểm và lộ trình từ tốt nghiệp đến giấy phép lao động, kèm máy tính điểm."
 publishDate: 2026-12-16
 tags: ["僑外生", "留台工作"]
+cover: "https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797316970/wport-blog/point-system-complete-guide-cover.png"
 voice: "neutral"
 draft: true
 ---

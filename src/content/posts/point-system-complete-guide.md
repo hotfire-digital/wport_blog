@@ -3,6 +3,7 @@ title: "僑外生評點制完整指南：70 分怎麼算、要準備什麼、怎
 description: "想畢業後留在台灣工作？一篇看懂僑外生評點制：8 個評點項目怎麼給分、70 分及格要準備哪些文件、從畢業到拿到工作許可的時間軸，附評點計算機。"
 publishDate: 2026-12-16
 tags: ["僑外生", "留台工作"]
+cover: "https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797316970/wport-blog/point-system-complete-guide-cover.png"
 voice: "neutral"
 draft: true
 ---
@@ -10,8 +11,7 @@ draft: true
 <!--
 草稿（12 月主題中心文章）。發布前：
 1. 對照 https://wport.me/services/points-calculator 的「法規出處」再確認一次數字（最後核對 2026-10-31）
-2. 補封面圖（Cloudinary wport-blog/）
-3. 補齊 -en -id -vi -th 四個翻譯檔再拿掉 draft
+2. 封面、四語系翻譯已補（2026-12-15）；中文若再修改，翻譯檔要同步
 -->
 
 畢業後想留在台灣工作，大多數僑外生會走的路就是「評點制」。

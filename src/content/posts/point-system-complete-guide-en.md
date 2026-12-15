@@ -3,6 +3,7 @@ title: "The Complete Guide to Taiwan's Point System for International Graduates:
 description: "Want to stay and work in Taiwan after graduating? Learn how the 8 point-system items are scored, which documents get you to 70 points, and the timeline from graduation to work permit, with a built-in calculator."
 publishDate: 2026-12-16
 tags: ["僑外生", "留台工作"]
+cover: "https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797316970/wport-blog/point-system-complete-guide-cover.png"
 voice: "neutral"
 draft: true
 ---

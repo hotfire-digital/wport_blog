@@ -3,6 +3,7 @@ title: "คู่มือฉบับสมบูรณ์ระบบคะแ
 description: "อยากทำงานต่อในไต้หวันหลังเรียนจบ? เข้าใจวิธีให้คะแนน 8 หัวข้อของระบบคะแนน เอกสารที่ทำให้ได้ 70 คะแนน และขั้นตอนตั้งแต่เรียนจบจนได้ใบอนุญาตทำงาน พร้อมเครื่องคำนวณคะแนน"
 publishDate: 2026-12-16
 tags: ["僑外生", "留台工作"]
+cover: "https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797316970/wport-blog/point-system-complete-guide-cover.png"
 voice: "neutral"
 draft: true
 ---
