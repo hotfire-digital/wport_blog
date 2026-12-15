@@ -157,7 +157,7 @@ voice: "eric"
 ### 勞保、健保
 
 <figure>
-  <a href="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797298948/wport-blog/official-reply-reply3-p1.jpg" target="_blank" rel="noopener"><img src="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797298948/wport-blog/official-reply-reply3-p1.jpg" alt="勞動部勞工保險局保納工二字第11510611440號函第 1 頁（共 4 頁），主旨：有關在學僑外生實習及承攬之勞工保險與勞工職業災害保險投保疑義" loading="lazy" /></a>
+  <a href="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797299383/wport-blog/official-reply-reply3-p1-masked.jpg" target="_blank" rel="noopener"><img src="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797299383/wport-blog/official-reply-reply3-p1-masked.jpg" alt="勞動部勞工保險局保納工二字第11510611440號函第 1 頁（共 4 頁），主旨：有關在學僑外生實習及承攬之勞工保險與勞工職業災害保險投保疑義" loading="lazy" /></a>
   <figcaption>勞動部勞工保險局 保納工二字第 11510611440 號函，115 年 11 月 20 日（第 1 頁，共 4 頁）</figcaption>
 </figure>
 
@@ -172,7 +172,7 @@ voice: "eric"
     <figcaption>勞動部勞工保險局 保納工二字第 11510611440 號函，115 年 11 月 20 日（第 3 頁，共 4 頁）</figcaption>
   </figure>
   <figure>
-    <a href="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797298961/wport-blog/official-reply-reply3-p4.jpg" target="_blank" rel="noopener"><img src="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797298961/wport-blog/official-reply-reply3-p4.jpg" alt="勞動部勞工保險局保納工二字第11510611440號函第 4 頁（共 4 頁），主旨：有關在學僑外生實習及承攬之勞工保險與勞工職業災害保險投保疑義" loading="lazy" /></a>
+    <a href="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797299386/wport-blog/official-reply-reply3-p4-masked.jpg" target="_blank" rel="noopener"><img src="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797299386/wport-blog/official-reply-reply3-p4-masked.jpg" alt="勞動部勞工保險局保納工二字第11510611440號函第 4 頁（共 4 頁），主旨：有關在學僑外生實習及承攬之勞工保險與勞工職業災害保險投保疑義" loading="lazy" /></a>
     <figcaption>勞動部勞工保險局 保納工二字第 11510611440 號函，115 年 11 月 20 日（第 4 頁，共 4 頁）</figcaption>
   </figure>
 </details>
