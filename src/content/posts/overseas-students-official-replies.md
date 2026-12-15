@@ -22,13 +22,13 @@ voice: "eric"
 
 ## 5 份回函重點整理
 
-| # | 機關與字號 | 問題 | 回覆重點 |
-|---|---|---|---|
-| 1 | 勞動部勞動力發展署<br>115 年 11 月 23 日發管字第 1150029854 號函 | 僑外生用承攬方式接案，算不算工作？工時怎麼算？ | 承攬也算工作，要先有工作許可；無償也算工作；每週最多 20 小時（寒暑假除外） |
-| 2 | 勞動部勞動力發展署<br>115 年 11 月 17 日發事字第 1150029855 號函 | 評點制各項目要附什麼證明？ | HSK 不採認；外語檢定沒有分數門檻；薪資看契約上的經常性薪資；成績看畢業總成績排名 |
-| 3 | 勞動部勞工保險局<br>115 年 11 月 20 日保納工二字第 11510611440 號函 | 實習生、承攬要不要保勞保、職保？ | 實習生簽訓練契約又有領津貼，公司要加保；承攬不是僱傭，不能由公司加保 |
-| 4 | 衛生福利部中央健康保險署<br>115 年 11 月 12 日健保桃字第 1159338885 號函 | 實習生要不要保健保？ | 屬於僱傭關係，公司在實習期間投保；單純學習訓練，依原身分投保 |
-| 5 | 勞動部勞動力發展署<br>115 年 11 月 25 日發管字第 1150029853 號函 | 直播、家教、跨境貿易算不算工作？ | 替臺灣境內的人或公司做事，就算工作，要工作許可；跟臺灣境內無關的，不用 |
+| #   | 機關與字號                                                               | 問題                                           | 回覆重點                                                                         |
+| --- | ------------------------------------------------------------------------ | ---------------------------------------------- | -------------------------------------------------------------------------------- |
+| 1   | 勞動部勞動力發展署<br>115 年 11 月 23 日發管字第 1150029854 號函         | 僑外生用承攬方式接案，算不算工作？工時怎麼算？ | 承攬也算工作，要先有工作許可；無償也算工作；每週最多 20 小時（寒暑假除外）       |
+| 2   | 勞動部勞動力發展署<br>115 年 11 月 17 日發事字第 1150029855 號函         | 評點制各項目要附什麼證明？                     | HSK 不採認；外語檢定沒有分數門檻；薪資看契約上的經常性薪資；成績看畢業總成績排名 |
+| 3   | 勞動部勞工保險局<br>115 年 11 月 20 日保納工二字第 11510611440 號函      | 實習生、承攬要不要保勞保、職保？               | 實習生簽訓練契約又有領津貼，公司要加保；承攬不是僱傭，不能由公司加保             |
+| 4   | 衛生福利部中央健康保險署<br>115 年 11 月 12 日健保桃字第 1159338885 號函 | 實習生要不要保健保？                           | 屬於僱傭關係，公司在實習期間投保；單純學習訓練，依原身分投保                     |
+| 5   | 勞動部勞動力發展署<br>115 年 11 月 25 日發管字第 1150029853 號函         | 直播、家教、跨境貿易算不算工作？               | 替臺灣境內的人或公司做事，就算工作，要工作許可；跟臺灣境內無關的，不用           |
 
 5 份看下來，最重要的一句是：**「工作」不看契約怎麼寫，也不看有沒有拿錢，只看有沒有實際提供勞務。**
 
@@ -38,6 +38,19 @@ voice: "eric"
 
 **依勞動部勞動力發展署 115 年 11 月 25 日發管字第 1150029853 號函：**
 
+<figure>
+  <a href="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797298966/wport-blog/official-reply-reply5-p1.jpg" target="_blank" rel="noopener"><img src="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797298966/wport-blog/official-reply-reply5-p1.jpg" alt="勞動部勞動力發展署發管字第1150029853號函第 1 頁（共 2 頁），主旨：有關在臺就學之僑外生從事直播、家教及跨境貿易等活動是否屬於工作相關疑義" loading="lazy" /></a>
+  <figcaption>勞動部勞動力發展署 發管字第 1150029853 號函，115 年 11 月 25 日（第 1 頁，共 2 頁）</figcaption>
+</figure>
+
+<details>
+  <summary>看回函第 2 頁</summary>
+  <figure>
+    <a href="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797298968/wport-blog/official-reply-reply5-p2.jpg" target="_blank" rel="noopener"><img src="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797298968/wport-blog/official-reply-reply5-p2.jpg" alt="勞動部勞動力發展署發管字第1150029853號函第 2 頁（共 2 頁），主旨：有關在臺就學之僑外生從事直播、家教及跨境貿易等活動是否屬於工作相關疑義" loading="lazy" /></a>
+    <figcaption>勞動部勞動力發展署 發管字第 1150029853 號函，115 年 11 月 25 日（第 2 頁，共 2 頁）</figcaption>
+  </figure>
+</details>
+
 ### 判斷標準：工作不看契約，也不看報酬
 
 回函引用勞動部過去的函釋：[就業服務法第 43 條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0090001&flno=43)對外國人在臺工作採許可制，「工作」不以形式上的契約型態或有沒有報酬判斷。只要有勞務提供或工作的事實，**即使無償，也屬於工作**。
@@ -45,6 +58,7 @@ voice: "eric"
 ### 直播、家教：替臺灣的人或公司做事，就要許可
 
 僑外生透過直播平台直播，或是擔任家教，如果是：
+
 - 跟臺灣境內的個人或公司約定，
 - 受對方指揮監督，
 - 並從對方領取報酬，
@@ -54,6 +68,7 @@ voice: "eric"
 ### 跨境貿易：跟臺灣境內無關，才不用許可
 
 回函說明，僑外生如果：
+
 - 不是受僱於臺灣境內的公司，
 - 也沒有替臺灣境內特定的個人或公司完成勞務、處理事務，
 - 也不影響本國人的工作機會，
@@ -67,6 +82,19 @@ voice: "eric"
 ## 常見問題 Q&A
 
 ### 接案、承攬
+
+<figure>
+  <a href="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797298937/wport-blog/official-reply-reply1-p1.jpg" target="_blank" rel="noopener"><img src="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797298937/wport-blog/official-reply-reply1-p1.jpg" alt="勞動部勞動力發展署發管字第1150029854號函第 1 頁（共 2 頁），主旨：有關在我國就學之僑外生從事工作樣態及工作時間疑義" loading="lazy" /></a>
+  <figcaption>勞動部勞動力發展署 發管字第 1150029854 號函，115 年 11 月 23 日（第 1 頁，共 2 頁）</figcaption>
+</figure>
+
+<details>
+  <summary>看回函第 2 頁</summary>
+  <figure>
+    <a href="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797298939/wport-blog/official-reply-reply1-p2.jpg" target="_blank" rel="noopener"><img src="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797298939/wport-blog/official-reply-reply1-p2.jpg" alt="勞動部勞動力發展署發管字第1150029854號函第 2 頁（共 2 頁），主旨：有關在我國就學之僑外生從事工作樣態及工作時間疑義" loading="lazy" /></a>
+    <figcaption>勞動部勞動力發展署 發管字第 1150029854 號函，115 年 11 月 23 日（第 2 頁，共 2 頁）</figcaption>
+  </figure>
+</details>
 
 **Q1. 僑外生用承攬方式當校園大使、拍片、翻譯，算工作嗎？**\
 算。依勞發署 115 年 11 月 23 日發管字第 1150029854 號函，僑外生以承攬方式從事這些行為，因為已經實際提供勞務，也屬於工作，需要先取得工作許可。取得許可後，工作類別不受[就業服務法第 46 條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0090001&flno=46)第 1 項限制。工作許可怎麼申請，可以看[工作許可懶人包](/blog/posts/work-permit-guide/)。
@@ -83,11 +111,29 @@ voice: "eric"
 
 以下依勞發署 115 年 11 月 17 日發事字第 1150029855 號函。評點制是什麼、2026 有哪些變化，可以先看[2026 評點制留台變化](/blog/posts/2026-point-system-taiwan-stay-changes/)。
 
+<figure>
+  <a href="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797298941/wport-blog/official-reply-reply2-p1.jpg" target="_blank" rel="noopener"><img src="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797298941/wport-blog/official-reply-reply2-p1.jpg" alt="勞動部勞動力發展署發事字第1150029855號函第 1 頁（共 3 頁），主旨：有關申請評點制工作許可相關疑義" loading="lazy" /></a>
+  <figcaption>勞動部勞動力發展署 發事字第 1150029855 號函，115 年 11 月 17 日（第 1 頁，共 3 頁）</figcaption>
+</figure>
+
+<details>
+  <summary>看回函第 2 至 3 頁</summary>
+  <figure>
+    <a href="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797298944/wport-blog/official-reply-reply2-p2.jpg" target="_blank" rel="noopener"><img src="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797298944/wport-blog/official-reply-reply2-p2.jpg" alt="勞動部勞動力發展署發事字第1150029855號函第 2 頁（共 3 頁），主旨：有關申請評點制工作許可相關疑義" loading="lazy" /></a>
+    <figcaption>勞動部勞動力發展署 發事字第 1150029855 號函，115 年 11 月 17 日（第 2 頁，共 3 頁）</figcaption>
+  </figure>
+  <figure>
+    <a href="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797298946/wport-blog/official-reply-reply2-p3.jpg" target="_blank" rel="noopener"><img src="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797298946/wport-blog/official-reply-reply2-p3.jpg" alt="勞動部勞動力發展署發事字第1150029855號函第 3 頁（共 3 頁），主旨：有關申請評點制工作許可相關疑義" loading="lazy" /></a>
+    <figcaption>勞動部勞動力發展署 發事字第 1150029855 號函，115 年 11 月 17 日（第 3 頁，共 3 頁）</figcaption>
+  </figure>
+</details>
+
 **Q4. 「擔任職務資格」要附什麼？**\
 可以附專業訓練、修課紀錄、技能檢定、得獎、專利等證明。修過相關科目，可以用在臺成績單標示出來。跟職務的相關性，由主管機關個案審認。
 
 **Q5. 華語能力怎麼證明？HSK 可以嗎？**\
 以下擇一：
+
 - 華語文能力測驗（TOCFL）「進階」以上等級
 - 在臺就學期間修習國文（中文）課程，成績達 60 分以上
 - 學習華語時數證明：在臺學習 360 小時以上，或在其他地區學習 720 小時以上
@@ -110,6 +156,27 @@ voice: "eric"
 
 ### 勞保、健保
 
+<figure>
+  <a href="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797298948/wport-blog/official-reply-reply3-p1.jpg" target="_blank" rel="noopener"><img src="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797298948/wport-blog/official-reply-reply3-p1.jpg" alt="勞動部勞工保險局保納工二字第11510611440號函第 1 頁（共 4 頁），主旨：有關在學僑外生實習及承攬之勞工保險與勞工職業災害保險投保疑義" loading="lazy" /></a>
+  <figcaption>勞動部勞工保險局 保納工二字第 11510611440 號函，115 年 11 月 20 日（第 1 頁，共 4 頁）</figcaption>
+</figure>
+
+<details>
+  <summary>看回函第 2 至 4 頁</summary>
+  <figure>
+    <a href="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797298957/wport-blog/official-reply-reply3-p2.jpg" target="_blank" rel="noopener"><img src="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797298957/wport-blog/official-reply-reply3-p2.jpg" alt="勞動部勞工保險局保納工二字第11510611440號函第 2 頁（共 4 頁），主旨：有關在學僑外生實習及承攬之勞工保險與勞工職業災害保險投保疑義" loading="lazy" /></a>
+    <figcaption>勞動部勞工保險局 保納工二字第 11510611440 號函，115 年 11 月 20 日（第 2 頁，共 4 頁）</figcaption>
+  </figure>
+  <figure>
+    <a href="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797298959/wport-blog/official-reply-reply3-p3.jpg" target="_blank" rel="noopener"><img src="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797298959/wport-blog/official-reply-reply3-p3.jpg" alt="勞動部勞工保險局保納工二字第11510611440號函第 3 頁（共 4 頁），主旨：有關在學僑外生實習及承攬之勞工保險與勞工職業災害保險投保疑義" loading="lazy" /></a>
+    <figcaption>勞動部勞工保險局 保納工二字第 11510611440 號函，115 年 11 月 20 日（第 3 頁，共 4 頁）</figcaption>
+  </figure>
+  <figure>
+    <a href="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797298961/wport-blog/official-reply-reply3-p4.jpg" target="_blank" rel="noopener"><img src="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797298961/wport-blog/official-reply-reply3-p4.jpg" alt="勞動部勞工保險局保納工二字第11510611440號函第 4 頁（共 4 頁），主旨：有關在學僑外生實習及承攬之勞工保險與勞工職業災害保險投保疑義" loading="lazy" /></a>
+    <figcaption>勞動部勞工保險局 保納工二字第 11510611440 號函，115 年 11 月 20 日（第 4 頁，共 4 頁）</figcaption>
+  </figure>
+</details>
+
 **Q10. 實習生要保勞保、職保嗎？**\
 看有沒有領津貼。依勞保局 115 年 11 月 20 日保納工二字第 11510611440 號函，簽訓練契約而且有領津貼，公司要幫實習生加保；公司沒有付薪資或津貼，就不能加保。雇主聘用僑外生的其他義務，可以看[招募僑外生前必知](/blog/posts/employer-work-permit-guide/)。
 
@@ -118,6 +185,11 @@ voice: "eric"
 
 **Q12. 按件計酬、工時不固定，投保薪資怎麼報？**\
 先比照同等級員工的薪資申報，之後依最近 3 個月的平均薪資調整，每年 2 月底、8 月底前各調整一次。
+
+<figure>
+  <a href="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797298963/wport-blog/official-reply-reply4-p1.jpg" target="_blank" rel="noopener"><img src="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797298963/wport-blog/official-reply-reply4-p1.jpg" alt="衛生福利部中央健康保險署健保桃字第1159338885號函第 1 頁（共 1 頁），主旨：有關僑外生實習及以承攬型態合作之全民健康保險投保疑義" loading="lazy" /></a>
+  <figcaption>衛生福利部中央健康保險署 健保桃字第 1159338885 號函，115 年 11 月 12 日（第 1 頁，共 1 頁）</figcaption>
+</figure>
 
 **Q13. 實習生要保健保嗎？**\
 看實習的性質。依健保署 115 年 11 月 12 日健保桃字第 1159338885 號函，屬於僱傭關係的，公司要在實習期間投保；單純學習訓練的，依實習生原本的身分投保。
