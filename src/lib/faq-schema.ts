@@ -13,6 +13,8 @@ const QA_PATTERN = /^\*\*Q\d+[.．、]\s*(.+?)\*\*\\?\s*\n([\s\S]+?)(?=\n\s*\n(?
 
 function toPlainText(markdown: string): string {
   return markdown
+    .replace(/<(figure|details)\b[\s\S]*?<\/\1>/g, "")
+    .replace(/<[^>]+>/g, "")
     .replace(/!\[[^\]]*\]\([^)]*\)/g, "")
     .replace(/\[([^\]]+)\]\([^)]*\)/g, "$1")
     .replace(/\*\*|__|`/g, "")
