@@ -16,18 +16,16 @@ voice: "neutral"
 
 ## 回函原文
 
+<div class="letter-carousel" role="region" aria-label="回函原文，共 2 頁，可左右滑動">
 <figure>
   <a href="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797298937/wport-blog/official-reply-reply1-p1.jpg" target="_blank" rel="noopener"><img src="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797298937/wport-blog/official-reply-reply1-p1.jpg" alt="勞動部勞動力發展署發管字第1150029854號函第 1 頁（共 2 頁），主旨：有關在我國就學之僑外生從事工作樣態及工作時間疑義" loading="lazy" /></a>
   <figcaption>勞動部勞動力發展署 發管字第 1150029854 號函，115 年 11 月 23 日（第 1 頁，共 2 頁）</figcaption>
 </figure>
-
-<details>
-  <summary>看回函第 2 頁</summary>
-  <figure>
-    <a href="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797298939/wport-blog/official-reply-reply1-p2.jpg" target="_blank" rel="noopener"><img src="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797298939/wport-blog/official-reply-reply1-p2.jpg" alt="勞動部勞動力發展署發管字第1150029854號函第 2 頁（共 2 頁），主旨：有關在我國就學之僑外生從事工作樣態及工作時間疑義" loading="lazy" /></a>
-    <figcaption>勞動部勞動力發展署 發管字第 1150029854 號函，115 年 11 月 23 日（第 2 頁，共 2 頁）</figcaption>
+<figure>
+  <a href="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797298939/wport-blog/official-reply-reply1-p2.jpg" target="_blank" rel="noopener"><img src="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797298939/wport-blog/official-reply-reply1-p2.jpg" alt="勞動部勞動力發展署發管字第1150029854號函第 2 頁（共 2 頁），主旨：有關在我國就學之僑外生從事工作樣態及工作時間疑義" loading="lazy" /></a>
+  <figcaption>勞動部勞動力發展署 發管字第 1150029854 號函，115 年 11 月 23 日（第 2 頁，共 2 頁）</figcaption>
   </figure>
-</details>
+</div>
 
 ## 回函重點
 

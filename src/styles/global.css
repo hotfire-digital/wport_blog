@@ -318,6 +318,69 @@ body {
   line-height: var(--leading-normal);
 }
 
+/* 多頁圖片左右滑動（例如政府回函），JS 加上按鈕見 src/lib/letter-carousel.ts */
+.prose .letter-carousel {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+  margin: var(--space-8) 0 0;
+}
+
+.prose .letter-carousel::-webkit-scrollbar {
+  display: none;
+}
+
+.prose .letter-carousel > figure {
+  flex: 0 0 100%;
+  margin: 0;
+  scroll-snap-align: start;
+}
+
+.prose .letter-carousel-wrap {
+  margin-bottom: var(--space-8);
+}
+
+.prose .letter-carousel-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-4);
+  margin-top: var(--space-3);
+}
+
+.prose .letter-carousel-btn {
+  width: 36px;
+  height: 36px;
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-pill);
+  background: var(--bg-page);
+  color: var(--fg-heading);
+  font-size: var(--text-lg);
+  line-height: 1;
+  cursor: pointer;
+  transition: background var(--transition-base);
+}
+
+.prose .letter-carousel-btn:hover:not(:disabled) {
+  background: var(--bg-tag);
+  color: var(--color-primary);
+}
+
+.prose .letter-carousel-btn:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.prose .letter-carousel-count {
+  min-width: 48px;
+  font-size: var(--text-sm);
+  color: var(--fg-meta);
+  text-align: center;
+}
+
 /* ─── Tag Pills ──────────────────────────────────────────────── */
 .tag {
   display: inline-block;

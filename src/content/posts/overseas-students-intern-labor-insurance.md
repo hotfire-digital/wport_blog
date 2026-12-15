@@ -16,26 +16,24 @@ voice: "neutral"
 
 ## 回函原文
 
+<div class="letter-carousel" role="region" aria-label="回函原文，共 4 頁，可左右滑動">
 <figure>
   <a href="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797299383/wport-blog/official-reply-reply3-p1-masked.jpg" target="_blank" rel="noopener"><img src="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797299383/wport-blog/official-reply-reply3-p1-masked.jpg" alt="勞動部勞工保險局保納工二字第11510611440號函第 1 頁（共 4 頁），主旨：有關在學僑外生實習及承攬之勞工保險與勞工職業災害保險投保疑義" loading="lazy" /></a>
   <figcaption>勞動部勞工保險局 保納工二字第 11510611440 號函，115 年 11 月 20 日（第 1 頁，共 4 頁）</figcaption>
 </figure>
-
-<details>
-  <summary>看回函第 2 至 4 頁</summary>
-  <figure>
-    <a href="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797298957/wport-blog/official-reply-reply3-p2.jpg" target="_blank" rel="noopener"><img src="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797298957/wport-blog/official-reply-reply3-p2.jpg" alt="勞動部勞工保險局保納工二字第11510611440號函第 2 頁（共 4 頁），主旨：有關在學僑外生實習及承攬之勞工保險與勞工職業災害保險投保疑義" loading="lazy" /></a>
-    <figcaption>勞動部勞工保險局 保納工二字第 11510611440 號函，115 年 11 月 20 日（第 2 頁，共 4 頁）</figcaption>
+<figure>
+  <a href="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797298957/wport-blog/official-reply-reply3-p2.jpg" target="_blank" rel="noopener"><img src="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797298957/wport-blog/official-reply-reply3-p2.jpg" alt="勞動部勞工保險局保納工二字第11510611440號函第 2 頁（共 4 頁），主旨：有關在學僑外生實習及承攬之勞工保險與勞工職業災害保險投保疑義" loading="lazy" /></a>
+  <figcaption>勞動部勞工保險局 保納工二字第 11510611440 號函，115 年 11 月 20 日（第 2 頁，共 4 頁）</figcaption>
   </figure>
-  <figure>
-    <a href="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797298959/wport-blog/official-reply-reply3-p3.jpg" target="_blank" rel="noopener"><img src="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797298959/wport-blog/official-reply-reply3-p3.jpg" alt="勞動部勞工保險局保納工二字第11510611440號函第 3 頁（共 4 頁），主旨：有關在學僑外生實習及承攬之勞工保險與勞工職業災害保險投保疑義" loading="lazy" /></a>
-    <figcaption>勞動部勞工保險局 保納工二字第 11510611440 號函，115 年 11 月 20 日（第 3 頁，共 4 頁）</figcaption>
+<figure>
+  <a href="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797298959/wport-blog/official-reply-reply3-p3.jpg" target="_blank" rel="noopener"><img src="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797298959/wport-blog/official-reply-reply3-p3.jpg" alt="勞動部勞工保險局保納工二字第11510611440號函第 3 頁（共 4 頁），主旨：有關在學僑外生實習及承攬之勞工保險與勞工職業災害保險投保疑義" loading="lazy" /></a>
+  <figcaption>勞動部勞工保險局 保納工二字第 11510611440 號函，115 年 11 月 20 日（第 3 頁，共 4 頁）</figcaption>
   </figure>
-  <figure>
-    <a href="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797299386/wport-blog/official-reply-reply3-p4-masked.jpg" target="_blank" rel="noopener"><img src="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797299386/wport-blog/official-reply-reply3-p4-masked.jpg" alt="勞動部勞工保險局保納工二字第11510611440號函第 4 頁（共 4 頁），主旨：有關在學僑外生實習及承攬之勞工保險與勞工職業災害保險投保疑義" loading="lazy" /></a>
-    <figcaption>勞動部勞工保險局 保納工二字第 11510611440 號函，115 年 11 月 20 日（第 4 頁，共 4 頁）</figcaption>
+<figure>
+  <a href="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797299386/wport-blog/official-reply-reply3-p4-masked.jpg" target="_blank" rel="noopener"><img src="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797299386/wport-blog/official-reply-reply3-p4-masked.jpg" alt="勞動部勞工保險局保納工二字第11510611440號函第 4 頁（共 4 頁），主旨：有關在學僑外生實習及承攬之勞工保險與勞工職業災害保險投保疑義" loading="lazy" /></a>
+  <figcaption>勞動部勞工保險局 保納工二字第 11510611440 號函，115 年 11 月 20 日（第 4 頁，共 4 頁）</figcaption>
   </figure>
-</details>
+</div>
 
 ## 實習生：簽訓練契約又有領津貼，就要加保
 

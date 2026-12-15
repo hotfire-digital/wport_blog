@@ -16,18 +16,16 @@ voice: "neutral"
 
 ## 回函原文
 
+<div class="letter-carousel" role="region" aria-label="回函原文，共 2 頁，可左右滑動">
 <figure>
   <a href="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797298966/wport-blog/official-reply-reply5-p1.jpg" target="_blank" rel="noopener"><img src="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797298966/wport-blog/official-reply-reply5-p1.jpg" alt="勞動部勞動力發展署發管字第1150029853號函第 1 頁（共 2 頁），主旨：有關在臺就學之僑外生從事直播、家教及跨境貿易等活動是否屬於工作相關疑義" loading="lazy" /></a>
   <figcaption>勞動部勞動力發展署 發管字第 1150029853 號函，115 年 11 月 25 日（第 1 頁，共 2 頁）</figcaption>
 </figure>
-
-<details>
-  <summary>看回函第 2 頁</summary>
-  <figure>
-    <a href="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797298968/wport-blog/official-reply-reply5-p2.jpg" target="_blank" rel="noopener"><img src="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797298968/wport-blog/official-reply-reply5-p2.jpg" alt="勞動部勞動力發展署發管字第1150029853號函第 2 頁（共 2 頁），主旨：有關在臺就學之僑外生從事直播、家教及跨境貿易等活動是否屬於工作相關疑義" loading="lazy" /></a>
-    <figcaption>勞動部勞動力發展署 發管字第 1150029853 號函，115 年 11 月 25 日（第 2 頁，共 2 頁）</figcaption>
+<figure>
+  <a href="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797298968/wport-blog/official-reply-reply5-p2.jpg" target="_blank" rel="noopener"><img src="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797298968/wport-blog/official-reply-reply5-p2.jpg" alt="勞動部勞動力發展署發管字第1150029853號函第 2 頁（共 2 頁），主旨：有關在臺就學之僑外生從事直播、家教及跨境貿易等活動是否屬於工作相關疑義" loading="lazy" /></a>
+  <figcaption>勞動部勞動力發展署 發管字第 1150029853 號函，115 年 11 月 25 日（第 2 頁，共 2 頁）</figcaption>
   </figure>
-</details>
+</div>
 
 ## 判斷標準：工作不看契約，也不看報酬
 
