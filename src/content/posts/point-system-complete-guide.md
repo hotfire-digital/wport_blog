@@ -50,7 +50,11 @@ draft: true
 | 配合政府政策 | 公司是政策認定企業，或你讀的是政策專班 20 |
 | 獎學金或成績 | 學校獎學金或前 50% 且 GPA 3.0 得 5、政府獎學金或前 30% 得 20 |
 
-👉 想知道自己現在幾分？直接用 [評點計算機](https://wport.me/services/points-calculator) 算，每一項都附上法規怎麼認定、要準備什麼文件。
+👉 想知道自己現在幾分？直接在下面選選看。每一項怎麼認定、要準備什麼文件，可以看完整版的 [評點計算機](https://wport.me/services/points-calculator)。
+
+<div class="points-calculator" data-full-url="https://wport.me/services/points-calculator">
+<p><a href="https://wport.me/services/points-calculator">開啟評點計算機，算算看你現在幾分</a></p>
+</div>
 
 ---
 
