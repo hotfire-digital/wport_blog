@@ -108,3 +108,11 @@ WPORT 職航站定期舉辦 [留學生在台工作說明會](https://wport.me/se
 - [2026 評點制留台變化：僑外生該怎麼提早布局](/blog/posts/2026-point-system-taiwan-stay-changes/)
 - [【工作許可懶人包】僑外生在台灣合法工作的第一步（2026 完整流程）](/blog/posts/work-permit-guide/)
 - [評點計算機：算算看你現在幾分](https://wport.me/services/points-calculator)
+
+---
+
+## 法源依據
+
+- 《外國人從事就業服務法第四十六條第一項第一款至第六款工作資格及審查標準》第 5-1 條：在台灣大學畢業的外國留學生、僑生或其他華裔學生，依附表累計點數滿 70 點，可受聘僱從事專門性或技術性工作（評點制）。[全國法規資料庫](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0090031&flno=5-1)
+- 《外國專業人才延攬及僱用法》第 12 條（2026 年 1 月 1 日起施行）：在台灣取得副學士以上學位的應屆畢業生，經移民署許可延期居留期間在台工作，免申請工作許可。[全國法規資料庫](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030295&flno=12)
+- 《外國人停留居留及永久居留辦法》第 11 條：來臺就學的外國人畢業後，可在居留期限屆滿前向移民署申請延期居留。[全國法規資料庫](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0080129&flno=11)
