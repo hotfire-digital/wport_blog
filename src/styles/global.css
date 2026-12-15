@@ -344,8 +344,9 @@ body {
   user-select: none;
 }
 
-/* 拖曳中先關掉吸附與平滑捲動，圖片才會跟著滑鼠走 */
-.prose .letter-carousel.is-dragging {
+/* 拖曳中與換頁動畫中先關掉吸附與平滑捲動，由 JS 控制位置，才不會「跳一下」 */
+.prose .letter-carousel.is-dragging,
+.prose .letter-carousel.is-animating {
   scroll-snap-type: none;
   scroll-behavior: auto;
 }
