@@ -3,6 +3,7 @@ title: "畢業後最長 2 年，不需要雇主幫你辦工作許可！2026 新�
 description: "2026 年起，在台灣取得副學士以上學位的僑生、外國學生，畢業後向移民署申請延期居留，最長 2 年免申請工作許可就能合法工作（港澳生最長 1 年，陸生不適用）。這篇說明你能做什麼、不能做什麼，以及兩個最容易搞錯的地方。"
 publishDate: 2026-09-03
 tags: ["僑外生", "留台工作"]
+voice: "neutral"
 featured: false
 cover: "https://res.cloudinary.com/dyebbsckc/image/upload/w_1200,h_630,c_fill,g_auto,f_auto,q_auto/wport-blog/activity-graduation-next-step.jpg"
 draft: true
@@ -33,9 +34,9 @@ draft: true
 
 ## 兩個最容易搞錯的地方
 
-### 1｜這段期間不計入永久居留（APRC）年限
+### 1｜這段期間算不算永久居留（APRC）年資，要先問清楚
 
-延期居留（覓職期）的時間，**不會算進取得永久居留所需的 5 年連續居留**。想走永久居留這條路的人，要把這個因素算進去。
+延期居留（覓職期）的時間能不能算進申請永久居留所需的連續居留年數，法條沒有直接寫明。想走永久居留這條路的人，申請前建議先向移民署確認。
 
 ### 2｜一旦換成工作居留，就無法退回
 
@@ -54,7 +55,7 @@ A：需要由雇主代辦正式工作許可。建議在到期前至少 2 個月�
 A：延期居留本身不限定雇主，換工作不需要重新辦理。但如果延期居留到期時需要辦正式工作許可，新雇主需要從頭申請。
 
 **Q：這段期間可以自己接案或做自由工作者嗎？**
-A：目前法規主要規範的是「受僱」情境，接案涉及的法律界定較複雜，建議向勞動部或移民署確認最新規定。
+A：可以。勞發署的回函說明，承攬（接案）也算「工作」；而延期居留期間在台工作免申請工作許可，所以接案也在範圍內。接案時要把契約、報酬和報稅處理好。還在學的僑外生規定不同，可以看[僑外生可以接案、承攬嗎？](/blog/posts/overseas-students-contract-work-permit/)。
 
 ---
 
@@ -63,6 +64,14 @@ A：目前法規主要規範的是「受僱」情境，接案涉及的法律界�
 這段免許可期間是僑外生在台灣最自由的一段時間。**好好利用它找到對的公司，並在期滿前提早與雇主討論後續工作許可的安排，才是把這個制度用得最好的方式。**
 
 更多工作許可細節，可以參考 [工作許可懶人包](/blog/posts/work-permit-guide/) 和 [雇主必知：工作許可申請流程](/blog/posts/employer-work-permit-guide/)。
+
+## 延伸閱讀
+
+- [【工作許可懶人包】僑外生在台灣合法工作的第一步（2026 完整流程）](/blog/posts/work-permit-guide/)
+- [招募僑外生前必知：工作許可申請流程與雇主義務](/blog/posts/employer-work-permit-guide/)
+- [僑外生可以接案、承攬嗎？勞發署回函：承攬也算工作，要先有工作許可](/blog/posts/overseas-students-contract-work-permit/)
+- [僑外生評點制完整指南：70 分怎麼算、要準備什麼、怎麼申請（2026）](/blog/posts/point-system-complete-guide/)
+- [延期居留 2 年到期後呢？評點制一次看懂](/blog/posts/wport-point-system/)
 
 <div style="display:flex; flex-direction:column; gap:5px; margin-top:16px; font-size:15px;">
   <span>💼 找外籍友善雇主：<a href="https://wport.me/" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">wport.me →</a></span>
