@@ -4,6 +4,7 @@ description: "公司收僑外生實習要不要保勞保、職保？用承攬合
 publishDate: 2026-12-15
 tags: ["僑外生", "留台工作"]
 featured: false
+cover: "https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797315043/wport-blog/overseas-students-intern-labor-insurance-cover.png"
 draft: true
 voice: "neutral"
 ---

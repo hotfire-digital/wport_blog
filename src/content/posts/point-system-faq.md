@@ -3,6 +3,7 @@ title: "評點制常見問題 Q&A：加分證明要準備什麼？打工算不�
 description: "整理僑外生申請評點制最常問的問題：華語、他國語言、職務資格要附什麼證明，HSK 能不能用，打工能不能算工作經驗。依勞動部勞動力發展署 115 年 11 月 17 日發事字第 1150029855 號函整理，附回函原文。"
 publishDate: 2026-12-23
 tags: ["僑外生", "留台工作"]
+cover: "https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797315047/wport-blog/point-system-faq-cover.png"
 voice: "neutral"
 draft: true
 ---

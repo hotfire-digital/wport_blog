@@ -4,6 +4,7 @@ description: "僑外生開直播收斗內、當家教、幫家鄉公司做跨境
 publishDate: 2026-12-15
 tags: ["僑外生", "留台工作"]
 featured: false
+cover: "https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797315041/wport-blog/overseas-students-livestream-tutoring-work-cover.png"
 draft: true
 voice: "neutral"
 ---
