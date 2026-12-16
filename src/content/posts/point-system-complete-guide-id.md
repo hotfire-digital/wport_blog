@@ -12,7 +12,11 @@ Kalau kamu ingin tetap bekerja di Taiwan setelah lulus, jalur yang paling banyak
 
 Konsepnya sederhana. Delapan item, seperti gelar, gaji, dan kemampuan bahasa Mandarin, masing-masing diberi poin. **Begitu totalnya mencapai 70**, kamu memenuhi syarat untuk bekerja di Taiwan. Kamu tidak harus unggul di semua item. Yang penting total poinnya cukup.
 
-Artikel ini merangkum sistem poin dari awal: cara menghitung poin, apa yang perlu disiapkan, dan langkah-langkah dari lulus sampai mendapat izin kerja.
+Saat berbagi di kampus, kami menyadari banyak mahasiswa sebenarnya belum terlalu paham sistem poin. Cukup 70 dari 200 poin memang terdengar mudah. Artikel ini membedah sistem poin satu per satu: cara menghitung poin, apa yang perlu disiapkan, dan langkah-langkah dari lulus sampai mendapat izin kerja. Tanpa persiapan yang serius, tidak semudah itu untuk tetap tinggal di Taiwan.
+
+![WPORT berbagi di Providence University tentang peluang tinggal dan bekerja di Taiwan](https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797393189/wport-blog/providence-univ-1016-poster.jpg)
+
+![Suasana sesi di Providence University, berjalan di antara kursi sambil berbincang dengan mahasiswa](https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797393187/wport-blog/providence-univ-1016-classroom.jpg)
 
 ---
 

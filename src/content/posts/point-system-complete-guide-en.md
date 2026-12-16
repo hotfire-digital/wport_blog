@@ -12,7 +12,11 @@ If you want to stay and work in Taiwan after graduation, the route most overseas
 
 The idea is simple. Eight items, such as your degree, salary, and Chinese ability, each earn points. **Once the total reaches 70**, you qualify to work in Taiwan. You do not need to be strong in every item. You only need enough points overall.
 
-This guide walks through the whole system: how points are scored, what to prepare, and the steps from graduation to getting your work permit.
+When we gave talks at universities, we found that many students don't actually know the point system that well. Needing only 70 out of 200 points may sound easy. This guide breaks the system down item by item: how points are scored, what to prepare, and the steps from graduation to getting your work permit. Without real preparation, staying in Taiwan is not that easy.
+
+![WPORT giving a talk at Providence University on staying and working in Taiwan](https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797393189/wport-blog/providence-univ-1016-poster.jpg)
+
+![Walking between the seats and talking with students during the Providence University session](https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797393187/wport-blog/providence-univ-1016-classroom.jpg)
 
 ---
 

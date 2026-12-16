@@ -12,7 +12,11 @@ Nếu bạn muốn ở lại Đài Loan làm việc sau khi tốt nghiệp, con 
 
 Cách tính rất đơn giản. Tám hạng mục như bằng cấp, mức lương, năng lực tiếng Hoa được chấm điểm riêng. **Chỉ cần tổng đạt 70 điểm** là bạn đủ điều kiện làm việc tại Đài Loan. Không cần hạng mục nào cũng mạnh, chỉ cần tổng điểm đủ.
 
-Bài viết này tổng hợp lại toàn bộ hệ thống điểm: cách tính điểm, cần chuẩn bị gì, và các bước từ khi tốt nghiệp đến khi có giấy phép lao động.
+Khi đến các trường đại học chia sẻ, chúng tôi nhận ra nhiều sinh viên thật ra cũng chưa nắm rõ hệ thống điểm. Chỉ cần 70 trên 200 điểm nghe có vẻ dễ. Bài viết này sẽ phân tích từng hạng mục cho bạn: cách tính điểm, cần chuẩn bị gì, và các bước từ khi tốt nghiệp đến khi có giấy phép lao động. Nếu không chuẩn bị kỹ, ở lại Đài Loan không dễ như bạn nghĩ.
+
+![WPORT chia sẻ tại Đại học Tĩnh Nghi về con đường ở lại làm việc tại Đài Loan](https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797393189/wport-blog/providence-univ-1016-poster.jpg)
+
+![Buổi chia sẻ tại Đại học Tĩnh Nghi, vừa đi giữa các hàng ghế vừa trò chuyện với sinh viên](https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797393187/wport-blog/providence-univ-1016-classroom.jpg)
 
 ---
 

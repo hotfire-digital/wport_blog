@@ -18,7 +18,11 @@ draft: true
 
 評點制的設計很簡單：把學歷、薪資、華語能力等 8 個項目各自給分，**加起來滿 70 分**，就符合在台工作的資格。不用每一項都很強，只要總分夠就好。
 
-這篇把評點制從頭整理一次：怎麼算分、要準備什麼、從畢業到拿到工作許可要走哪些步驟。
+我們到大學分享評點制，才發現很多大學生其實也不太熟。不要看 200 分裡只要拿 70 分，好像很簡單。這篇就把評點制一項一項拆開給大家看：怎麼算分、要準備什麼、從畢業到拿到工作許可要走哪些步驟。不好好準備，沒那麼容易留在台灣。
+
+![WPORT 職航站在靜宜大學分享僑外生留台發展與就業資源](https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797393189/wport-blog/providence-univ-1016-poster.jpg)
+
+![在靜宜大學的分享現場，邊走進座位間邊跟同學對話](https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797393187/wport-blog/providence-univ-1016-classroom.jpg)
 
 ---
 
