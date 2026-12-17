@@ -5,7 +5,7 @@ publishDate: 2026-12-16
 tags: ["僑外生", "留台工作"]
 cover: "https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797316970/wport-blog/point-system-complete-guide-cover.png"
 voice: "neutral"
-draft: true
+draft: false
 ---
 
 If you want to stay and work in Taiwan after graduation, the route most overseas Chinese and international students (僑外生) take is the **point system** (評點制).

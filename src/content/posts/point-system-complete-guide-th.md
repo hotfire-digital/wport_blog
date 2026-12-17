@@ -5,7 +5,7 @@ publishDate: 2026-12-16
 tags: ["僑外生", "留台工作"]
 cover: "https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797316970/wport-blog/point-system-complete-guide-cover.png"
 voice: "neutral"
-draft: true
+draft: false
 ---
 
 ถ้าอยากทำงานต่อในไต้หวันหลังเรียนจบ เส้นทางที่นักศึกษาต่างชาติและนักศึกษาชาวจีนโพ้นทะเล (僑外生) ส่วนใหญ่เลือกคือ **ระบบคะแนน** (評點制)

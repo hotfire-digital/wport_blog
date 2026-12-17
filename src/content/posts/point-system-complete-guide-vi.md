@@ -5,7 +5,7 @@ publishDate: 2026-12-16
 tags: ["僑外生", "留台工作"]
 cover: "https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797316970/wport-blog/point-system-complete-guide-cover.png"
 voice: "neutral"
-draft: true
+draft: false
 ---
 
 Nếu bạn muốn ở lại Đài Loan làm việc sau khi tốt nghiệp, con đường mà phần lớn du học sinh quốc tế và Hoa kiều sinh (僑外生) chọn là **hệ thống điểm** (評點制).
