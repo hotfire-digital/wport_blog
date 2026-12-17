@@ -3,22 +3,26 @@ title: "僑外生評點制完整指南：70 分怎麼算、要準備什麼、怎
 description: "想畢業後留在台灣工作？一篇看懂僑外生評點制：8 個評點項目怎麼給分、70 分及格要準備哪些文件、從畢業到拿到工作許可的時間軸，附評點計算機。"
 publishDate: 2026-12-16
 tags: ["僑外生", "留台工作"]
+cover: "https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797316970/wport-blog/point-system-complete-guide-cover.png"
 voice: "neutral"
-draft: true
+draft: false
 ---
 
 <!--
 草稿（12 月主題中心文章）。發布前：
 1. 對照 https://wport.me/services/points-calculator 的「法規出處」再確認一次數字（最後核對 2026-10-31）
-2. 補封面圖（Cloudinary wport-blog/）
-3. 補齊 -en -id -vi -th 四個翻譯檔再拿掉 draft
+2. 封面、四語系翻譯已補（2026-12-15）；中文若再修改，翻譯檔要同步
 -->
 
 畢業後想留在台灣工作，大多數僑外生會走的路就是「評點制」。
 
 評點制的設計很簡單：把學歷、薪資、華語能力等 8 個項目各自給分，**加起來滿 70 分**，就符合在台工作的資格。不用每一項都很強，只要總分夠就好。
 
-這篇把評點制從頭整理一次：怎麼算分、要準備什麼、從畢業到拿到工作許可要走哪些步驟。
+我們到大學分享評點制，才發現很多大學生其實也不太熟。不要看 200 分裡只要拿 70 分，好像很簡單。這篇就把評點制一項一項拆開給大家看：怎麼算分、要準備什麼、從畢業到拿到工作許可要走哪些步驟。不好好準備，沒那麼容易留在台灣。
+
+![WPORT 職航站在靜宜大學分享僑外生留台發展與就業資源](https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797393189/wport-blog/providence-univ-1016-poster.jpg)
+
+![在靜宜大學的分享現場，邊走進座位間邊跟同學對話](https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797393187/wport-blog/providence-univ-1016-classroom.jpg)
 
 ---
 
@@ -50,7 +54,11 @@ draft: true
 | 配合政府政策 | 公司是政策認定企業，或你讀的是政策專班 20 |
 | 獎學金或成績 | 學校獎學金或前 50% 且 GPA 3.0 得 5、政府獎學金或前 30% 得 20 |
 
-👉 想知道自己現在幾分？直接用 [評點計算機](https://wport.me/services/points-calculator) 算，每一項都附上法規怎麼認定、要準備什麼文件。
+👉 想知道自己現在幾分？直接在下面選選看。每一項怎麼認定、要準備什麼文件，可以看完整版的 [評點計算機](https://wport.me/services/points-calculator)。
+
+<div class="points-calculator" data-full-url="https://wport.me/services/points-calculator">
+<p><a href="https://wport.me/services/points-calculator">開啟評點計算機，算算看你現在幾分</a></p>
+</div>
 
 ---
 
@@ -104,3 +112,11 @@ WPORT 職航站定期舉辦 [留學生在台工作說明會](https://wport.me/se
 - [2026 評點制留台變化：僑外生該怎麼提早布局](/blog/posts/2026-point-system-taiwan-stay-changes/)
 - [【工作許可懶人包】僑外生在台灣合法工作的第一步（2026 完整流程）](/blog/posts/work-permit-guide/)
 - [評點計算機：算算看你現在幾分](https://wport.me/services/points-calculator)
+
+---
+
+## 法源依據
+
+- 《外國人從事就業服務法第四十六條第一項第一款至第六款工作資格及審查標準》第 5-1 條：在台灣大學畢業的外國留學生、僑生或其他華裔學生，依附表累計點數滿 70 點，可受聘僱從事專門性或技術性工作（評點制）。[全國法規資料庫](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0090031&flno=5-1)
+- 《外國專業人才延攬及僱用法》第 12 條（2026 年 1 月 1 日起施行）：在台灣取得副學士以上學位的應屆畢業生，經移民署許可延期居留期間在台工作，免申請工作許可。[全國法規資料庫](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030295&flno=12)
+- 《外國人停留居留及永久居留辦法》第 11 條：來臺就學的外國人畢業後，可在居留期限屆滿前向移民署申請延期居留。[全國法規資料庫](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0080129&flno=11)

@@ -318,6 +318,231 @@ body {
   line-height: var(--leading-normal);
 }
 
+/* 文章內評點制簡易計算機，JS 見 src/lib/points-calculator.ts */
+.prose .points-calculator {
+  margin: var(--space-8) 0;
+  padding: var(--space-6);
+  border: 1px solid var(--color-primary-muted);
+  border-radius: 16px;
+  background: var(--color-primary-light);
+}
+
+.prose .points-calculator p {
+  margin: 0;
+}
+
+.prose .pc-title {
+  font-size: var(--text-lg);
+  font-weight: 800;
+  color: var(--fg-heading);
+}
+
+.prose .pc-hint,
+.prose .pc-note {
+  font-size: var(--text-sm);
+  color: var(--fg-meta);
+}
+
+.prose .pc-list {
+  display: grid;
+  gap: var(--space-3);
+  margin-top: var(--space-4);
+}
+
+.prose .pc-row {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.prose .pc-label {
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--fg-heading);
+}
+
+.prose .pc-select {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid var(--border-default);
+  border-radius: 10px;
+  background: var(--bg-page);
+  color: var(--fg-heading);
+  font-size: var(--text-sm);
+}
+
+.prose .pc-result {
+  margin-top: var(--space-6);
+  padding: var(--space-4);
+  border-radius: 12px;
+  background: var(--bg-page);
+}
+
+.prose .pc-score {
+  color: var(--fg-meta);
+}
+
+.prose .pc-score strong {
+  font-size: 32px;
+  color: var(--fg-heading);
+}
+
+.prose .pc-bar {
+  position: relative;
+  height: 10px;
+  margin: var(--space-2) 0;
+  border-radius: var(--radius-pill);
+  background: var(--color-bg-muted);
+  overflow: visible;
+}
+
+.prose .pc-bar-fill {
+  height: 100%;
+  border-radius: var(--radius-pill);
+  background: #f59e0b;
+  transition: width 200ms ease;
+}
+
+.prose .pc-bar-mark {
+  position: absolute;
+  top: -4px;
+  width: 2px;
+  height: 18px;
+  background: var(--fg-heading);
+}
+
+.prose .pc-status {
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: #b45309;
+}
+
+.prose .points-calculator.is-pass .pc-bar-fill {
+  background: var(--color-primary);
+}
+
+.prose .points-calculator.is-pass .pc-status {
+  color: var(--color-primary);
+}
+
+.prose .pc-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin-top: var(--space-4);
+}
+
+.prose .pc-more {
+  font-size: var(--text-sm);
+}
+
+.prose .pc-pdf {
+  padding: 8px 18px;
+  border: none;
+  border-radius: var(--radius-pill);
+  background: var(--color-primary);
+  color: #fff;
+  font-size: var(--text-sm);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.prose .pc-pdf:hover {
+  background: var(--color-primary-hover);
+}
+
+.prose .pc-note {
+  margin-top: var(--space-3);
+}
+
+@media (max-width: 640px) {
+  .prose .pc-row {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+}
+
+/* 多頁圖片左右滑動（例如政府回函），JS 加上按鈕見 src/lib/letter-carousel.ts */
+.prose .letter-carousel {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+  margin: var(--space-8) 0 0;
+}
+
+.prose .letter-carousel::-webkit-scrollbar {
+  display: none;
+}
+
+.prose .letter-carousel > figure {
+  flex: 0 0 100%;
+  margin: 0;
+  scroll-snap-align: start;
+}
+
+.prose .letter-carousel img {
+  cursor: grab;
+  user-select: none;
+}
+
+/* 拖曳中與換頁動畫中先關掉吸附與平滑捲動，由 JS 控制位置，才不會「跳一下」 */
+.prose .letter-carousel.is-dragging,
+.prose .letter-carousel.is-animating {
+  scroll-snap-type: none;
+  scroll-behavior: auto;
+}
+
+.prose .letter-carousel.is-dragging img {
+  cursor: grabbing;
+}
+
+.prose .letter-carousel-wrap {
+  margin-bottom: var(--space-8);
+}
+
+.prose .letter-carousel-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-4);
+  margin-top: var(--space-3);
+}
+
+.prose .letter-carousel-btn {
+  width: 36px;
+  height: 36px;
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-pill);
+  background: var(--bg-page);
+  color: var(--fg-heading);
+  font-size: var(--text-lg);
+  line-height: 1;
+  cursor: pointer;
+  transition: background var(--transition-base);
+}
+
+.prose .letter-carousel-btn:hover:not(:disabled) {
+  background: var(--bg-tag);
+  color: var(--color-primary);
+}
+
+.prose .letter-carousel-btn:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.prose .letter-carousel-count {
+  min-width: 48px;
+  font-size: var(--text-sm);
+  color: var(--fg-meta);
+  text-align: center;
+}
+
 /* ─── Tag Pills ──────────────────────────────────────────────── */
 .tag {
   display: inline-block;
