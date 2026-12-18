@@ -132,7 +132,7 @@ cover: "https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1
 
 對僑外生來說，一份清楚呈現「我有工作資格、我有實際成果、我了解台灣市場」的履歷，往往比學歷本身更有說服力。
 
-想要更多針對僑外生的求職資源與職缺媒合，歡迎來 [WPORT 職航站](https://wport.me) 了解更多。
+想要更多針對僑外生的求職資源與企業刊登的職缺，歡迎來 [WPORT 職航站](https://wport.me) 了解更多。
 
 ---
 

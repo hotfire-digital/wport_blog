@@ -132,7 +132,7 @@ Your resume is the first contact between you and Taiwan employers.
 
 For overseas students, a resume that clearly shows “I am eligible to work, I have real results, and I understand Taiwan’s market” is often more persuasive than the degree itself.
 
-For more job resources and matching made for overseas students, visit [WPORT Career Hub](https://wport.me).
+For more job resources and job postings for overseas students, visit [WPORT Career Hub](https://wport.me).
 
 ---
 
