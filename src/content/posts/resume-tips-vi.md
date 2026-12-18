@@ -132,7 +132,7 @@ CV là lần tiếp xúc đầu tiên giữa bạn và nhà tuyển dụng Đài
 
 Với sinh viên hải ngoại, một bản CV rõ ràng thể hiện “tôi đủ tư cách làm việc, tôi có kết quả thực tế, tôi hiểu thị trường Đài Loan” thường thuyết phục hơn chính tấm bằng.
 
-Muốn thêm tài nguyên tìm việc và kết nối việc làm dành cho sinh viên hải ngoại, hãy đến [WPORT Career Hub](https://wport.me).
+Muốn thêm tài nguyên tìm việc và tin tuyển dụng dành cho sinh viên hải ngoại, hãy đến [WPORT Career Hub](https://wport.me).
 
 ---
 

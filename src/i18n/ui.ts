@@ -241,7 +241,7 @@ const zhTW: UiDict = {
   "post.backToTop": "回到最上方",
   "layout.siteName": "WPORT 職航站",
   "layout.defaultDescription":
-    "WPORT 職航站｜專為僑外生打造的台灣求職資源，提供求職攻略、工作許可指南、履歷工具與職缺媒合。",
+    "WPORT 職航站｜專為僑外生打造的台灣求職資源，提供求職攻略、工作許可指南、履歷工具與職缺刊登。",
 };
 
 const enUS: UiDict = {
@@ -366,7 +366,7 @@ const enUS: UiDict = {
   "post.backToTop": "Back to top",
   "layout.siteName": "WPORT Job Station",
   "layout.defaultDescription":
-    "WPORT Job Station | Career resources for overseas students in Taiwan: job tips, work permits, resumes, and job matching.",
+    "WPORT Job Station | Career resources for overseas students in Taiwan: job tips, work permits, resumes, and job postings.",
 };
 
 const idID: UiDict = {
@@ -491,7 +491,7 @@ const idID: UiDict = {
   "post.backToTop": "Kembali ke atas",
   "layout.siteName": "WPORT Job Station",
   "layout.defaultDescription":
-    "WPORT Job Station | Sumber karier untuk mahasiswa luar negeri di Taiwan: tips kerja, izin kerja, resume, dan pencocokan lowongan.",
+    "WPORT Job Station | Sumber karier untuk mahasiswa luar negeri di Taiwan: tips kerja, izin kerja, resume, dan lowongan kerja yang dipasang perusahaan.",
 };
 
 const viVN: UiDict = {
@@ -614,7 +614,7 @@ const viVN: UiDict = {
   "post.backToTop": "Về đầu trang",
   "layout.siteName": "WPORT Job Station",
   "layout.defaultDescription":
-    "WPORT Job Station | Tài nguyên nghề nghiệp cho du học sinh tại Đài Loan: mẹo tìm việc, giấy phép lao động, hồ sơ và kết nối việc làm.",
+    "WPORT Job Station | Tài nguyên nghề nghiệp cho du học sinh tại Đài Loan: mẹo tìm việc, giấy phép lao động, hồ sơ và tin tuyển dụng.",
 };
 
 const thTH: UiDict = {
@@ -738,7 +738,7 @@ const thTH: UiDict = {
   "post.backToTop": "กลับขึ้นด้านบน",
   "layout.siteName": "WPORT Job Station",
   "layout.defaultDescription":
-    "WPORT Job Station | แหล่งข้อมูลอาชีพสำหรับนักศึกษาต่างชาติในไต้หวัน: เคล็ดลับหางาน ใบอนุญาตทำงาน เรซูเม่ และการจับคู่งาน",
+    "WPORT Job Station | แหล่งข้อมูลอาชีพสำหรับนักศึกษาต่างชาติในไต้หวัน: เคล็ดลับหางาน ใบอนุญาตทำงาน เรซูเม่ และประกาศรับสมัครงาน",
 };
 
 export const ui: Record<Locale, UiDict> = {
