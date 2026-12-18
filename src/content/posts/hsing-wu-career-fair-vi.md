@@ -9,7 +9,7 @@ cover: "https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1
 
 Đầu tháng 6, đội ngũ Wport đến **hội chợ việc làm của Đại học Khoa học Kỹ thuật Hsing Wu**. Không khí tại hiện trường rất sôi động, đặc biệt là các bạn sinh viên hải ngoại đến tư vấn tại gian hàng. Trong ánh mắt họ đều ánh lên kỳ vọng “ở lại Đài Loan phát triển.”
 
-Là nền tảng việc làm tập trung kết nối sinh viên hải ngoại với startup, chúng tôi lập tức biến gian hàng thành “**phòng khám CV chớp nhoáng**.” Sau khi xem hàng chục bản CV, chúng tôi nhận ra hầu hết mọi người đều kẹt ở cùng bốn điểm mù. Điều đáng tiếc là mỗi điểm đều có cách xử lý rõ ràng.
+Là nền tảng việc làm tập trung vào tin tuyển dụng của startup dành cho sinh viên hải ngoại, chúng tôi lập tức biến gian hàng thành “**phòng khám CV chớp nhoáng**.” Sau khi xem hàng chục bản CV, chúng tôi nhận ra hầu hết mọi người đều kẹt ở cùng bốn điểm mù. Điều đáng tiếc là mỗi điểm đều có cách xử lý rõ ràng.
 
 Bài này tập trung vào vài hướng chuẩn bị CV, kèm **công thức viết lại có thể chép thẳng**.
 

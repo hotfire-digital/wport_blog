@@ -132,7 +132,7 @@ CV adalah kontak pertama antara kamu dan pemberi kerja Taiwan.
 
 Bagi mahasiswa luar negeri, CV yang jelas menunjukkan “saya punya kualifikasi kerja, saya punya hasil nyata, dan saya memahami pasar Taiwan” sering lebih meyakinkan daripada ijazah itu sendiri.
 
-Untuk lebih banyak sumber pencarian kerja dan matching lowongan khusus mahasiswa luar negeri, kunjungi [WPORT Career Hub](https://wport.me).
+Untuk lebih banyak sumber pencarian kerja dan lowongan dari perusahaan khusus mahasiswa luar negeri, kunjungi [WPORT Career Hub](https://wport.me).
 
 ---
 

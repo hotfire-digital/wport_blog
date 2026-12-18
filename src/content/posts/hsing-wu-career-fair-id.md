@@ -9,7 +9,7 @@ cover: "https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1
 
 Awal Juni, tim Wport datang ke **job fair Hsing Wu University of Science and Technology**. Suasana di lokasi sangat ramai, terutama mahasiswa luar negeri yang datang konsultasi ke booth kami. Di mata mereka terlihat harapan untuk “berkembang di Taiwan.”
 
-Sebagai platform lowongan yang fokus pada matching mahasiswa luar negeri dengan startup, kami langsung mengubah booth menjadi “**klinik CV kilat**.” Setelah melihat puluhan CV, kami menemukan banyak orang tersangkut di empat blind spot yang sama. Sayang sekali, karena setiap masalah punya solusi yang jelas.
+Sebagai platform lowongan yang fokus pada lowongan startup untuk mahasiswa luar negeri, kami langsung mengubah booth menjadi “**klinik CV kilat**.” Setelah melihat puluhan CV, kami menemukan banyak orang tersangkut di empat blind spot yang sama. Sayang sekali, karena setiap masalah punya solusi yang jelas.
 
 Artikel ini fokus pada beberapa arah persiapan CV, lengkap dengan **rumus penulisan ulang yang bisa langsung ditiru**.
 

@@ -9,7 +9,7 @@ cover: "https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1
 
 In early June, the Wport team visited **Hsing Wu University of Science and Technology’s career fair**. The energy on site was strong, especially among overseas students who came to our booth. You could see the hope of “building a future in Taiwan” in their eyes.
 
-As a job platform focused on matching overseas students with startups, we turned the booth into a “**pop-up resume clinic**.” After reviewing dozens of resumes, we found most people were stuck on the same four blind spots. That is a shame, because each one has a clear fix.
+As a job platform focused on startup job postings for overseas students, we turned the booth into a “**pop-up resume clinic**.” After reviewing dozens of resumes, we found most people were stuck on the same four blind spots. That is a shame, because each one has a clear fix.
 
 This piece focuses on a few resume-prep directions, with **rewrite formulas you can copy directly**.
 
