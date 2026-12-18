@@ -3,6 +3,7 @@ title: "履歷投了幾十封都沒消息？可能是管道選錯了"
 description: "找工作不是比誰投得多，是比誰投得準。這篇整理僑外生命中率最高的 6 個求職管道，以及投遞前一定要確認的 5 件事。"
 publishDate: 2026-09-15
 tags: ["僑外生", "求職面試", "留台工作"]
+voice: "neutral"
 featured: false
 cover: "https://res.cloudinary.com/dyebbsckc/image/upload/w_1200,h_630,c_fill,g_auto,f_auto,q_auto/wport-blog/activity-job-comparison-slide.jpg"
 draft: true
@@ -69,7 +70,7 @@ draft: true
 在點送出之前，快速確認一遍：
 
 1. **公司是否聘用僑外生**：可以看職缺描述，或直接寫信問 HR
-2. **職務內容與你的科系相符**：不符合申請條件的職缺，工作許可過不了
+2. **職務內容符合留台工作的條件**：覓職期內工作不限類別；之後要用評點制申請工作許可時，工作內容要屬於專門性或技術性工作，可以先問 HR
 3. **履歷已改成繁體中文**：台灣雇主看簡體字履歷的第一印象通常不好
 4. **居留身分已在履歷標明**：讓雇主一眼看到你的工作資格
 5. **工作地點與通勤可接受**：確認地點，避免進到面試才發現不合適
@@ -81,6 +82,15 @@ draft: true
 **把時間花在願意聘僑外生的企業身上，回覆率會完全不一樣。**
 
 不要把精力分散在幾十個沒有針對性的申請上。鎖定對的管道、確認基本條件，每一封履歷的重量都會不一樣。
+
+## 延伸閱讀
+
+- [僑外生找工作必看：4 個台灣求職平台比較推薦（2026 最新）](/blog/posts/job-search-platforms/)
+- [僑外生如何在台灣建立職場人脈？從線上到線下的實用方法](/blog/posts/networking-in-taiwan/)
+- [台灣雇主最愛看的履歷長這樣！僑外生必知 5 大重點（附範例）](/blog/posts/resume-tips/)
+- [僑外生的中文履歷怎麼寫？格式與重點全攻略](/blog/posts/chinese-resume-tips/)
+- [在陌生的國家找工作，最怕的不是找不到，是急著答應](/blog/posts/wport-job-scams/)
+- [畢業後最長 2 年，不需要雇主幫你辦工作許可！2026 新制完整說明](/blog/posts/wport-2026-free-work/)
 
 <div style="display:flex; flex-direction:column; gap:5px; margin-top:16px; font-size:15px;">
   <span>💼 外籍友善職缺：<a href="https://wport.me/" style="color:#0d7c70; font-weight:700; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px;">wport.me →</a></span>
