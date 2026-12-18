@@ -108,6 +108,7 @@ draft: false
 
 ## 延伸閱讀
 
+- [僑外生常見問題總整理：接案、直播、評點制、勞健保](/blog/posts/overseas-students-official-replies/)
 - <a href="https://wport.me/services/points-calculator" target="_blank" rel="noopener">評點計算機：算算看你現在幾分</a>
 - [2026 評點制留台變化：僑外生該怎麼提早布局](/blog/posts/2026-point-system-taiwan-stay-changes/)
 - [【工作許可懶人包】僑外生在台灣合法工作的第一步（2026 完整流程）](/blog/posts/work-permit-guide/)

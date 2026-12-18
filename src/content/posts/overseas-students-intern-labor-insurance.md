@@ -5,7 +5,7 @@ publishDate: 2026-12-15
 tags: ["僑外生", "留台工作"]
 featured: false
 cover: "https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797315043/wport-blog/overseas-students-intern-labor-insurance-cover.png"
-draft: true
+draft: false
 voice: "neutral"
 ---
 
@@ -31,7 +31,7 @@ voice: "neutral"
   <figcaption>勞動部勞工保險局 保納工二字第 11510611440 號函，115 年 11 月 20 日（第 3 頁，共 4 頁）</figcaption>
   </figure>
 <figure>
-  <a href="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797299386/wport-blog/official-reply-reply3-p4-masked.jpg" target="_blank" rel="noopener"><img src="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797299386/wport-blog/official-reply-reply3-p4-masked.jpg" alt="勞動部勞工保險局保納工二字第11510611440號函第 4 頁（共 4 頁），主旨：有關在學僑外生實習及承攬之勞工保險與勞工職業災害保險投保疑義" loading="lazy" /></a>
+  <a href="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797573143/wport-blog/official-reply-reply3-p4-masked-v2.jpg" target="_blank" rel="noopener"><img src="https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797573143/wport-blog/official-reply-reply3-p4-masked-v2.jpg" alt="勞動部勞工保險局保納工二字第11510611440號函第 4 頁（共 4 頁），主旨：有關在學僑外生實習及承攬之勞工保險與勞工職業災害保險投保疑義" loading="lazy" /></a>
   <figcaption>勞動部勞工保險局 保納工二字第 11510611440 號函，115 年 11 月 20 日（第 4 頁，共 4 頁）</figcaption>
   </figure>
 </div>
