@@ -11,13 +11,13 @@ voice: "eric"
 
 ## Mở đầu: "Em có được nhận việc tự do không?"
 
-Chúng tôi rất hay gặp du học sinh quốc tế và Hoa kiều sinh (僑外生) chạy đến hỏi: "Em có được nhận việc tự do không?"
+Chúng tôi đến Đại học Kainan và Đại học Hsing Wu giảng dạy càng nhiều, càng gặp nhiều sinh viên nước ngoài (僑外生), và câu chúng tôi bị hỏi nhiều nhất là: "Em có được nhận việc tự do không?"
 
 Câu hỏi có rất nhiều dạng. Có bạn quay video quảng bá cho trường và muốn biết không nhận tiền thì có tính là làm thêm không. Có bạn livestream và được người xem donate. Có bạn muốn đi dạy kèm, hoặc giúp công ty ở quê nhà làm thương mại xuyên biên giới. Cuối cùng đều quy về một chuyện: **làm vậy có cần [giấy phép lao động](/blog/vi/posts/work-permit-guide/) không? Có vi phạm quy định không?**
 
 [Phía doanh nghiệp](/blog/vi/posts/hiring-overseas-students-guide/) cũng có cùng nỗi băn khoăn: thực tập sinh có phải đóng bảo hiểm lao động không? Có được thuê sinh viên Hoa kiều và quốc tế theo hợp đồng khoán (承攬) không?
 
-Những câu hỏi này đều có câu trả lời trên mạng, nhưng phần lớn là thuật lại và không thống nhất với nhau. Bài này tổng hợp các câu hỏi thường gặp nhất dựa trên 5 công văn trả lời của Cục Phát triển Lực lượng Lao động thuộc Bộ Lao động, Cục Bảo hiểm Lao động và Cục Bảo hiểm Y tế Quốc gia. Mỗi câu trả lời đều kèm cơ sở pháp lý. Muốn xem công văn gốc và giải thích đầy đủ, hãy bấm vào bài viết chi tiết của từng câu.
+Những câu hỏi này đều có câu trả lời trên mạng, nhưng phần lớn là thuật lại và không thống nhất với nhau. Bị hỏi nhiều quá, chúng tôi quyết định gửi công văn hỏi thẳng cơ quan có thẩm quyền. Bài này tổng hợp các câu hỏi thường gặp nhất dựa trên 5 công văn trả lời của Cục Phát triển Lực lượng Lao động thuộc Bộ Lao động, Cục Bảo hiểm Lao động và Cục Bảo hiểm Y tế Quốc gia. Mỗi câu trả lời đều kèm cơ sở pháp lý. Muốn xem công văn gốc và giải thích đầy đủ, hãy bấm vào bài viết chi tiết của từng câu.
 
 > Toàn bộ nội dung dưới đây là câu trả lời của cơ quan có thẩm quyền cho từng trường hợp cụ thể, không phải quy định chung. Nếu tình huống của bạn không hoàn toàn giống, hãy lấy kết luận của cơ quan có thẩm quyền đối với trường hợp của bạn làm chuẩn.
 
@@ -98,6 +98,10 @@ Cơ sở pháp lý: [Luật Bảo hiểm Y tế Toàn dân Điều 10](https://l
 - [Hướng dẫn đầy đủ cho doanh nghiệp Đài Loan tuyển sinh viên Hoa kiều và quốc tế](/blog/vi/posts/hiring-overseas-students-guide/)
 - [Trước khi tuyển sinh viên Hoa kiều và quốc tế: quy trình giấy phép lao động và nghĩa vụ của nhà tuyển dụng](/blog/vi/posts/employer-work-permit-guide/)
 - [Cẩn thận lừa đảo việc làm tại Đài Loan: thủ đoạn thường gặp và cách nhận biết](/blog/vi/posts/job-scam-warning/)
+
+## Lời kết
+
+Nói thật, luật lệ ở Đài Loan có khi đến người Đài Loan còn không rõ, huống chi là người nước ngoài. Vì vậy chúng tôi tổng hợp lại những câu hỏi này và dịch sang tiếng Anh, tiếng Indonesia, tiếng Việt và tiếng Thái, để mọi người dễ biết cơ sở pháp lý hơn. Lần sau có ai hỏi "Em có được nhận việc tự do không?", ít nhất chúng tôi cũng có một bài để gửi.
 
 ## Cơ sở pháp lý
 

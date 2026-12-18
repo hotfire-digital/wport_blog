@@ -11,13 +11,13 @@ voice: "eric"
 
 ## Intro: "Can I take freelance jobs?"
 
-Overseas Chinese and international students (僑外生) ask us this all the time: "Can I take freelance jobs?"
+The more often we go to Kainan University and Hsing Wu University to teach, the more international students (僑外生) we meet, and the question we hear most is: "Can I take freelance jobs?"
 
 The question comes in many forms. Someone shot a promo video for their school and wants to know whether it counts as part-time work if they were not paid. Someone livestreams and viewers send tips. Someone wants to tutor, or help a company back home with cross-border trade. In the end it all comes down to one thing: **do I need a [work permit](/blog/en/posts/work-permit-guide/) for this? Am I breaking the rules?**
 
 [Employers](/blog/en/posts/hiring-overseas-students-guide/) have the same headaches: do interns need labor insurance? Can we hire an overseas student on a contract (承攬) basis?
 
-You can find answers to these questions online, but most are second-hand and they do not agree with each other. This post collects the most common questions and answers them based on 5 official replies from the Workforce Development Agency of the Ministry of Labor, the Bureau of Labor Insurance, and the National Health Insurance Administration. Every answer lists its legal basis. For the original letters and full explanations, click through to the detailed post for each question.
+You can find answers to these questions online, but most are second-hand and they do not agree with each other. After hearing the same questions so many times, we simply wrote to the competent authorities and asked. This post collects the most common questions and answers them based on 5 official replies from the Workforce Development Agency of the Ministry of Labor, the Bureau of Labor Insurance, and the National Health Insurance Administration. Every answer lists its legal basis. For the original letters and full explanations, click through to the detailed post for each question.
 
 > Everything below comes from replies by the competent authorities to specific inquiries. These are not general rules. If your situation is not exactly the same, the authority's decision on your own case is what counts.
 
@@ -98,6 +98,10 @@ Legal basis: [National Health Insurance Act, Article 10](https://law.moj.gov.tw/
 - [Complete guide for Taiwanese companies hiring overseas students](/blog/en/posts/hiring-overseas-students-guide/)
 - [Before hiring overseas students: work permit process and employer obligations](/blog/en/posts/employer-work-permit-guide/)
 - [Job scams in Taiwan: common tricks and how to spot them](/blog/en/posts/job-scam-warning/)
+
+## Final note
+
+Honestly, Taiwan's regulations can confuse even Taiwanese people, let alone foreigners. So we put these questions together and translated them into English, Indonesian, Vietnamese, and Thai, so it is easier for everyone to find the legal basis. Next time someone asks "Can I take freelance jobs?", at least we have a post to send them.
 
 ## Legal basis
 

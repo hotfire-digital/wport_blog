@@ -11,13 +11,13 @@ voice: "eric"
 
 ## Pembuka: "Boleh nggak saya kerja lepas?"
 
-Mahasiswa internasional dan pelajar Tionghoa perantauan (僑外生) sering sekali datang bertanya ke kami: "Boleh nggak saya ambil kerja lepas?"
+Makin sering kami mengajar di Kainan University dan Hsing Wu University, makin banyak mahasiswa asing (僑外生) yang kami temui, dan pertanyaan yang paling sering kami dengar adalah: "Boleh nggak saya ambil kerja lepas?"
 
 Bentuk pertanyaannya macam-macam. Ada yang membuat video promosi untuk kampus dan ingin tahu apakah itu termasuk kerja paruh waktu kalau tidak dibayar. Ada yang siaran langsung dan penontonnya memberi donasi. Ada yang ingin jadi guru les privat, atau membantu perusahaan di kampung halaman berdagang lintas negara. Ujungnya selalu satu pertanyaan: **apakah ini perlu [izin kerja](/blog/id/posts/work-permit-guide/)? Apakah saya melanggar aturan?**
 
 [Pihak perusahaan](/blog/id/posts/hiring-overseas-students-guide/) juga punya kebingungan yang sama: apakah anak magang harus diikutkan asuransi tenaga kerja? Bolehkah mempekerjakan pelajar perantauan dengan kontrak borongan (承攬)?
 
-Jawaban untuk pertanyaan-pertanyaan ini bisa ditemukan di internet, tetapi kebanyakan hanya kutipan ulang dan isinya tidak seragam. Artikel ini merangkum pertanyaan yang paling sering muncul berdasarkan 5 surat balasan dari Badan Pengembangan Tenaga Kerja Kementerian Ketenagakerjaan, Biro Asuransi Tenaga Kerja, dan Administrasi Asuransi Kesehatan Nasional. Setiap jawaban mencantumkan dasar hukumnya. Untuk surat asli dan penjelasan lengkap, buka artikel detail masing-masing.
+Jawaban untuk pertanyaan-pertanyaan ini bisa ditemukan di internet, tetapi kebanyakan hanya kutipan ulang dan isinya tidak seragam. Karena yang bertanya makin banyak, kami sekalian mengirim surat resmi untuk bertanya langsung ke instansi berwenang. Artikel ini merangkum pertanyaan yang paling sering muncul berdasarkan 5 surat balasan dari Badan Pengembangan Tenaga Kerja Kementerian Ketenagakerjaan, Biro Asuransi Tenaga Kerja, dan Administrasi Asuransi Kesehatan Nasional. Setiap jawaban mencantumkan dasar hukumnya. Untuk surat asli dan penjelasan lengkap, buka artikel detail masing-masing.
 
 > Semua isi di bawah ini adalah jawaban instansi berwenang atas pertanyaan kasus tertentu, bukan aturan umum. Jika situasi Anda tidak persis sama, ikuti keputusan instansi berwenang atas kasus Anda sendiri.
 
@@ -98,6 +98,10 @@ Dasar hukum: [Undang-Undang Asuransi Kesehatan Nasional Pasal 10](https://law.mo
 - [Panduan lengkap perusahaan Taiwan merekrut pelajar perantauan dan internasional](/blog/id/posts/hiring-overseas-students-guide/)
 - [Sebelum merekrut pelajar perantauan: proses izin kerja dan kewajiban pemberi kerja](/blog/id/posts/employer-work-permit-guide/)
 - [Waspada penipuan lowongan kerja di Taiwan: modus umum dan cara mengenalinya](/blog/id/posts/job-scam-warning/)
+
+## Penutup
+
+Jujur saja, peraturan di Taiwan mungkin membingungkan orang Taiwan sendiri, apalagi orang asing. Karena itu kami merangkum pertanyaan-pertanyaan ini dan menerjemahkannya ke bahasa Inggris, Indonesia, Vietnam, dan Thailand, supaya semua orang lebih mudah mengetahui dasar hukumnya. Lain kali ada yang bertanya "Boleh nggak saya ambil kerja lepas?", setidaknya kami punya satu artikel untuk dikirimkan.
 
 ## Dasar hukum
 
