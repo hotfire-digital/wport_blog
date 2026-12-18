@@ -5,7 +5,7 @@ publishDate: 2026-12-10
 tags: ["僑外生", "留台工作"]
 featured: false
 cover: "https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797315049/wport-blog/overseas-students-official-replies-cover.png"
-draft: true
+draft: false
 voice: "eric"
 ---
 
@@ -101,7 +101,7 @@ TOCFL「進階」以上、在臺修國文 60 分以上、或華語學習時數�
 
 ## 法源依據
 
-- [就業服務法第 43 條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0090001&flno=43)、[第 46 條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0090001&flno=46)、[第 50 條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0090001&flno=50)
+- [就業服務法第 43 條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0090001&flno=43)、[第 50 條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0090001&flno=50)
 - [外國人從事就業服務法第四十六條第一項第一款至第六款工作資格及審查標準第 5 條之 1](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0090031&flno=5-1)
 - [勞工保險條例第 6 條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0050001&flno=6)、[第 14 條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0050001&flno=14)
 - [勞工職業災害保險及保護法第 6 條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0050031&flno=6)
