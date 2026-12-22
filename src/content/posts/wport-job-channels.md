@@ -5,7 +5,7 @@ publishDate: 2026-09-15
 tags: ["僑外生", "求職面試", "留台工作"]
 voice: "neutral"
 featured: false
-cover: "https://res.cloudinary.com/dyebbsckc/image/upload/w_1200,h_630,c_fill,g_auto,f_auto,q_auto/wport-blog/activity-job-comparison-slide.jpg"
+cover: "https://res.cloudinary.com/dyebbsckc/image/upload/w_1200,h_630,c_fill,g_auto,f_auto,q_auto/wport-blog/activity-job-channels-advisor.jpg"
 draft: true
 ---
 

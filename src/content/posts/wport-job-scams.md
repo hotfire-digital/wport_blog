@@ -17,7 +17,7 @@ draft: true
 
 ## 三個危險訊號｜看到直接走人
 
-![求職三大危險訊號](https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/wport-blog/wport-job-scams-signals.jpg)
+![三個危險訊號：先付錢、扣證件正本、要提款卡或密碼](https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797919975/wport-blog/wport-job-scams-signals-v2.png)
 
 ### 1｜要求先繳錢
 
@@ -43,7 +43,7 @@ draft: true
 
 ## 六個可疑之處｜中兩項以上就要小心
 
-![六個求職紅旗](https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/wport-blog/wport-job-scams-redflags.jpg)
+![六個求職紅旗](https://res.cloudinary.com/dyebbsckc/image/upload/f_auto,q_auto:good,w_1200,c_limit/v1797919977/wport-blog/wport-job-scams-redflags-v2.png)
 
 - **薪資明顯高於行情**：好得不像真的，通常就不是真的
 - **職缺說明含糊不清**：正當工作都有具體的職責描述
