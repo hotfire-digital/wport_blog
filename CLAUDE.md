@@ -4,7 +4,7 @@ This file provides guidance to AI Agent when working with code in this repositor
 
 ## What this is
 
-A **static Astro 5 blog** (the Wport blog), deployed as static files. Built with Astro content collections, a few React 19 islands for interactivity, Tailwind 4, and shadcn/ui primitives. There is **no backend, no auth, no database, and no SSR** — `output: "static"`.
+A **static Astro 7 blog** (the Wport blog), deployed as static files. Built with Astro content collections, a few React 19 islands for interactivity, Tailwind 4, and shadcn/ui primitives. There is **no backend, no auth, no database, and no SSR** — `output: "static"`.
 
 ## Commands
 
@@ -69,5 +69,5 @@ Pre-commit hooks: husky + lint-staged runs `eslint --fix` on `*.{ts,tsx,astro}` 
 
 ### Environment
 
-- Node.js v22.14.0 (see `.nvmrc`).
+- Node.js v22.24.0 (see `.nvmrc`).
 - No environment variables or secrets are required to build or run the blog.
