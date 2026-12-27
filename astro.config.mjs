@@ -1,6 +1,7 @@
 // @ts-check
 import { defineConfig } from "astro/config";
 
+import { unified } from "@astrojs/markdown-remark";
 import react from "@astrojs/react";
 import sitemap from "@astrojs/sitemap";
 import tailwindcss from "@tailwindcss/vite";
@@ -46,6 +47,9 @@ export default defineConfig({
   site: "https://wport.me",
   base: "/blog",
   redirects: mergedPostRedirects,
+  // Astro 7 defaults to "jsx", which drops the space between inline elements
+  // (`<a>..</a> <a>..</a>`). Keep the Astro 6 behaviour.
+  compressHTML: true,
   integrations: [
     react(),
     sitemap({
@@ -57,7 +61,11 @@ export default defineConfig({
     }),
   ],
   markdown: {
-    rehypePlugins: [rehypeRaw, rehypeJobRecommendations, rehypeOptimizeImages],
+    // Astro 7 defaults to Sätteri, which cannot run rehype plugins. Our posts
+    // depend on these three, so stay on the remark/rehype pipeline.
+    processor: unified({
+      rehypePlugins: [rehypeRaw, rehypeJobRecommendations, rehypeOptimizeImages],
+    }),
     shikiConfig: {
       theme: "github-light",
       wrap: true,
@@ -66,6 +74,9 @@ export default defineConfig({
   server: { port: 3000 },
   vite: {
     plugins: [tailwindcss()],
+    // Vite 8 minifies CSS with Lightning CSS and no target, which rewrites
+    // `(min-width: 640px)` to `(width >= 640px)`. Safari before 16.4 ignores that.
+    build: { cssTarget: ["chrome107", "edge107", "firefox104", "safari16", "ios16"] },
     // Dev-only: proxy the jobs API through the dev server so localhost calls are
     // same-origin (production is already same-origin, so no proxy is needed there).
     // Pairs with getJobsConfig() using a relative "/v2/api" base in dev.

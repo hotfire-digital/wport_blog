@@ -14,7 +14,7 @@ A modern, opinionated starter template for building fast, accessible, and AI-fri
 
 ## Prerequisites
 
-- Node.js v22.14.0 (as specified in `.nvmrc`)
+- Node.js v22.24.0 (as specified in `.nvmrc`)
 - npm (comes with Node.js)
 
 ## Getting Started
