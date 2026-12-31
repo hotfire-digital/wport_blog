@@ -5,7 +5,7 @@ publishDate: 2026-09-08
 tags: ["僑外生", "留台工作"]
 voice: "neutral"
 featured: false
-cover: "https://res.cloudinary.com/dyebbsckc/image/upload/w_1200,h_630,c_fill,g_auto,f_auto,q_auto/wport-blog/activity-point-system-fair.jpg"
+cover: "https://res.cloudinary.com/dyebbsckc/image/upload/w_1200,h_630,c_fill,g_auto,f_auto,q_auto/wport-blog/activity-point-system-sign.jpg"
 draft: true
 ---
 
