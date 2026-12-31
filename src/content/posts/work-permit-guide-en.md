@@ -54,7 +54,7 @@ You must meet all of the following:
 - Employers **do not need** to apply for a separate work permit
 - **No job-category restriction**. You do not necessarily have to take “specialized or technical work”
 - Full-time, part-time, or project-based work are all possible
-- The usual foreign-employee minimum salary threshold **does not apply** (you only need to meet the basic wage of NT$29,500)
+- The usual foreign-employee minimum salary threshold **does not apply** (you only need to meet the basic wage, NT$30,900 per month from 2027)
 
 ### What happens after the permit-free period ends?
 
