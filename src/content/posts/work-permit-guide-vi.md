@@ -54,7 +54,7 @@ Phải đồng thời đáp ứng các điều kiện sau:
 - Nhà tuyển dụng **không cần** xin giấy phép lao động riêng
 - **Không bị giới hạn loại công việc**. Không nhất thiết phải làm “công việc chuyên môn hoặc kỹ thuật”
 - Có thể làm full-time, part-time hoặc theo dự án
-- Ngưỡng lương tối thiểu dành cho nhân viên nước ngoài thông thường **không áp dụng** (chỉ cần đạt mức lương cơ bản NT$29,500)
+- Ngưỡng lương tối thiểu dành cho nhân viên nước ngoài thông thường **không áp dụng** (chỉ cần đạt mức lương cơ bản, NT$30,900 mỗi tháng từ năm 2027)
 
 ### Sau khi hết giai đoạn miễn phép thì sao?
 

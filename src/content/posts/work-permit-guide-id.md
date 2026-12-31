@@ -54,7 +54,7 @@ Harus memenuhi semua kondisi berikut:
 - Pemberi kerja **tidak perlu** mengajukan izin kerja terpisah
 - **Tidak ada batasan jenis pekerjaan**. Tidak harus mengambil “pekerjaan khusus atau teknis”
 - Bisa penuh waktu, paruh waktu, atau berbasis proyek
-- Ambang gaji minimum untuk karyawan asing pada umumnya **tidak berlaku** (cukup memenuhi upah dasar NT$29.500)
+- Ambang gaji minimum untuk karyawan asing pada umumnya **tidak berlaku** (cukup memenuhi upah dasar, yaitu NT$30.900 per bulan mulai 2027)
 
 ### Setelah periode bebas izin berakhir?
 
